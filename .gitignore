@@ -8,8 +8,7 @@
 !/04_구현/tests/
 !/04_구현/run.py
 !/04_구현/run_baseline.py
-!/04_구현/mcp_server.py
-!/04_구현/requirements-mcp.txt
+!/04_구현/mcp/
 /04_구현/tests/fixtures/kci_real_*
 !/05_실사용/
 /05_실사용/*

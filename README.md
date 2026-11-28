@@ -10,7 +10,7 @@
 | `04_구현/run.py` | 입력 카드 하나로 한 번 실행. 결과는 `runs/<실행 id>/`에 남는다 |
 | `04_구현/run_baseline.py` | 갈래를 나누지 않은 비교용 판 |
 | `04_구현/tests/` | 시험. 가짜 LLM으로 끝에서 끝까지 돌리는 시험 포함 |
-| `04_구현/mcp_server.py` | 학술 검색 MCP 서버. 하네스의 KCI·OpenAlex 연결을 도구 두 개(`search_papers`, `get_paper`)로 내놓는다 |
+| `04_구현/mcp/` | 하네스를 MCP 도구로 내놓는 서버. 조사 도구 `prepare_survey`(입력 칸이 비면 되물을 질문을 돌려줌, 다 차면 다섯 갈래로 나눔), `find_evidence`(갈래 하나를 조사하고 근거 확인을 통과한 근거만 돌려줌), 검색 부품 `search_papers`, `get_paper` |
 | `05_실사용/web/` | 실사용 웹 앱(접근 코드, 대기열, 진행 표시, 결과, 피드백, 설문, 관리). `fake_run.py`로 LLM 없이 화면을 시험할 수 있다 |
 
 ## 실행
@@ -27,13 +27,15 @@ python3 run.py <입력 카드.json>            # 실제 실행: .env에 KCI_API_
 
 ```sh
 cd 04_구현
-python3 -m venv .venv-mcp && .venv-mcp/bin/pip install -r requirements-mcp.txt
-claude mcp add scholarly-search -- "$PWD/.venv-mcp/bin/python" "$PWD/mcp_server.py"   # Claude Code에 등록
+python3 -m venv .venv-mcp && .venv-mcp/bin/pip install -r mcp/requirements.txt
+claude mcp add lit-harness -- "$PWD/.venv-mcp/bin/python" "$PWD/mcp/server.py"   # Claude Code에 등록
 ```
 
+- `prepare_survey(target, target_field, data_and_representation, question, intended_method, conditions, no_method_in_mind)`: 빈 칸이 있으면 `needs_input`과 사용자에게 물을 질문을 돌려준다. 다 차면 S1을 돌려 다섯 갈래의 질문과 `survey_id`를 돌려준다.
+- `find_evidence(survey_id, branch)`: 갈래 하나의 S2와 S3 판정. 다리·판정은 방법·대상 이론 뒤에 돈다. LLM 비용 상한은 조사 하나에 1달러.
 - `search_papers(query, source="openalex"|"kci", field="title"|"keyword", limit)`: 논문 검색. 결과마다 `paper_id`, 제목, 저자, 연도, 학술지, DOI, 초록 앞부분.
 - `get_paper(paper_id)`: 전체 초록, 키워드, 인용 수.
-- 키는 `.env`(KCI_API_KEY, OPENALEX_API_KEY)에서 읽고 응답·오류에서 가린다. 서버를 한 번 켜는 동안 소스마다 실제 호출은 200번까지.
+- 키는 `.env`(ANTHROPIC_API_KEY, KCI_API_KEY, OPENALEX_API_KEY)에서 읽고 응답·오류에서 가린다. 서버를 한 번 켜는 동안 소스마다 실제 호출은 200번까지.
 
 ## 빠진 것
 
