@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MetaData>
+  <inputData>
+    <key>***</key>
+    <apiCode>articleSearch</apiCode>
+    <title>zzqxv 없는검색어 qqzx</title>
+    <page>1</page>
+    <displayCount>10</displayCount>
+  </inputData>
+  <outputData>
+    <result>
+      <resultMsg>No Data</resultMsg>
+    </result>
+  </outputData>
+</MetaData>

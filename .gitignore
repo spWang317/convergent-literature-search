@@ -1,0 +1,23 @@
+# 코드만 올린다. 나머지(문서, 실행 결과, 키, 캐시, 실사용 데이터)는 모두 뺀다.
+/*
+!/.gitignore
+!/README.md
+!/04_구현/
+/04_구현/*
+!/04_구현/litharness/
+!/04_구현/tests/
+!/04_구현/run.py
+!/04_구현/run_baseline.py
+/04_구현/tests/fixtures/kci_real_*
+!/05_실사용/
+/05_실사용/*
+!/05_실사용/web/
+/05_실사용/web/*
+!/05_실사용/web/app.py
+!/05_실사용/web/fake_run.py
+!/05_실사용/web/static/
+!/05_실사용/web/example/
+__pycache__/
+*.pyc
+.env
+.DS_Store

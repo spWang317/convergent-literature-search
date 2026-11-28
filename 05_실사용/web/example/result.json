@@ -1,0 +1,4833 @@
+{
+ "answer_id": "ans-001",
+ "skeleton_id": "skel-001",
+ "items": {
+  "1": [
+   {
+    "text": "웹 이미지 자료로 거의 모든 단어의 색 연상을 투명하고 재현 가능한 방법으로 만드는 틀이 제시되었고, 색 의미는 유연하고 맥락에 따라 달라지며 수면·운전 같은 추상 개념에도 체계적 색 연상이 있다고 보고된다.",
+    "cites": [
+     "4.2",
+     "5.4",
+     "5.8"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "",
+    "no": "1.1",
+    "revised": true,
+    "check": {
+     "verdict": "따라 나옴",
+     "reason": "1.1의 두 부분이 인용 문장과 근거에 그대로 있다. 4.2와 5.4는 웹 이미지 자료로 거의 모든 단어의 색 연상을 투명하고 재현 가능하게 만드는 틀을 제시했고, 5.8은 색 의미가 유연하고 맥락 의존적이며 수면·운전 같은 추상 개념에도 체계적 색 연상이 있다고 말한다. 더해진 내용은 없다."
+    }
+   },
+   {
+    "text": "색 분포 비교 기법은 여러 가지 있지만, 그 기법들이 단어 연상을 추정하는지는 방법 근거만으로 정해지지 않는다.",
+    "cites": [
+     "3.1",
+     "3.2"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "",
+    "no": "1.2",
+    "check": {
+     "verdict": "따라 나옴",
+     "reason": "근거 3.1과 3.2는 색 히스토그램 교차, CCH·ICH·FCH 등 여러 색 분포 비교 기법을 다루지만 단어 연상 추정은 언급하지 않는다. 따라서 기법이 여러 가지 있다는 부분과 단어 연상 추정 여부가 방법 근거만으로 정해지지 않는다는 부분이 모두 근거에서 나온다."
+    }
+   },
+   {
+    "text": "전제 1과 2는 잡지 표지와 검색 팔레트 자료로만 부분 지지되므로, 이 자료만으로는 웹 이미지 검색 결과를 사람 보고 연상과 직접 잇기 어렵다.",
+    "cites": [
+     "5.5",
+     "5.6",
+     "5.7"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "",
+    "no": "1.3",
+    "check": {
+     "verdict": "따라 나옴",
+     "reason": "근거 5.5와 5.7은 전제 1과 2가 잡지 표지와 검색 엔진 기반 팔레트 자료로만 부분 지지되고, 웹 이미지 검색 결과나 사람 보고 연상과의 대응을 직접 평가한 내용은 없다고 말한다. 따라서 이 자료만으로 웹 이미지 검색 결과를 사람 보고 연상과 직접 잇기 어렵다는 결론은 근거에서 나오고 새로운 내용도 더하지 않는다."
+    }
+   },
+   {
+    "text": "전제 3은 맥락에 따라 달라진다는 보고와 관찰자 합의 자료의 신뢰성 시사가 맞서므로, 수치 척도로 옮긴 연상의 안정성은 조건부다.",
+    "cites": [
+     "5.8",
+     "5.9"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "",
+    "no": "1.4",
+    "check": {
+     "verdict": "따라 나옴",
+     "reason": "5.8은 색 의미가 맥락에 따라 유연하게 달라진다고 보고하고, 5.9는 관찰자 합의 자료가 신뢰로울 수 있음을 시사한다. 두 내용이 맞서므로 안정성이 조건부라는 1.4의 결론이 이 근거들에서 나온다."
+    }
+   }
+  ],
+  "2": [
+   {
+    "text": "색 연상은 자연적 연상과 심리적 연상으로 정의될 수 있고, 색 상징은 문화·신화·역사·종교·정치·언어적 연상에서 생긴다고 설명된다.",
+    "cites": [
+     "ev-target_theory-034"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "t1",
+    "no": "2.1",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 문장은 색의 소통적 특성이 자연적·심리적 연상으로 정의될 수 있다고 하고, 색 상징이 문화·신화·역사·종교·정치·언어적 연상에서 생긴다고 하므로 문장의 두 주장이 모두 근거에 있다."
+    }
+   },
+   {
+    "text": "색 연상은 개인의 경험과 취향에 따라 다르다고 보는 한편, 공유되는 환경에서 사건과 경험을 거쳐 인종·국경·시대를 넘는 공통 심상이 생긴다고 설명된다.",
+    "cites": [
+     "ev-target_theory-025",
+     "ev-target_theory-022"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "t2",
+    "no": "2.2",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "ev-target_theory-025가 색 심상이 개인의 경험·취향에 따라 다르다는 점과, 공유되는 환경에서 사건·유행·경험으로 공통 심상이 생겨 인종·국경·시대를 초월한 공통 감정이나 이미지가 있다는 점을 모두 말하고 있어 문장의 주장이 그대로 받쳐진다."
+    }
+   },
+   {
+    "text": "색 연상의 구분으로는 포괄적 연상(점진적·직관적)과 제한적 연상(구체적·감정적·감각적)의 다섯 유형 분류가 제시되어 있다.",
+    "cites": [
+     "ev-target_theory-046"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "t3",
+    "no": "2.3",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 문장은 포괄적 연상(점진적·직관적)과 제한적 연상(구체적·감정적·감각적)을 1~5유형의 다섯 유형으로 분류한다고 밝혀 문장의 주장과 일치한다."
+    }
+   },
+   {
+    "text": "파란색의 물리적 연상은 차가움과 수축성을, 정서적 연상은 신비함과 희망을, 이성적 연상은 창의성과 지식을 표현한다.",
+    "cites": [
+     "ev-target_theory-041"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "t4",
+    "no": "2.4",
+    "revised": true,
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 문장이 파란색의 물리적 연상(차가움, 수축성), 정서적 연상(신비함, 희망), 이성적 연상(창의성, 지식)을 그대로 말하고 있어 문장의 모든 주장이 근거에 있다."
+    }
+   },
+   {
+    "text": "단어와 색의 연상은 언어에 따라 달라지고, 특정 색의 연상은 문맥 정보의 영향을 받으며 맥락에 따라 보편 연상과 다르게 나타난다고 보고된다.",
+    "cites": [
+     "ev-target_theory-007",
+     "ev-target_theory-023"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "t5",
+    "no": "2.5",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 ev-007이 단어-색 연상이 언어에 따라 달라지고 특정 색의 연상이 문맥 정보의 영향을 받는다고 말하고, ev-023이 특정 맥락에서의 연상이 보편 연상과 다르다고 밝혀 문장의 세 가지 주장이 모두 근거에 있다."
+    }
+   }
+  ],
+  "3": [
+   {
+    "text": "색 히스토그램을 물체 표현으로 쓰고 히스토그램 교차로 모델과 이미지 히스토그램을 맞춰 보는 방법이 있으며, 시점 변화에 안정적인 표현으로 제시된다.",
+    "cites": [
+     "ev-method-001"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "m1",
+    "no": "3.1",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 문장에 히스토그램 교차로 모델과 이미지 히스토그램을 효율적으로 맞춘다는 내용과, 색 히스토그램이 시점 변화에 안정적인 물체 표현이라는 내용이 모두 있다."
+    }
+   },
+   {
+    "text": "CCH는 빈 사이의 색 유사도를 고려하지 않으며, 같은 빈 안의 색 차이도 고려하지 않는다. CCH, ICH, FCH 세 색 히스토그램으로 색 추출과 비교를 수행한 연구가 있다.",
+    "cites": [
+     "ev-method-005",
+     "ev-method-011"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "m2",
+    "no": "3.2",
+    "revised": true,
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "첫 문장은 ev-method-005의 CCH 설명(빈 사이의 색 유사도와 같은 빈 안의 색 차이를 고려하지 않음)과 일치하고, 둘째 문장은 ev-method-011의 CCH, ICH, FCH 세 히스토그램으로 색 추출과 비교를 수행했다는 내용과 일치한다."
+    }
+   },
+   {
+    "text": "색의 공간 배치 정보를 담도록 수정한 공간 색 히스토그램과, 이미지의 색 분포를 고려해 색 특징을 적응적으로 뽑는 방법이 있다.",
+    "cites": [
+     "ev-method-012",
+     "ev-method-009"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "m3",
+    "no": "3.3",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "ev-method-012는 색의 공간 배치 정보를 담도록 수정한 공간 색 히스토그램을, ev-method-009는 이미지의 색 분포를 고려한 적응적 색 특징 추출 방식을 말하므로 문장의 두 주장이 모두 근거에 있다."
+    }
+   },
+   {
+    "text": "색 분포 비교에서는 계산이 간단한 저차원 거리 측도로 사전 필터링하는 방법이 있고, 변형이나 시점 변화에 불변인 색 히스토그램을 만드는 이론적 기반도 있다.",
+    "cites": [
+     "ev-method-017",
+     "ev-method-020",
+     "ev-method-032"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "m4",
+    "no": "3.4",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "ev-method-017과 ev-method-020에 계산이 간단한 저차원 거리 측도로 사전 필터링한다는 내용이, ev-method-032에 변형이나 시점 변화에 불변인 색 히스토그램을 만드는 이론적 기반을 개발했다는 내용이 있어 문장의 두 주장이 모두 근거에 있다."
+    }
+   },
+   {
+    "text": "색 값을 K-means로 묶어 감성 데이터베이스와 맞추는 방법, 색·질감·형태 특징으로 k-means 군집화하는 방법, 이미지 양자화로 대표색을 뽑는 방법이 있다.",
+    "cites": [
+     "ev-method-031",
+     "ev-method-042",
+     "ev-method-036"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "m5",
+    "no": "3.5",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "세 방법이 각각 근거에 있다. ev-method-031은 K-Means로 색 값을 그룹화해 감성 데이터베이스와 매칭하는 방법, ev-method-042는 색·질감·형태 특징을 고려한 k-means 이미지 군집화, ev-method-036은 이미지 양자화로 대표색을 시각화하는 방법을 말한다."
+    }
+   },
+   {
+    "text": "머신러닝과 KSCA로 색 빈도를 구하는 방법, 헥스코드를 HSV 요소로 분석하는 방법, 색상·명도·채도에 가중치를 주어 감성점수로 재는 방법, 연기색과 비연기색의 분리도를 히스토그램 교차로 재는 방법이 있다.",
+    "cites": [
+     "ev-method-035",
+     "ev-method-038",
+     "ev-method-008",
+     "ev-method-026"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "m6",
+    "no": "3.6",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "네 가지 방법이 각각 근거에 있다. 머신러닝·KSCA 색 빈도(ev-method-035), 헥스코드 HSV 요소 분석(ev-method-038), 색상·명도·채도 가중치 감성점수(ev-method-008), 연기색·비연기색 분리도 히스토그램 교차(ev-method-026)이다."
+    }
+   }
+  ],
+  "4": [
+   {
+    "text": "다리 갈래: 검색어 12개(단어 색 연상, word color association, 웹 이미지, 이미지 검색, 색 분포, 색 연상, 색채 이미지, web image, image search, color distribution, color association, color semantics), OpenAlex와 KCI, 통과한 근거 10편",
+    "cites": [
+     "done-bridge-001",
+     "done-S3-001"
+    ],
+    "rule": true,
+    "flag": "",
+    "zero": false,
+    "no": "4.1"
+   },
+   {
+    "text": "무료로 접근 가능한 대규모 웹 이미지 자료와 투명하고 재현 가능한 방법으로 거의 모든 단어의 색 연상을 만드는 틀이 제시되었다.",
+    "cites": [
+     "ev-bridge-007"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "b1",
+    "no": "4.2",
+    "revised": true,
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 문장은 무료로 접근 가능한 대규모 웹 이미지 데이터와 완전히 투명하고 재현 가능한 방법으로 거의 모든 단어의 색 연상을 만들 수 있는 틀을 제안한다고 밝혀, 문장의 주장이 모두 담겨 있다."
+    }
+   },
+   {
+    "text": "같은 대상에서 잡지 표지 2,654개의 색 분포에 LDA-dual 주제 모형을 적용해 색과 단어를 잇는 주제를 추정했고, 크라우드소싱 실험으로 그 연관을 확인했다.",
+    "cites": [
+     "ev-bridge-006"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "b2",
+    "no": "4.3",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 문장은 2,654개 잡지 표지에 LDA-dual을 적용해 색-단어 주제를 추정했고, 크라우드소싱 실험이 색과 언어 개념의 연관 발견을 확인했다고 말해 문장의 내용이 모두 있다. '색 분포'라는 표현은 색-단어 주제 추정과 같은 뜻이고, '같은 대상'은 앞 문맥을 가리키는 말이라 근거와 어긋나지 않는다."
+    }
+   },
+   {
+    "text": "자연어 처리 알고리즘에서 착안해 의미상 관련된 단어를 걸러 묶는 검색 엔진 기반 색 팔레트 생성기가 제안되었다.",
+    "cites": [
+     "ev-bridge-009"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "b3",
+    "no": "4.4",
+    "revised": true,
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거의 첫 인용문이 자연어 처리 알고리즘에서 착안해 의미상 관련된 단어를 걸러 묶는 검색 엔진 기반 색 팔레트 생성기를 제안했다고 밝혀, 문장의 주장이 모두 담겨 있다."
+    }
+   },
+   {
+    "text": "가까운 대상에서 미술 작품 컬렉션의 색 팔레트에 밀도 추정을 적용한 연구와, 색상·채도·명도와 웹 칼라를 60도 단위로 나눠 색상 비율로 이미지를 검색한 연구가 있다.",
+    "cites": [
+     "ev-bridge-002",
+     "ev-bridge-001"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "b4",
+    "no": "4.5",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "ev-bridge-002는 미술 작품 컬렉션에서 추출한 색 팔레트에 밀도 추정을 적용했다고 말하고, ev-bridge-001은 색상·채도·명도(원문 '면도')와 웹 칼라로 색상을 60도씩 나눠 비율로 이미지를 검색했다고 말하므로 문장의 두 주장이 모두 근거에 있다."
+    }
+   },
+   {
+    "text": "질의어로 검색된 문서를 K-means로 군집화한 뒤 그 문서에 속한 이미지의 히스토그램 정보로 다시 군집하는 방법이 제안되었고, 한국 자연풍광 사진을 머신러닝과 KSCA로 분석해 낮과 밤의 색을 비교한 연구가 있다.",
+    "cites": [
+     "ev-bridge-013",
+     "ev-bridge-015"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "b5",
+    "no": "4.6",
+    "revised": true,
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "첫째 절은 ev-bridge-013의 K-means 문서 군집화 후 이미지 히스토그램 재군집화 제안과 일치하고, 둘째 절은 ev-bridge-015의 한국 자연풍광 사진, 머신러닝과 KSCA, 낮과 밤 색 비교와 일치한다."
+    }
+   },
+   {
+    "text": "영화 영상의 색 분포를 기반으로 시청자의 정서를 추정하는 방법이 제안되었고, 영화 영상에서 색을 샘플링하고 정서분포에서 정서를 샘플링한 뒤 그 관계를 하이퍼네트워크 모델로 학습한다.",
+    "cites": [
+     "ev-bridge-004",
+     "ev-bridge-016"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "b6",
+    "no": "4.7",
+    "revised": true,
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 인용문이 영화 영상의 색 분포 기반 시청자 정서 추정 방법의 제안과, 색·정서 샘플링 후 하이퍼네트워크로 관계를 학습한다는 내용을 그대로 담고 있어 문장의 주장이 모두 있다."
+    }
+   }
+  ],
+  "5": [
+   {
+    "text": "전제 1: 웹 이미지 검색 결과의 색 분포는 해당 단어와 결합된 색 연상을 반영한다.",
+    "cites": [
+     "memo-premise-001"
+    ],
+    "rule": true,
+    "flag": "",
+    "no": "5.1"
+   },
+   {
+    "text": "전제 2: 이미지 색 분포로 측정한 연상은 사람이 보고하는 색 연상과 대응한다.",
+    "cites": [
+     "memo-premise-001"
+    ],
+    "rule": true,
+    "flag": "",
+    "no": "5.2"
+   },
+   {
+    "text": "전제 3: 색 연상은 재현 가능한 수치 척도로 옮길 수 있는 안정된 성질이다.",
+    "cites": [
+     "memo-premise-001"
+    ],
+    "rule": true,
+    "flag": "",
+    "no": "5.3"
+   },
+   {
+    "text": "전제 1 지지: 무료로 접근 가능한 대규모 웹 이미지 자료와 재현 가능한 방법으로 거의 모든 단어의 색 연상을 만든다는 틀이 제시되었다. 대상: 웹 이미지 자료.",
+    "cites": [
+     "ev-bridge-007"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "p1",
+    "no": "5.4",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 문장은 무료로 접근 가능한 대규모 웹 이미지 데이터와 투명하고 재현 가능한 방법으로 거의 모든 단어의 색 연상을 만드는 틀을 제안한다고 밝히므로, 문장의 주장과 대상(웹 이미지 자료)이 모두 근거에 있다."
+    }
+   },
+   {
+    "text": "전제 1 부분 지지: 잡지 표지 2,654개의 색 분포에서 색-단어 토픽을 추정했으나 웹 이미지 검색 결과가 아니라 잡지 표지 자료를 대상으로 했다. 대상: 잡지 표지.",
+    "cites": [
+     "ev-bridge-006"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "p2",
+    "no": "5.5",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 문장은 LDA-dual로 잡지 표지 2,654개(71개 제목, 12개 장르) 코퍼스에서 색-단어 토픽을 추정했다고 밝혀, 잡지 표지 자료를 대상으로 색-단어 토픽을 추정했다는 문장의 주장이 모두 담겨 있다. 웹 이미지 검색 결과가 아니라는 대비는 근거에 직접 나오지 않지만, 대상이 잡지 표지라는 점에서 그대로 따라 나온다."
+    }
+   },
+   {
+    "text": "전제 2 지지: 잡지 표지 색-단어 토픽에 대해 크라우드소싱 실험이 색과 언어 개념의 연관을 찾을 수 있음을 확인했다. 대상: 잡지 표지.",
+    "cites": [
+     "ev-premise-012"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "p3",
+    "no": "5.6",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 문장은 크라우드소싱 실험 결과가 모델이 색과 언어 개념의 연관을 성공적으로 찾아냄을 확인했다고 하고, 그 모델이 잡지 표지 2,654개에 대한 색-단어 토픽을 추론한다고 밝혀 문장의 주장과 대상 한정이 모두 있다."
+    }
+   },
+   {
+    "text": "전제 2 부분 지지: 검색 엔진 기반 색 팔레트 생성은 사후 평가에서 주어진 키워드를 충실히 반영했다고 보고되었으나, 사람 보고 연상과의 대응을 평가했다는 내용은 근거 문장에 없다. 대상: 검색 엔진 기반 색 팔레트.",
+    "cites": [
+     "ev-bridge-009"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "p4",
+    "no": "5.7",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 문장은 검색 엔진 기반 색 팔레트 생성기를 제안하고, 사후 평가에서 결과가 주어진 키워드를 충실히 구현했다고 밝힌다. 사람 보고 연상과의 대응을 평가했다는 내용이 없다는 문장의 한계 지적도 근거와 어긋나지 않는다."
+    }
+   },
+   {
+    "text": "전제 3 반박: 색 의미는 매우 유연하고 맥락에 따라 달라지며, 수면·운전 같은 추상 개념에도 체계적 색 연상이 있다고 보고된다. 대상: 색-개념 연상 일반.",
+    "cites": [
+     "ev-premise-002"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "p5",
+    "no": "5.8",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 문장은 색 의미가 매우 유연하고 맥락 의존적이라는 점, 그리고 수면·운전 같은 추상 개념에도 체계적 색-개념 연상이 있다는 점을 그대로 말한다. 문장의 '색-개념 연상 일반'이라는 대상 표시도 근거의 색-개념 연상 논의와 어긋나지 않는다."
+    }
+   },
+   {
+    "text": "전제 3 지지: 먼셀 색채공간에서 22개 색이름의 개별 반응과 집단 합의 반응을 비교해 집단 합의 과정으로 신뢰로운 자료를 얻을 수 있음을 시사했다. 대상: 색이름에 대한 관찰자 반응.",
+    "cites": [
+     "ev-premise-026"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "p6",
+    "no": "5.9",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 문장은 22개 색이름이 먼셀 색채공간에서 차지하는 색채범위와 초점색에 대해 개별 반응과 집단 합의 반응의 일치도를 분석했고, 관찰자 합의과정으로 신뢰로운 자료를 얻을 수 있음을 시사한다고 적고 있어 문장의 주장과 대상 한정이 모두 들어 있다."
+    }
+   }
+  ],
+  "6": [
+   {
+    "text": "모형이 예측한 색 이름 소속도를 별도 심리물리 실험에서 얻은 주관적 값과 직접 비교해 검증하며, 사람 판정으로 객관 측정을 예측하는 통계 모형을 세운 뒤 자동 측정을 만드는 절차도 쓰인다. 후자는 영어 서사 텍스트에 대한 비전문 평정자 판정을 대상으로 했다.",
+    "cites": [
+     "ev-criteria-006",
+     "ev-criteria-017"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "c1",
+    "no": "6.1",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "첫 문장의 직접 비교 검증은 ev-criteria-006에, 사람 판정으로 객관 측정을 예측하는 모형을 세워 자동 측정을 만드는 절차는 ev-criteria-017에 있다. 영어 서사 텍스트와 비전문 평정자라는 한정도 ev-criteria-017의 'untrained human raters'와 'narratives written in English'로 확인된다."
+    }
+   },
+   {
+    "text": "2AFC 실험에서 예측과 사람 지각의 평균 적중률이 0.77로 상관을 보였다고 보고되었고, 영국 표본 568명의 의미 스트루프 과제에서 주관 연상 강도가 객관 효과와 관련된다는 검증도 있다.",
+    "cites": [
+     "ev-criteria-014",
+     "ev-criteria-015"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "c2",
+    "no": "6.2",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "2AFC 실험의 평균 적중률 0.77과 예측-지각 간 유의한 상관은 ev-criteria-014에, 영국 표본 568명의 수동 의미 스트루프 과제에서 주관 연상 강도와 객관 스트루프 효과의 관련성은 ev-criteria-015에 모두 나와 있다."
+    }
+   },
+   {
+    "text": "색 용어의 어휘 가용성과 사람의 색 이름 분포와의 일치를 나누어 판단하며, 아홉 언어의 GPT-4o 색 이름 짓기를 평가한다.",
+    "cites": [
+     "ev-criteria-003"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "c3",
+    "no": "6.3",
+    "revised": true,
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 문장은 어휘 가용성과 사람 색 이름 분포와의 일치를 구분(separate)한다고 하고, GPT-4o의 색 이름 짓기를 아홉 언어에서 평가한다고 명시하므로 문장의 주장이 모두 근거에 있다."
+    }
+   },
+   {
+    "text": "문헌 검토로 조경 색이 일으키는 연상을 정하고 각 연상을 문장으로 바꾼 뒤, 5점 리커트 설문을 전문가 집단(200명)과 참여자 집단(200명)에 적용해 각 집단이 연상에 동의하는 정도를 알아보았다.",
+    "cites": [
+     "ev-criteria-010"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "c4",
+    "no": "6.4",
+    "revised": true,
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 문장에 문헌 검토로 조경 색의 연상을 정하고 각 연상을 문장으로 바꾼 것, 5점 리커트 설문을 전문가 집단(200명)과 참여자 집단(200명)에 적용해 연상에 대한 동의 정도를 알아본 것이 모두 적혀 있다."
+    }
+   },
+   {
+    "text": "색 명명에서 나타난 피험자 간 합의 정도로 색채어의 지시적 정밀도를 가늠하고 순위를 매길 수 있다고 보고되며, 대상은 러시아어 색채어다.",
+    "cites": [
+     "ev-criteria-019"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "c5",
+    "no": "6.5",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "첫 번째 인용문이 피험자 간 색 명명 합의 정도로 색채어 개념을 지시적 정밀도 순으로 순위 매길 수 있다고 하고, 두 번째 인용문이 연구 대상이 러시아어 색채어임을 밝히므로 문장의 두 주장이 모두 근거에 있다."
+    }
+   },
+   {
+    "text": "웹 기반 색 이름 실험에서 700명 넘는 참여자의 기본색 CIELAB 색상·명도가 기존 연구와 일치했고, 기존 연구끼리도 서로 일치했다고 보고된다.",
+    "cites": [
+     "ev-criteria-009"
+    ],
+    "rule": false,
+    "flag": "",
+    "key": "c6",
+    "no": "6.6",
+    "check": {
+     "verdict": "받쳐짐",
+     "reason": "근거 문장은 700명 넘는 참여자의 웹 기반 연구에서 기본색의 CIELAB 색상과 명도가 기존 연구와 일치하고, 기존 연구들끼리도 서로 일치한다고 말하므로 문장의 주장이 모두 근거에 있다."
+    }
+   }
+  ],
+  "7": [
+   {
+    "text": "계산으로 얻은 결과를 2항의 구분과 대조할지 정할 것",
+    "cites": [
+     "done-S3-001"
+    ],
+    "rule": true,
+    "flag": "",
+    "no": "7.1"
+   },
+   {
+    "text": "전제 3의 '안정된 성질'을 어느 맥락과 기간에서 볼지 정할 것.",
+    "cites": [],
+    "rule": false,
+    "flag": "",
+    "key": "",
+    "no": "7.2"
+   },
+   {
+    "text": "사람 쪽 대조 자료를 어떤 집단과 문화에서 모을지 정할 것.",
+    "cites": [],
+    "rule": false,
+    "flag": "",
+    "key": "",
+    "no": "7.3"
+   },
+   {
+    "text": "재현성 판단에 쓸 일치도 기준 수치를 미리 정할 것.",
+    "cites": [],
+    "rule": false,
+    "flag": "",
+    "key": "",
+    "no": "7.4"
+   },
+   {
+    "text": "3항 방법들이 가정하는 것은 초록에 적혀 있지 않아 본문에서 확인할 것.",
+    "cites": [],
+    "rule": false,
+    "flag": "",
+    "key": "",
+    "no": "7.5"
+   }
+  ],
+  "8": [
+   {
+    "kind": "버린 근거",
+    "text": "대상 이론: 글자 일치 검사에서 버린 근거 2건(버린 근거 문장 5개)",
+    "cites": [
+     "done-target_theory-001"
+    ],
+    "rule": true,
+    "flag": "",
+    "no": "8.1"
+   },
+   {
+    "kind": "버린 근거",
+    "text": "전제: 글자 일치 검사에서 버린 근거 1건(버린 근거 문장 4개)",
+    "cites": [
+     "done-premise-001"
+    ],
+    "rule": true,
+    "flag": "",
+    "no": "8.2"
+   },
+   {
+    "kind": "판단 불가",
+    "text": "본문을 봐야 함(초록으로 판단 불가): Color Semantics for Image Indexing (전제)",
+    "cites": [
+     "done-S3-001",
+     "ev-premise-008"
+    ],
+    "rule": true,
+    "flag": "",
+    "no": "8.3"
+   },
+   {
+    "kind": "판단 불가",
+    "text": "본문을 봐야 함(초록으로 판단 불가): A Study of Word-Color Association for Pakistani and American Cultures (판정)",
+    "cites": [
+     "done-S3-001",
+     "ev-criteria-013"
+    ],
+    "rule": true,
+    "flag": "",
+    "no": "8.4"
+   },
+   {
+    "kind": "초록 없음",
+    "text": "초록이 없어 넘긴 후보 209건(방법 OpenAlex 30·KCI 3, 대상 이론 OpenAlex 52·KCI 1, 다리 OpenAlex 49·KCI 4, 전제 OpenAlex 35·KCI 1, 판정 OpenAlex 30·KCI 4)",
+    "cites": [
+     "done-method-001",
+     "done-target_theory-001",
+     "done-bridge-001",
+     "done-premise-001",
+     "done-criteria-001"
+    ],
+    "rule": true,
+    "flag": "",
+    "no": "8.5"
+   },
+   {
+    "kind": "찾지 않음",
+    "text": "찾지 않은 것: 단행본과 학위논문",
+    "cites": [
+     "done-S0-001"
+    ],
+    "rule": true,
+    "flag": "",
+    "no": "8.6"
+   },
+   {
+    "kind": "찾지 않음",
+    "text": "찾지 않은 것: 연결하지 않은 후보 소스(PubMed, arXiv, Semantic Scholar, RISS)",
+    "cites": [
+     "done-S0-001"
+    ],
+    "rule": true,
+    "flag": "",
+    "no": "8.7"
+   },
+   {
+    "kind": "확인에서 빠짐",
+    "text": "확인에서 빠진 문장 2개",
+    "cites": [
+     "anschk-002"
+    ],
+    "rule": true,
+    "flag": "",
+    "no": "8.8"
+   }
+  ]
+ },
+ "evidence": {
+  "ev-method-001": {
+   "branch": "method",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2105994593",
+    "source": "OpenAlex",
+    "title": "Indexing via color histograms",
+    "titles": {},
+    "authors": [
+     "Michael J. Swain",
+     "D.H. Ballard"
+    ],
+    "year": "2002",
+    "journal": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "issns": [],
+    "journal_id": "S4363607764",
+    "registration": "",
+    "categories": [
+     "Physical Sciences > Computer Science > Computer Vision and Pattern Recognition"
+    ],
+    "volume": "",
+    "issue": "",
+    "pages": "390-393",
+    "doi": "https://doi.org/10.1109/iccv.1990.139558",
+    "url": "https://doi.org/10.1109/iccv.1990.139558"
+   },
+   "query": {
+    "term": "color histogram",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "The authors introduce a technique called histogram intersection for efficiently matching model and image histograms.",
+    "This paper shows color histograms to be stable object representations over change in view, and demonstrates that they can differentiate among a large number of objects."
+   ],
+   "paraphrase": "이 논문은 색 히스토그램을 물체 표현으로 쓰며, 모델 히스토그램과 이미지 히스토그램을 효율적으로 맞춰 보는 histogram intersection 기법을 제시한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이의 색 히스토그램을 물체 표현으로 쓴다는 내용과 histogram intersection으로 모델·이미지 히스토그램을 효율적으로 맞춘다는 내용이 근거 문장에 그대로 있다. 색 분포를 비교하는 방법을 제시하므로 answer_scope의 일부에 답하며, 단어별 집단 수준이나 재현성은 다루지 않는다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-method-005": {
+   "branch": "method",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2141782206",
+    "source": "OpenAlex",
+    "title": "Fuzzy color histogram and its use in color image retrieval",
+    "titles": {},
+    "authors": [
+     "Ju Han",
+     "Kai‐Kuang Ma"
+    ],
+    "year": "2002",
+    "journal": "IEEE Transactions on Image Processing",
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "issns": [
+     "1057-7149",
+     "1941-0042"
+    ],
+    "journal_id": "S4210173141",
+    "registration": "",
+    "categories": [
+     "Physical Sciences > Computer Science > Computer Vision and Pattern Recognition"
+    ],
+    "volume": "11",
+    "issue": "8",
+    "pages": "944-952",
+    "doi": "https://doi.org/10.1109/tip.2002.801585",
+    "url": "https://doi.org/10.1109/tip.2002.801585"
+   },
+   "query": {
+    "term": "color histogram",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "A conventional color histogram (CCH) considers neither the color similarity across different bins nor the color dissimilarity in the same bin.",
+    "A novel and fast approach for computing the membership values based on fuzzy c-means algorithm is introduced."
+   ],
+   "paraphrase": "색 히스토그램의 빈 사이 색 유사도를 반영하지 않는 기존 방식의 한계를 짚고, 퍼지 c-평균 기반으로 픽셀 색의 소속값을 계산해 색 분포를 표현하는 새 방법(퍼지 색 히스토그램)을 제시한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 기존 색 히스토그램이 빈 사이의 색 유사도를 반영하지 못한다고 밝히고, 퍼지 c-평균 기반의 소속값 계산을 새로 제시하므로 뜻풀이가 받쳐진다. 이미지의 색 분포를 퍼지 히스토그램으로 모형화하고 이를 비교해 검색에 쓰는 방법을 제시하므로 answer_scope에 답한다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-method-008": {
+   "branch": "method",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2404368529",
+    "source": "OpenAlex",
+    "title": "Image Color, Brightness, Saturation Similarity Validation Study of Emotion Computing",
+    "titles": {},
+    "authors": [
+     "Yean-Ran Lee"
+    ],
+    "year": "2015",
+    "journal": "Cartoon and Animation Studies",
+    "publisher": "Korean Society of Cartoon Animation Studies",
+    "issns": [
+     "1738-009X",
+     "2799-399X"
+    ],
+    "journal_id": "S4306505720",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Social Psychology"
+    ],
+    "volume": "40",
+    "issue": "",
+    "pages": "477-496",
+    "doi": "https://doi.org/10.7230/koscas.2015.40.477",
+    "url": "https://doi.org/10.7230/koscas.2015.40.477"
+   },
+   "query": {
+    "term": "이미지 색상",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "본 연구의 과정은 이미지 감성컴퓨팅 계산식의 핵심인 색채 요소를 활용하여 색상, 명도, 채도를 감성속성요소로 적용한다.",
+    "감성속성요소는 중요도인 가중치를 적용하여 비율을 계산하고, 쾌정도(X축)와 긴장도(Y축)의 감성점수로 측정한다."
+   ],
+   "paraphrase": "이 논문은 이미지의 색상, 명도, 채도를 감성속성요소로 삼고 가중치를 적용해 비율을 계산하여 쾌정도와 긴장도 축의 감성점수로 측정하는 계산 방식을 제시한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 이미지의 색상, 명도, 채도를 감성속성요소로 삼아 가중치를 적용해 비율을 계산하고 감성점수로 측정한다고 명시해, 이미지 색 자료를 재현 가능한 수치로 모형화하는 방법을 제시한다. 단어별 연상 구조나 집단 수준 추정은 다루지 않아 질문의 일부에만 답한다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-method-009": {
+   "branch": "method",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2113657249",
+    "source": "OpenAlex",
+    "title": "Adaptive Color Feature Extraction Based on Image Color Distributions",
+    "titles": {},
+    "authors": [
+     "Wei‐Ta Chen",
+     "Wei-Chuan Liu",
+     "Ming-Syan Chen⋆"
+    ],
+    "year": "2010",
+    "journal": "IEEE Transactions on Image Processing",
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "issns": [
+     "1057-7149",
+     "1941-0042"
+    ],
+    "journal_id": "S4210173141",
+    "registration": "",
+    "categories": [
+     "Physical Sciences > Computer Science > Computer Vision and Pattern Recognition"
+    ],
+    "volume": "19",
+    "issue": "8",
+    "pages": "2005-2016",
+    "doi": "https://doi.org/10.1109/tip.2010.2051753",
+    "url": "https://doi.org/10.1109/tip.2010.2051753"
+   },
+   "query": {
+    "term": "color distribution",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "This paper proposes an adaptive color feature extraction scheme by considering the color distribution of an image.",
+    "we evaluate the meaningfulness of the new extraction methods by the application to content-based image retrieval (CBIR)."
+   ],
+   "paraphrase": "이 논문은 이미지의 색 분포를 고려해 색 특징을 추출하는 적응형 방법을 제안하고, 그 방법을 내용 기반 이미지 검색에 적용해 평가한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "초록의 적응형 색 특징 추출 방법과 거리 측정(EMD, CHIC)이 이미지 색 분포를 비교하는 방법을 제시하며, 이는 answer_scope의 색 분포 자료를 비교·모형화하는 방법에 해당한다. 뜻풀이의 내용도 근거 문장에 그대로 받쳐진다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-method-011": {
+   "branch": "method",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2339995613",
+    "source": "OpenAlex",
+    "title": "CBIR USING COLOR HISTOGRAM PROCESSING",
+    "titles": {},
+    "authors": [
+     "Pallikonda Sarah Suhasini",
+     "Iyyanki V. Murali Krishna"
+    ],
+    "year": "2009",
+    "journal": "",
+    "publisher": "",
+    "issns": [],
+    "journal_id": "",
+    "registration": "",
+    "categories": [
+     "Physical Sciences > Computer Science > Computer Vision and Pattern Recognition"
+    ],
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "http://www.jatit.org/volumes/research-papers/Vol6No1/13Vol6No1.pdf"
+   },
+   "query": {
+    "term": "color histogram",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "In this paper color extraction and comparison were performed using the three color histograms, conventional color histogram (CCH), invariant color histogram (ICH) and fuzzy color histogram (FCH) ."
+   ],
+   "paraphrase": "이 논문은 이미지의 색 분포를 나타내는 세 가지 색 히스토그램(CCH, ICH, FCH)으로 색을 추출하고 비교하는 방법을 제시한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이는 근거 문장의 세 가지 색 히스토그램(CCH, ICH, FCH)을 이용한 색 추출과 비교라는 내용과 일치한다. 방법 갈래의 answer_scope인 이미지 색 분포를 비교하는 방법 제시에 해당하므로 답한다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-method-012": {
+   "branch": "method",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W1940891071",
+    "source": "OpenAlex",
+    "title": "Spatial color histograms for content-based image retrieval",
+    "titles": {},
+    "authors": [
+     "Aibing Rao",
+     "Rohini K. Srihari",
+     "Zhongfei Mark Zhang"
+    ],
+    "year": "2003",
+    "journal": "IEEE International Conference on Tools with Artificial Intelligence (ICTAI)",
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "issns": [
+     "1082-3409",
+     "2375-0197"
+    ],
+    "journal_id": "S4210176007",
+    "registration": "",
+    "categories": [
+     "Physical Sciences > Computer Science > Computer Vision and Pattern Recognition"
+    ],
+    "volume": "",
+    "issue": "",
+    "pages": "183-186",
+    "doi": "https://doi.org/10.1109/tai.1999.809784",
+    "url": "https://doi.org/10.1109/tai.1999.809784"
+   },
+   "query": {
+    "term": "color histogram",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "In this paper, the traditional color histogram is modified to capture the spatial layout information of each color, and three types of spatial color histograms are introduced: annular, angular and hybrid color histograms."
+   ],
+   "paraphrase": "이 논문은 기존 색 히스토그램을 각 색의 공간 배치 정보를 담도록 수정한 공간 색 히스토그램(환형·각형·혼합형)을 제시한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이는 근거 문장의 '기존 색 히스토그램을 각 색의 공간 배치 정보를 담도록 수정한 공간 색 히스토그램'과 일치한다. 이 방법은 이미지의 색 분포를 비교하거나 나누는 방법을 제시하므로 방법 갈래의 답에 해당하며, 근거 문장이 '색 분포'를 다루므로 자료 형태가 맞는다고 본다. 다만 단어별 집단 연상을 재현 가능하게 추정하는 쓰임은 근거에 없고, answer_scope는 방법 자체의 제시를 묻는 것이므로 답한다고 판정한다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-method-017": {
+   "branch": "method",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2136196605",
+    "source": "OpenAlex",
+    "title": "Efficient color histogram indexing",
+    "titles": {},
+    "authors": [
+     "Harpreet Sawhney",
+     "James Lee Hafner"
+    ],
+    "year": "2002",
+    "journal": "Proceedings - International Conference on Image Processing",
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "issns": [
+     "1522-4880",
+     "2381-8549"
+    ],
+    "journal_id": "S4210223844",
+    "registration": "",
+    "categories": [
+     "Physical Sciences > Computer Science > Computer Vision and Pattern Recognition"
+    ],
+    "volume": "2",
+    "issue": "",
+    "pages": "66-70",
+    "doi": "https://doi.org/10.1109/icip.1994.413532",
+    "url": "https://doi.org/10.1109/icip.1994.413532"
+   },
+   "query": {
+    "term": "color histogram",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "We propose the use of low-dimensional, simple to compute distance measures between the color distributions, and show that these are lower bounds on the histogram distance measure.",
+    "Results on color histogram matching in large image databases show that pre-filtering with the simpler distance measures leads to significantly less time complexity because the quadratic histogram distance is now computed on a smaller set of images."
+   ],
+   "paraphrase": "색 분포 사이에 계산이 간단한 저차원 거리 측도를 제안하고, 이것이 히스토그램 거리 측도의 하한임을 보이며, 대규모 이미지 데이터베이스의 색 히스토그램 매칭에서 이 간단한 거리로 사전 필터링하면 계산 시간이 줄어든다고 보고한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 저차원 거리 측도 제안과 하한 증명, 사전 필터링에 의한 계산 시간 감소를 직접 말하므로 뜻풀이가 받쳐진다. 이 근거는 색 분포를 비교하는 방법을 제시하므로 method 갈래의 answer_scope에 닿는다. 다만 대상이 웹 이미지 단어 연상이 아니라 일반 이미지 데이터베이스이고 단어별 집단 연상 추정이 아니라 검색 매칭이라는 점은 범위 밖이 아니므로 답하는 것으로 본다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-method-020": {
+   "branch": "method",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2118783153",
+    "source": "OpenAlex",
+    "title": "Efficient color histogram indexing for quadratic form distance functions",
+    "titles": {},
+    "authors": [
+     "J. Hafner",
+     "Harpreet Sawhney",
+     "W. Equitz",
+     "Myron Flickner",
+     "Wayne Niblack"
+    ],
+    "year": "1995",
+    "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "publisher": "IEEE Computer Society",
+    "issns": [
+     "0162-8828",
+     "1939-3539",
+     "2160-9292"
+    ],
+    "journal_id": "S199944782",
+    "registration": "",
+    "categories": [
+     "Physical Sciences > Computer Science > Computer Vision and Pattern Recognition"
+    ],
+    "volume": "17",
+    "issue": "7",
+    "pages": "729-736",
+    "doi": "https://doi.org/10.1109/34.391417",
+    "url": "https://doi.org/10.1109/34.391417"
+   },
+   "query": {
+    "term": "color histogram",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "We propose the use of low-dimensional, simple to compute distance measures between the color distributions, and show that these are lower bounds on the histogram distance measure."
+   ],
+   "paraphrase": "이 논문은 색 분포 사이의 저차원의 계산이 간단한 거리 측도를 제안하고, 이것이 색 히스토그램 이차형식 거리의 하한임을 보인다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 저차원의 간단한 거리 측도를 제안하고 이것이 히스토그램 거리의 하한임을 보인다고 하여, 뜻풀이의 색 분포 거리 측도 제안과 하한 관계를 그대로 받친다. 이 근거는 색 분포를 비교하는 방법을 제시하므로 갈래 질문의 방법 요건에 답한다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-method-026": {
+   "branch": "method",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2049527435",
+    "source": "OpenAlex",
+    "title": "Smoke color analysis of the standard color models for fire video surveillance",
+    "titles": {},
+    "authors": [
+     "Yong‐Hun Lee",
+     "Won-Ho Kim"
+    ],
+    "year": "2013",
+    "journal": "Journal of the Korea Academia-Industrial cooperation Society",
+    "publisher": "The Korea Academia-Industrial Cooperation Society",
+    "issns": [
+     "1975-4701",
+     "2288-4688"
+    ],
+    "journal_id": "S2946866068",
+    "registration": "",
+    "categories": [
+     "Physical Sciences > Engineering > Safety, Risk, Reliability and Quality"
+    ],
+    "volume": "14",
+    "issue": "9",
+    "pages": "4472-4477",
+    "doi": "https://doi.org/10.5762/kais.2013.14.9.4472",
+    "url": "https://doi.org/10.5762/kais.2013.14.9.4472"
+   },
+   "query": {
+    "term": "색 히스토그램",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "각 표준 색상 모델에서의 연기색상과 비연기 색상간의 분리도 특성을 비교하기 위하여 히스토그램 교차 분석 기법을 사용하였다."
+   ],
+   "paraphrase": "연기색과 비연기색의 색 분포를 표준 색상 모델별로 히스토그램 교차 기법으로 비교하여 두 집단을 나누는 분리도를 측정했다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이는 근거 문장의 히스토그램 교차 기법으로 연기색과 비연기색의 분리도를 색 모델별로 비교했다는 내용과 일치한다. 근거는 색 분포를 집단 간 비교하는 방법을 쓴 것이므로 method 갈래의 answer_scope에 답하며, 이 자료가 화재 영상이라는 점은 묻지 않으므로 답한다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-method-031": {
+   "branch": "method",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2087517913",
+    "source": "OpenAlex",
+    "title": "A Study of Sensibility Recognition and Color Psychology from The Children's Pictures",
+    "titles": {},
+    "authors": [
+     "Eun-Mi An",
+     "Seong-Yoon Shin"
+    ],
+    "year": "2012",
+    "journal": "Journal of the Korea Society of Computer and Information",
+    "publisher": "Korean Society of Computer Information",
+    "issns": [
+     "1598-849X",
+     "2383-9945"
+    ],
+    "journal_id": "S2913924626",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Social Psychology"
+    ],
+    "volume": "17",
+    "issue": "2",
+    "pages": "41-48",
+    "doi": "https://doi.org/10.9708/jksci.2012.17.2.041",
+    "url": "https://doi.org/10.9708/jksci.2012.17.2.041"
+   },
+   "query": {
+    "term": "색 클러스터링",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "본 논문에서는 색채 이미지 공간에서의 단색, 배색의 정보를 활용하여 색채조화를 식별하고, 아동의 그림에서의 심리를 추출해내는 시스템을 제공하며, 색채 이미지공간을 기반으로 감성 데이터베이스를 구축한 이후에 영상을 K-Means알고리즘을 이용해 클러스터링 하여 방대한 컬러 값들을 그룹화 시킨 후에 데이터베이스와 매칭을 시켜 감성을 추출해 내고, 아동의 그림에서의 컬러 분포도를 이용하여 아동색채심리를 알아보았다."
+   ],
+   "paraphrase": "영상의 색 값들을 K-Means 알고리즘으로 클러스터링해 그룹화한 뒤 감성 데이터베이스와 매칭해 감성을 추출하는 방법을 제시하고, 그림의 컬러 분포도를 이용했다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이는 근거 문장의 K-Means 클러스터링으로 색 값을 그룹화하고 감성 데이터베이스와 매칭하며 컬러 분포도를 이용했다는 내용으로 받쳐진다. 근거는 그림의 색 분포를 K-Means로 군집화해 감성을 추출하는 방법을 제시하므로 자료 형태(이미지의 색 분포)를 군집화하는 방법으로 답에 쓸 만하며, 방법 갈래의 answer_scope에 답한다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-method-032": {
+   "branch": "method",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W1973812812",
+    "source": "OpenAlex",
+    "title": "Deformation and Viewpoint Invariant Color Histograms",
+    "titles": {},
+    "authors": [
+     "Justin Domke",
+     "Yiannis Aloimonos"
+    ],
+    "year": "2006",
+    "journal": "British Machine Vision Conference (BMVC)",
+    "publisher": "",
+    "issns": [],
+    "journal_id": "S7407088578",
+    "registration": "",
+    "categories": [
+     "Physical Sciences > Computer Science > Computer Vision and Pattern Recognition"
+    ],
+    "volume": "",
+    "issue": "",
+    "pages": "53.1-53.10",
+    "doi": "https://doi.org/10.5244/c.20.53",
+    "url": "https://doi.org/10.5244/c.20.53"
+   },
+   "query": {
+    "term": "color histogram",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "We develop a theoretical basis for creating color histograms that are in-variant under deformation or changes in viewpoint."
+   ],
+   "paraphrase": "이 논문은 변형이나 시점 변화에 대해 불변인 색 히스토그램을 만드는 이론적 기반을 개발한다고 말한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이는 근거 문장의 '변형이나 시점 변화에 불변인 색 히스토그램을 만드는 이론적 기반'과 일치한다. 이 논문은 이미지 색 분포를 표현하는 방법을 제시하므로 자료와 표현의 형태에 대한 방법의 일부에 답하지만, 단어별 비교나 집단 연상 구조 추정까지 다루는지는 초록 문장으로 확인되지 않는다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-method-035": {
+   "branch": "method",
+   "source": "KCI",
+   "bibliography": {
+    "paper_id": "kci:ART002810186",
+    "source": "KCI",
+    "title": "머신러닝과 KSCA를 활용한 디지털 사진의 색 분석 -한국 자연 풍경 낮과 밤 사진을 중심으로-",
+    "titles": {
+     "original": "머신러닝과 KSCA를 활용한 디지털 사진의 색 분석 -한국 자연 풍경 낮과 밤 사진을 중심으로-",
+     "foreign": "Color Analyses on Digital Photos Using Machine Learning and KSCA - Focusing on Korean Natural Daytime/nighttime Scenery -",
+     "english": "Color Analyses on Digital Photos Using Machine Learning and KSCA - Focusing on Korean Natural Daytime/nighttime Scenery -"
+    },
+    "authors": [
+     "권희은(성균관대학교 대학원)",
+     "구자준(성균관대학교)"
+    ],
+    "year": "2022",
+    "journal": "트랜스-",
+    "publisher": "트랜스미디어연구소",
+    "issns": [],
+    "journal_id": "",
+    "registration": "",
+    "categories": [
+     "뉴미디어"
+    ],
+    "volume": "12",
+    "issue": "",
+    "pages": "51-79",
+    "doi": "http://dx.doi.org/10.23086/trans.2022.12.03",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002810186"
+   },
+   "query": {
+    "term": "색 분포",
+    "origin": "새로 씀",
+    "field": "keyword",
+    "round": 1
+   },
+   "quotes": [
+    "대상이 된 이미지는 한국 내의 자연풍광을 다룬 사진들로 머신러닝을 활용해 낮과 밤이 어떤 색으로 표현되는지 알아보고, KSCA를 통해 색 빈도를 도출하여 두 결과를 비교, 분석하였다.",
+    "낮과 밤 사진의 색을 머신러닝으로 구분한 결과, 51~100%로 구분했을 때, 낮의 색의 영역이 밤의 색보다 2.45배가량 더 많았다."
+   ],
+   "paraphrase": "한국 자연풍광 낮·밤 사진에서 머신러닝으로 색을 낮과 밤으로 구분하고 KSCA로 색 빈도를 구해 두 결과를 비교·분석했다는 방법을 제시한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이는 근거 문장(머신러닝으로 낮·밤 색을 구분하고 KSCA로 색 빈도를 구해 비교·분석)으로 받쳐진다. 이미지의 색 분포를 나누고 비교하는 방법을 제시하므로 answer_scope의 일부에 답하며, 단어별 집단 연상 추정은 다루지 않아 부분 답이다.",
+    "passed": true
+   },
+   "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+  },
+  "ev-method-036": {
+   "branch": "method",
+   "source": "KCI",
+   "bibliography": {
+    "paper_id": "kci:ART001995124",
+    "source": "KCI",
+    "title": "이미지의 대표색을 시각화하기 위한 양자화 기법의 활용",
+    "titles": {
+     "original": "이미지의 대표색을 시각화하기 위한 양자화 기법의 활용",
+     "foreign": "Color Quantization to Visualize Perceptually Dominant Colors of an Image",
+     "english": "Color Quantization to Visualize Perceptually Dominant Colors of an Image"
+    },
+    "authors": [
+     "석지영(한국과학기술원)",
+     "노세영(한국과학기술원)",
+     "김은진(한국과학기술원)",
+     "석현정(한국과학기술원)",
+     "민병석(삼성전자 DMC연구소)"
+    ],
+    "year": "2015",
+    "journal": "한국색채학회논문집",
+    "publisher": "한국색채학회",
+    "issns": [],
+    "journal_id": "",
+    "registration": "",
+    "categories": [
+     "미술"
+    ],
+    "volume": "29",
+    "issue": "2",
+    "pages": "95-102",
+    "doi": "http://dx.doi.org/10.17289/jkscs.29.2.201505.95",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001995124"
+   },
+   "query": {
+    "term": "색 군집",
+    "origin": "새로 씀",
+    "field": "keyword",
+    "round": 1
+   },
+   "quotes": [
+    "뵨 연구는 이미지를 대표하는 색을 시각화하고 대표색의 적합성을 판별하기 위한 방법으로서 이미지 양자화(Quantization) 기법을 제시하고, 이를 기존에 널리 활용되던 직사각형 형태의 색채견본 방식과 비교하여 양자화 기법이 가지는 특성과 장점을 살펴보고자 하였다."
+   ],
+   "paraphrase": "이 논문은 이미지의 대표색을 시각화하고 대표색의 적합성을 판별하는 방법으로 이미지 양자화 기법을 제시하며, 이를 직사각형 색채견본 방식과 비교한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장은 이미지의 색을 K-평균 군집화로 나누어 대표색을 추출하는 양자화 방법을 제시하므로, 이미지 색 분포를 나누는 방법이라는 answer_scope에 닿는다. 자료도 웹 이미지와 같은 이미지 색 분포이며, 뜻풀이의 내용도 근거 문장으로 받쳐진다.",
+    "passed": true
+   },
+   "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+  },
+  "ev-method-038": {
+   "branch": "method",
+   "source": "KCI",
+   "bibliography": {
+    "paper_id": "kci:ART003236168",
+    "source": "KCI",
+    "title": "언어에 따라 연상되는 색채의 분포 형태 분석 및 이의 활용 방안에 대한 연구: 생활체육 관련 단어 사례 연구",
+    "titles": {
+     "original": "언어에 따라 연상되는 색채의 분포 형태 분석 및 이의 활용 방안에 대한 연구: 생활체육 관련 단어 사례 연구",
+     "foreign": "Exploring Word-Color Association Patterns and Implications for Design: A Case Study of Everyday Sports-Related Vocabularies",
+     "english": "Exploring Word-Color Association Patterns and Implications for Design: A Case Study of Everyday Sports-Related Vocabularies"
+    },
+    "authors": [
+     "이준용(국민대학교)",
+     "유환규(국민대학교)",
+     "권효선(국민대학교)"
+    ],
+    "year": "2025",
+    "journal": "디자인학연구",
+    "publisher": "한국디자인학회",
+    "issns": [],
+    "journal_id": "",
+    "registration": "",
+    "categories": [
+     "디자인"
+    ],
+    "volume": "38",
+    "issue": "3",
+    "pages": "271-290",
+    "doi": "http://dx.doi.org/10.15187/adr.2025.08.38.3.271",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236168"
+   },
+   "query": {
+    "term": "color distribution",
+    "origin": "새로 씀",
+    "field": "keyword",
+    "round": 1
+   },
+   "quotes": [
+    "수집된 헥스코드 데이터를 HSV 색 공간에서 각각의 요소로 분석하였다.",
+    "생활체육 관련 단어(달리기, 등산, 스트레칭, 축구, 헬스) 5개의 단어를 선정하여, 온라인 설문조사를 통해 총 118명의 응답을 수집하였다."
+   ],
+   "paraphrase": "단어별로 수집한 헥스코드 색을 HSV의 색상·채도·명도 각 요소로 나누어 분석했으며, 대상은 생활체육 관련 단어 5개에 대해 온라인 설문으로 모은 118명의 응답이다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 단어별로 모은 헥스코드를 HSV 각 요소로 나누어 분석했다고 명시하고, 생활체육 단어 5개와 118명 응답을 확인해 뜻풀이를 받친다. 단어별 색 분포를 HSV 요소로 나누어 분석한 방법이므로 answer_scope의 비교·나눔 방법에 답하며, 자료가 웹 이미지가 아닌 설문 헥스코드라는 점은 묻지 않는 범위다.",
+    "passed": true
+   },
+   "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+  },
+  "ev-method-042": {
+   "branch": "method",
+   "source": "KCI",
+   "bibliography": {
+    "paper_id": "kci:ART001585076",
+    "source": "KCI",
+    "title": "Image Clustering using Color, Texture and Shape Features",
+    "titles": {
+     "original": "Image Clustering using Color, Texture and Shape Features",
+     "english": "Image Clustering using Color, Texture and Shape Features"
+    },
+    "authors": [
+     "Azzam Sleit(University of Jordan)",
+     "Abdel latif Abu dalhoum(University of Jordan)",
+     "Mohammad Qatawneh(University of Jordan)",
+     "Maryam Al-Sharief(University of Jordan)",
+     "Rawa’a Al-Jabaly(University of Jordan)",
+     "Ola Karajeh(University of Jordan)"
+    ],
+    "year": "2011",
+    "journal": "KSII Transactions on Internet and Information Systems",
+    "publisher": "한국인터넷정보학회",
+    "issns": [],
+    "journal_id": "",
+    "registration": "",
+    "categories": [
+     "컴퓨터학"
+    ],
+    "volume": "5",
+    "issue": "1",
+    "pages": "211-227",
+    "doi": "",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001585076"
+   },
+   "query": {
+    "term": "color clustering",
+    "origin": "새로 씀",
+    "field": "title",
+    "round": 1
+   },
+   "quotes": [
+    "In this paper, we propose an image clustering system that takes a database of images as input and clusters them using kmeans clustering algorithm taking into consideration color, texture and shape features."
+   ],
+   "paraphrase": "이 논문은 이미지 데이터베이스를 입력으로 받아 색, 질감, 형태 특징을 함께 고려해 k-means로 이미지를 군집화하는 시스템을 제안한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이는 근거 문장의 이미지 군집화 시스템(색·질감·형태 특징을 고려한 k-means 군집화)을 그대로 옮긴 것이라 근거 문장으로 받쳐진다. 방법 갈래의 answer_scope는 자료를 비교·나누기·모형화하는 방법을 제시한 근거를 요구하며, 이 논문은 이미지 데이터베이스를 색 분포를 포함한 특징으로 군집화하는 방법을 제시하므로 질문의 방법 부분에 답한다. 다만 웹 검색 결과나 단어별 비교라는 점은 근거 문장에 없으므로 전체 질문에 완전히 답하는 것은 아니며, 방법 자체의 적용 범위만 부분적으로 답한다.",
+    "passed": true
+   },
+   "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+  },
+  "ev-bridge-001": {
+   "branch": "bridge",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W1945286458",
+    "source": "OpenAlex",
+    "title": "이미지 분류 기법을 이용한 색상 비율 기반 이미지 검색",
+    "titles": {},
+    "authors": [
+     "이병규",
+     "이층우",
+     "나연묵"
+    ],
+    "year": "2000",
+    "journal": "한국정보과학회 학술발표논문집",
+    "publisher": "",
+    "issns": [],
+    "journal_id": "S4306495870",
+    "registration": "",
+    "categories": [
+     "Physical Sciences > Computer Science > Computer Vision and Pattern Recognition"
+    ],
+    "volume": "27",
+    "issue": "",
+    "pages": "139-141",
+    "doi": "",
+    "url": "http://www.dbpia.co.kr/Article/NODE00608827"
+   },
+   "query": {
+    "term": "이미지 색상",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "본 논문에서는 이미지 검색에서의 색상 질의를 비율로써 정확하게 검색하기 위하여 사람이 색상을 보고 느끼는 색상, 면도, 채도 방식을 이용해 이미지의 색상을 분류하였으며, 웹 브라우저 상에서 가장 안정적인 색상을 나타내는 웹 칼라를 이용해 색상을 60도씩 분리하여 분류하였다."
+   ],
+   "paraphrase": "이미지의 색상을 색상, 채도, 명도 방식과 웹 칼라를 이용해 60도 단위로 나누어 분류하고, 이 분류를 색의 비율 단위 이미지 검색에 적용했다고 말한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 이미지 색상을 색상·채도·명도 방식과 웹 칼라로 60도 단위로 분류해 색의 비율 기반 이미지 검색에 적용했다고 말해, 대상 분야인 이미지 색상 자료에 컴퓨터 기반 분류 방법을 쓴 선례로 답 범위에 해당한다. 원문의 '면도'는 명도의 오기로 보인다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-bridge-002": {
+   "branch": "bridge",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2601315619",
+    "source": "OpenAlex",
+    "title": "Color Orchestra: Ordering Color Palettes for Interpolation and Prediction",
+    "titles": {},
+    "authors": [
+     "Huy Q. Phan",
+     "Hongbo Fu",
+     "Antoni B. Chan"
+    ],
+    "year": "2017",
+    "journal": "IEEE Transactions on Visualization and Computer Graphics",
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "issns": [
+     "1077-2626",
+     "1941-0506",
+     "2160-9306"
+    ],
+    "journal_id": "S84775595",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Social Psychology"
+    ],
+    "volume": "24",
+    "issue": "6",
+    "pages": "1942-1955",
+    "doi": "https://doi.org/10.1109/tvcg.2017.2697948",
+    "url": "https://doi.org/10.1109/tvcg.2017.2697948"
+   },
+   "query": {
+    "term": "color palette",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "As artists often use their personal color themes in their paintings, making these palettes appear frequently in the dataset, we employed density estimation to capture the characteristics of palette data.",
+    "Although color palettes may come from different sources such as online crowd-sourcing, photographs and graphical designs, in this paper, we consider color palettes extracted from fine art collections, which we believe to be an abundant source of stylistic and unique color themes."
+   ],
+   "paraphrase": "이 논문은 미술 작품 컬렉션에서 추출한 색 팔레트 자료에 밀도 추정(density estimation)을 적용해 팔레트의 특성을 포착한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 미술 작품 컬렉션에서 추출한 색 팔레트 자료에 밀도 추정을 적용했다고 명시해, 이미지 색 분포 자료에 통계 모형을 쓴 선례로 답한다. 단어와 색 연상을 추정했는지는 근거에 없으나 answer_scope는 방법 적용 선례만 묻는다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-premise-002": {
+   "branch": "premise",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W4389941972",
+    "source": "OpenAlex",
+    "title": "Color Semantics in Human Cognition",
+    "titles": {},
+    "authors": [
+     "Karen B. Schloss"
+    ],
+    "year": "2023",
+    "journal": "Current Directions in Psychological Science",
+    "publisher": "SAGE Publishing",
+    "issns": [
+     "0963-7214",
+     "1467-8721"
+    ],
+    "journal_id": "S114020440",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+    ],
+    "volume": "33",
+    "issue": "1",
+    "pages": "58-67",
+    "doi": "https://doi.org/10.1177/09637214231208189",
+    "url": "https://doi.org/10.1177/09637214231208189"
+   },
+   "query": {
+    "term": "color semantics",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "The framework shows how color semantics is highly flexible and context dependent, which makes color an effective medium for communication.",
+    "These associations are not limited to concrete objects (e.g., fruits, vegetables); even abstract concepts, like sleeping and driving, have systematic color-concept associations."
+   ],
+   "paraphrase": "이 논문은 색 의미가 매우 유연하고 맥락에 따라 달라진다고 보여 주며, 색-개념 연상은 구체적 대상뿐 아니라 수면·운전 같은 추상 개념에도 체계적으로 있다고 말한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장은 색 의미가 매우 유연하고 맥락에 따라 달라진다고 말해 전제 3의 '안정된 성질'을 반박하며, 수면·운전 같은 추상 개념에도 체계적 연상이 있다는 뜻풀이도 문장과 맞는다. 다만 수치 척도로 옮길 수 있는지는 직접 다루지 않는다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-premise-012": {
+   "branch": "premise",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2270878873",
+    "source": "OpenAlex",
+    "title": "Colors -- Messengers of Concepts: Visual Design Mining for Learning Color Semantics",
+    "titles": {},
+    "authors": [
+     "Ali Jahanian",
+     "Shaiyan Keshvari",
+     "S. V. N. Vishwanathan",
+     "Jan P. Allebach"
+    ],
+    "year": "2017",
+    "journal": "ACM Transactions on Computer-Human Interaction",
+    "publisher": "Association for Computing Machinery",
+    "issns": [
+     "1073-0516",
+     "1557-7325"
+    ],
+    "journal_id": "S89276529",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Social Psychology"
+    ],
+    "volume": "24",
+    "issue": "1",
+    "pages": "1-39",
+    "doi": "https://doi.org/10.1145/3009924",
+    "url": "https://doi.org/10.1145/3009924"
+   },
+   "query": {
+    "term": "color semantics",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "The results of our crowdsourcing experiments confirm that the model is able to successfully discover the associations between colors and linguistic concepts.",
+    "We adopt an extension to Latent Dirichlet Allocation (LDA) topic modeling, called LDA-dual, to infer a set of color-word topics over a corpus of 2,654 magazine covers spanning 71 distinct titles and 12 genres."
+   ],
+   "paraphrase": "잡지 표지 2,654개에서 색-단어 토픽을 추정하고, 크라우드소싱 실험 결과 모델이 색과 언어 개념 사이의 연관을 찾아낸다고 확인되었다고 보고한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이의 잡지 표지 2,654개 색-단어 토픽 추정과 크라우드소싱으로 색과 언어 개념의 연관을 확인했다는 내용은 근거 문장에 그대로 받쳐진다. 근거는 전제 1(웹 이미지 색 분포가 단어와 결합된 색 연상을 반영)과 전제 2(이미지 색 분포 연상이 사람 보고 연상과 대응)에 대해 지지 근거를 주므로 answer_scope에 답한다. 다만 웹 이미지 검색 결과 자체가 아니라 잡지 표지 자료라는 점이 있어 전제 1의 웹 검색 결과로 옮겨 가는 것은 부분적이다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-premise-026": {
+   "branch": "premise",
+   "source": "KCI",
+   "bibliography": {
+    "paper_id": "kci:ART000978087",
+    "source": "KCI",
+    "title": "색채감각의 모수 결정과정에서 관찰자 합의과정의 타당성",
+    "titles": {
+     "original": "색채감각의 모수 결정과정에서 관찰자 합의과정의 타당성",
+     "foreign": "The validity of the agreement-among-observers procedure in deciding parameters of color sensation",
+     "english": "The validity of the agreement-among-observers procedure in deciding parameters of color sensation"
+    },
+    "authors": [
+     "구민모(고려대학교)",
+     "김영선(중앙대학교)",
+     "박현수(LG전자기술원)",
+     "오정주(고려대학교)",
+     "이만영(고려대학교)"
+    ],
+    "year": "2005",
+    "journal": "한국색채학회논문집",
+    "publisher": "한국색채학회",
+    "issns": [],
+    "journal_id": "",
+    "registration": "",
+    "categories": [
+     "미술"
+    ],
+    "volume": "19",
+    "issue": "3",
+    "pages": "65-71",
+    "doi": "",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000978087"
+   },
+   "query": {
+    "term": "color validity",
+    "origin": "새로 씀",
+    "field": "title",
+    "round": 1
+   },
+   "quotes": [
+    "즉, 색채감각의 모수 결정과정에서관찰자 합의과정을 통해서 신뢰로운 자료를 얻을 수 있음을 시사해준다.",
+    "본 연구는 22개 색이름이 먼셀 색채공간에 위치하는 색채범위와 초점색에 대한 관찰자의 개별반응과 집단 합의반응의 일치도를 분석하여 관찰자 합의과정 절차의 타당성을 알아보았다."
+   ],
+   "paraphrase": "22개 색이름의 먼셀 색채공간 내 색채범위와 초점색을 개별 반응과 집단 합의 반응으로 측정해 비교했고, 집단 합의 과정으로 색채감각의 모수를 정하면 신뢰로운 자료를 얻을 수 있다고 시사한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이의 22개 색이름 측정과 개별·집단 반응 비교는 근거 문장에 있고, 집단 합의 과정이 신뢰로운 자료를 준다는 내용도 초록 문장으로 받쳐진다. 근거는 먼셀 수치 공간에서 색 반응의 변산과 평균의 안정성을 다루므로 전제 3(재현 가능한 수치 척도로 옮길 수 있는 안정된 성질)의 일부를 지지한다.",
+    "passed": true
+   },
+   "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+  },
+  "ev-target_theory-007": {
+   "branch": "target_theory",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2571901908",
+    "source": "OpenAlex",
+    "title": "Japanese Word―Color Associations with and without Contexts",
+    "titles": {},
+    "authors": [
+     "Jun Harashima"
+    ],
+    "year": "2016",
+    "journal": "Language Resources and Evaluation Conference (LREC)",
+    "publisher": "",
+    "issns": [],
+    "journal_id": "S7407088301",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+    ],
+    "volume": "",
+    "issue": "",
+    "pages": "2119-2123",
+    "doi": "https://doi.org/10.63317/5cgyh2awkerc",
+    "url": "https://doi.org/10.63317/5cgyh2awkerc"
+   },
+   "query": {
+    "term": "word color association",
+    "origin": "고정",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "We show that word-color associations depend on language and that associations with certain colors are affected by context information.",
+    "First, our resource is the first to include Japanese word-color associations, which were collected via crowdsourcing."
+   ],
+   "paraphrase": "이 논문은 단어-색 연상이 언어에 따라 달라지며 특정 색의 연상은 문맥 정보의 영향을 받는다고 보였고, 그 연상 자료는 크라우드소싱으로 수집한 일본어 단어-색 연상이다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이의 언어 의존성과 문맥에 따른 특정 색 연상 변화는 근거 문장에 그대로 있고, 크라우드소싱 수집도 근거 문장에 있다. 일본어 단어-색 연상 자료라는 대상 분야의 연구가 단어 색 연상이 언어에 따라 달라진다고 말한 것이므로 target_theory 답에 해당한다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-target_theory-022": {
+   "branch": "target_theory",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2078853646",
+    "source": "OpenAlex",
+    "title": "20대의 선호색 및 색채 이미지 조사 연구",
+    "titles": {},
+    "authors": [
+     "박연선",
+     "송선아"
+    ],
+    "year": "2014",
+    "journal": "한국색채학회논문집",
+    "publisher": "",
+    "issns": [],
+    "journal_id": "S4306496492",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Social Psychology"
+    ],
+    "volume": "28",
+    "issue": "3",
+    "pages": "69-80",
+    "doi": "",
+    "url": "http://m.dbpia.co.kr/Journal/ArticleDetail/NODE02471224"
+   },
+   "query": {
+    "term": "색채 심리",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "색이란 많은 사람들이 공통적인 감정을 가지고 사회적으로 일반화되면서 특정한 것을 의미하는 상징성을 갖는다.",
+    "본 연구는 일반적인 선호색이 현대에 어떻게 변화되었고, 색채 이미지에 대한 언어적 표현이 실제 어떻게 쓰이고 있는지 알기 위해 색에 대해 가장 민감하게 인식하고, 다양성과 개성을 추구하는 것에 가장 발빠른 20대 대학생을 대상으로 KS산업규격에 따른 표준화된 155가지 색을 기본차트로 사용하여 샘플을 보여주고 설문 조사를 실시하였다."
+   ],
+   "paraphrase": "색은 많은 사람이 공통된 감정을 가지고 사회적으로 일반화되어 특정한 것을 의미하는 상징성을 지닌다고 보며, 이 연구의 대상은 색 이미지 표현을 쓰는 20대 대학생이다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장은 색이 많은 사람에게 공통된 감정을 가지고 사회적으로 일반화된 상징성을 지닌다고 말하며, 색 이미지 언어 표현을 다룬다고 밝히므로 뜻풀이와 답의 일부(연상의 공통성과 사회적 일반화라는 성질)를 받쳐 준다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-target_theory-023": {
+   "branch": "target_theory",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W1787375081",
+    "source": "OpenAlex",
+    "title": "Colors in Marketing: A Study of Color Associations and Context (in) Dependence",
+    "titles": {},
+    "authors": [
+     "Martin Amsteus",
+     "Sarah Al-Shaaban",
+     "Emmy Wallin",
+     "Sarah Sjöqvist"
+    ],
+    "year": "2015",
+    "journal": "International Journal of Academic Research in Business and Social Sciences",
+    "publisher": "Human Resource Management Academic Research Society",
+    "issns": [
+     "2222-6990",
+     "2308-3816"
+    ],
+    "journal_id": "S4210209736",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Social Psychology"
+    ],
+    "volume": "6",
+    "issue": "3",
+    "pages": "32-45",
+    "doi": "",
+    "url": "http://ijbssnet.com/journals/Vol_6_No_3_March_2015/4.pdf"
+   },
+   "query": {
+    "term": "color association",
+    "origin": "씨앗",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "The results show that the universal associations with the colors are different from the associations with the colors when they are displayed in a specific context."
+   ],
+   "paraphrase": "파랑과 검정 색 연상은 보편적 연상과 특정 맥락에서의 연상이 서로 달라, 색 연상이 맥락에 따라 달라진다고 말한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장은 보편적 색 연상과 특정 맥락의 연상이 다르다고 말해, 뜻풀이의 맥락에 따라 연상이 달라진다는 내용을 받친다. 갈래 질문의 색 연상 설명과 개인·집단 간 성질 중 맥락 의존성이라는 성질에 대한 대상 분야 논의이므로 답이 된다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-target_theory-025": {
+   "branch": "target_theory",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W4205887384",
+    "source": "OpenAlex",
+    "title": "On the Meaning of Colors as the Complements to Storytelling - In the case of Coco-",
+    "titles": {},
+    "authors": [
+     "Yumi Kim"
+    ],
+    "year": "2021",
+    "journal": "Cartoon and Animation Studies",
+    "publisher": "Korean Society of Cartoon Animation Studies",
+    "issns": [
+     "1738-009X",
+     "2799-399X"
+    ],
+    "journal_id": "S4306505720",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Arts and Humanities > Visual Arts and Performing Arts"
+    ],
+    "volume": "63",
+    "issue": "",
+    "pages": "369-389",
+    "doi": "https://doi.org/10.7230/koscas.2021.63.369",
+    "url": "https://doi.org/10.7230/koscas.2021.63.369"
+   },
+   "query": {
+    "term": "색 연상",
+    "origin": "씨앗",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "색에 대한 일반적인 심상은 개인의 경험이나 취향과 관계되어 선호되는 색이나 그 색에 대하여 연상되는 의미는 상이하다.",
+    "그러나 집단이나 사회 등 공유되는 환경에서 사건, 유행, 경험으로부터 특정 색에 대한 공통적인 심상이 발생되며, 보다 넓은 범주 즉 인종, 국경, 시대를 초월하여 어떠한 색에 대하여 공통적으로 느끼는 감정이나 연상되는 이미지가 있음을 발견할 수 있다."
+   ],
+   "paraphrase": "색에 대한 연상은 개인의 경험이나 취향에 따라 다르지만, 집단·사회 안에서 공유되는 환경을 통해 인종·국경·시대를 넘어 공통적으로 나타나는 색 심상도 있다고 말한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이는 개인 차이와 집단·사회 안에서 공유되는 인종·국경·시대를 넘는 공통 색 심상이 있다는 근거 문장으로 받쳐진다. 갈래 질문의 '연상이 개인과 문화 집단 사이에서 어떤 성질을 가지는가'에 대해 개인 차와 집단 공유라는 성질을 말하므로 답할 수 있다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-target_theory-034": {
+   "branch": "target_theory",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W1575600572",
+    "source": "OpenAlex",
+    "title": "A Cross-Cultural Analysis of Symbolic Meanings of Color",
+    "titles": {},
+    "authors": [
+     "Hui-Chih Yu"
+    ],
+    "year": "2014",
+    "journal": "",
+    "publisher": "",
+    "issns": [],
+    "journal_id": "",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+    ],
+    "volume": "7",
+    "issue": "1",
+    "pages": "49-74",
+    "doi": "",
+    "url": "https://www.airitilibrary.com/Publication/Index/20709455-201404-201406190011-201406190011-49-74"
+   },
+   "query": {
+    "term": "cross-cultural color",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "The communicative qualities of a color can be defined in terms of natural and psychological associations.",
+    "This color symbolism arises from cultural, mythical, historical, religious, political, and linguistic associations."
+   ],
+   "paraphrase": "색의 의사소통 성질은 자연적 연상과 심리적 연상으로 정의될 수 있고, 색 상징은 문화·신화·역사·종교·정치·언어적 연상에서 생긴다고 말한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이의 자연적·심리적 연상으로 의사소통 성질을 정의한다는 내용과 문화·신화·역사·종교·정치·언어적 연상에서 색 상징이 생긴다는 내용이 근거 문장에 그대로 있어 뜻풀이가 받쳐진다. 색 연상의 성질과 구조를 말한 것으로 target_theory의 답 범위에 해당하며, 근거는 개인 간 차이나 문화 집단 간 성질까지 다루지는 않으므로 질문의 일부에 답한다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-target_theory-041": {
+   "branch": "target_theory",
+   "source": "KCI",
+   "bibliography": {
+    "paper_id": "kci:ART001818846",
+    "source": "KCI",
+    "title": "파란색의 연상성과 SF 영화에서 미래지향적 스토리의 연계성- Close Encounters of the Third Kind, E.T., Super 8, Prometheus를중심으로 -",
+    "titles": {
+     "original": "파란색의 연상성과 SF 영화에서 미래지향적 스토리의 연계성- Close Encounters of the Third Kind, E.T., Super 8, Prometheus를중심으로 -",
+     "foreign": "The connection of association of the blue and future- oriented story in SFmovie - Focused on Close Encounters of the Third Kind, E.T., Super 8, Prometheus -",
+     "english": "The connection of association of the blue and future- oriented story in SFmovie - Focused on Close Encounters of the Third Kind, E.T., Super 8, Prometheus -"
+    },
+    "authors": [
+     "김경애(경성대학교)"
+    ],
+    "year": "2013",
+    "journal": "커뮤니케이션디자인학연구",
+    "publisher": "(사)한국커뮤니케이션디자인협회 커뮤니케이션디자인학회",
+    "issns": [],
+    "journal_id": "",
+    "registration": "",
+    "categories": [
+     "정보디자인"
+    ],
+    "volume": "45",
+    "issue": "",
+    "pages": "151-162",
+    "doi": "",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001818846"
+   },
+   "query": {
+    "term": "색 연상",
+    "origin": "씨앗",
+    "field": "keyword",
+    "round": 1
+   },
+   "quotes": [
+    "파란색의 물리적 연상은 차가움과 수축성을 표현한다. 정서적 연상은 신비함과 희망을 말하며, 이성적연상의 경우, 창의성과 지식을 표현한다."
+   ],
+   "paraphrase": "이 논문은 파란색의 연상을 물리적·정서적·이성적 연상으로 나누어 살피고, 물리적 연상은 차가움과 수축성, 정서적 연상은 신비함과 희망, 이성적 연상은 창의성과 지식을 표현한다고 말한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이의 물리적·정서적·이성적 연상 구분과 각 연상의 내용이 근거 문장에 그대로 있어 받쳐진다. 논문은 파란색 연상의 구분과 성질을 말하므로 대상 분야 논의로서 질문의 일부(연상의 설명과 나눔)에 답하며, 개인·집단 간 성질은 다루지 않는다는 점을 이유에 적는다.",
+    "passed": true
+   },
+   "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+  },
+  "ev-target_theory-046": {
+   "branch": "target_theory",
+   "source": "KCI",
+   "bibliography": {
+    "paper_id": "kci:ART002110801",
+    "source": "KCI",
+    "title": "국내 색조화장품 감성 색이름 유형분류를 위한 연상작용 기반의 프레임워크 개발과 적용",
+    "titles": {
+     "original": "국내 색조화장품 감성 색이름 유형분류를 위한 연상작용 기반의 프레임워크 개발과 적용",
+     "foreign": "A Framework for the Sensibility Color Name Classification of Domestic Color Cosmetics based on Association",
+     "english": "A Framework for the Sensibility Color Name Classification of Domestic Color Cosmetics based on Association"
+    },
+    "authors": [
+     "서인경(연세대학교)",
+     "백경진(정화예술대학교)"
+    ],
+    "year": "2016",
+    "journal": "한국색채학회논문집",
+    "publisher": "한국색채학회",
+    "issns": [],
+    "journal_id": "",
+    "registration": "",
+    "categories": [
+     "미술"
+    ],
+    "volume": "30",
+    "issue": "2",
+    "pages": "81-95",
+    "doi": "http://dx.doi.org/10.17289/jkscs.30.2.201605.81",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002110801"
+   },
+   "query": {
+    "term": "color association",
+    "origin": "씨앗",
+    "field": "title",
+    "round": 1
+   },
+   "quotes": [
+    "포괄적 연상은 점진적 연상(1유형)과 직관적 연상(2유형)으로 나뉘고 제한적 연상은 구체적 연상(3유형), 감정적 연상(4유형), 감각적 연상(5유형)으로 분류된다."
+   ],
+   "paraphrase": "이 논문은 색이름 연상을 포괄적 연상(점진적·직관적)과 제한적 연상(구체적·감정적·감각적)으로 나누어 다섯 유형으로 분류한다고 말한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 색이름 연상을 포괄적(점진적·직관적)과 제한적(구체적·감정적·감각적)으로 나누어 다섯 유형으로 분류한다고 직접 말하므로 뜻풀이가 받쳐진다. 갈래 질문의 '연상을 어떻게 나누어 왔는지'에 해당하며, 대상 분야(색이름 연상)의 구조를 다룬 근거이므로 답한다.",
+    "passed": true
+   },
+   "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+  },
+  "ev-bridge-004": {
+   "branch": "bridge",
+   "source": "KCI",
+   "bibliography": {
+    "paper_id": "kci:ART001900132",
+    "source": "KCI",
+    "title": "영상의 색 분포를 이용한 영화 장면에 대한 시청자 정서 예측",
+    "titles": {
+     "original": "영상의 색 분포를 이용한 영화 장면에 대한 시청자 정서 예측",
+     "foreign": "Prediction of Emotion using Color Distribution of Movie Scene",
+     "english": "Prediction of Emotion using Color Distribution of Movie Scene"
+    },
+    "authors": [
+     "천효선(서울대학교 컴퓨터공학부)",
+     "장병탁(서울대학교)"
+    ],
+    "year": "2014",
+    "journal": "정보과학회 컴퓨팅의 실제 논문지",
+    "publisher": "한국정보과학회",
+    "issns": [],
+    "journal_id": "",
+    "registration": "",
+    "categories": [
+     "컴퓨터학"
+    ],
+    "volume": "20",
+    "issue": "8",
+    "pages": "467-471",
+    "doi": "",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001900132"
+   },
+   "query": {
+    "term": "색 분포",
+    "origin": "새로 씀",
+    "field": "title",
+    "round": 1
+   },
+   "quotes": [
+    "본 논문에서는 영화 영상의 색 분포를 기반으로 시청자의 정서를 추정하는 방법을 제안한다.",
+    "본 연구에서 제안하는 방법은 영화 영상으로부터 색을 샘플링하고 정서분포에서는 정서를 샘플링한 후 그 관계를 하이퍼네트워크 모델을 통해 학습한다."
+   ],
+   "paraphrase": "영화 영상의 색 분포로부터 시청자 정서를 확률적으로 추정하는 방법을 제안하며, 색과 정서를 샘플링한 뒤 하이퍼네트워크 모델로 둘의 관계를 학습한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거는 영화 영상의 색 분포라는 이미지 색 자료에 하이퍼네트워크라는 통계·계산 모형을 적용해 정서를 추정한 선례이므로 대상 분야 자료에 방법 분야의 방법을 쓴 경우에 해당한다. 뜻풀이의 확률적 추정은 근거 문장의 샘플링과 학습 서술로 받쳐진다.",
+    "passed": true
+   },
+   "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+  },
+  "ev-criteria-003": {
+   "branch": "criteria",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W7166796492",
+    "source": "OpenAlex",
+    "title": "Lexical Availability and Human Distributional Agreement in GPT-4o’s Color Naming",
+    "titles": {},
+    "authors": [
+     "Anna Feldman",
+     "Jing Peng"
+    ],
+    "year": "2026",
+    "journal": "Joint Conference on Lexical and Computational Semantics",
+    "publisher": "Association for Computational Linguistics",
+    "issns": [],
+    "journal_id": "S4306420406",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+    ],
+    "volume": "",
+    "issue": "",
+    "pages": "136-147",
+    "doi": "https://doi.org/10.18653/v1/2026.starsem-conference.9",
+    "url": "https://doi.org/10.18653/v1/2026.starsem-conference.9"
+   },
+   "query": {
+    "term": "color naming agreement",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "Using hue wheels, fixed basic categories, low-chroma hue lines, and dense binned CIELAB grids, we separate lexical availability of color terms from distributional agreement with human color naming.",
+    "We evaluate GPT-4o's color naming across nine languages using both synthetic and human-derived stimuli."
+   ],
+   "paraphrase": "모델의 색 이름 짓기를 사람의 색 이름 분포와 대조해, 색 용어의 어휘 가용성과 사람 색 이름 짓기와의 분포 일치를 나누어 판단한다(대상은 아홉 언어의 GPT-4o 색 이름 짓기).",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 색 용어의 어휘 가용성과 사람 색 명명과의 분포 일치를 분리해 평가한다고 밝히고, 아홉 언어에서 사람 유래 자극과 대조한다고 적어 뜻풀이를 받친다. 사람 색 명명 분포와 대조해 판정하는 방법을 보여주므로 answer_scope에 답하며, 분야가 달라도 묻지 않는다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-criteria-006": {
+   "branch": "criteria",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2079145959",
+    "source": "OpenAlex",
+    "title": "A Discrete Model for Color Naming",
+    "titles": {},
+    "authors": [
+     "Gloria Menegaz",
+     "Arnaud Le Troter",
+     "Jean Séqueira",
+     "Jean-Marc Boï"
+    ],
+    "year": "2006",
+    "journal": "EURASIP Journal on Advances in Signal Processing",
+    "publisher": "Springer Science+Business Media",
+    "issns": [
+     "1110-8657",
+     "1687-0433",
+     "1687-6172",
+     "1687-6180"
+    ],
+    "journal_id": "S35920007",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+    ],
+    "volume": "2007",
+    "issue": "1",
+    "pages": "029125",
+    "doi": "https://doi.org/10.1155/2007/29125",
+    "url": "https://doi.org/10.1155/2007/29125"
+   },
+   "query": {
+    "term": "color naming agreement",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "Model validation is performed both directly, through the comparison of the predicted membership values to the subjective counterparts, as evaluated via another psychophysical test (Experiment 2)"
+   ],
+   "paraphrase": "모델이 예측한 색 이름 소속도를 별도 심리물리 실험(Experiment 2)에서 얻은 주관적 값과 직접 비교하여 검증한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 예측된 소속도를 별도 심리물리 실험의 주관적 값과 직접 비교해 검증한다고 명시하므로 뜻풀이가 받쳐지고, 이는 사람 판정과의 비교라는 answer_scope에 해당한다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-criteria-009": {
+   "branch": "criteria",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2078522365",
+    "source": "OpenAlex",
+    "title": "Unconstrained web-based color naming experiment",
+    "titles": {},
+    "authors": [
+     "Nathan M. Moroney"
+    ],
+    "year": "2003",
+    "journal": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+    "publisher": "SPIE",
+    "issns": [
+     "0277-786X",
+     "1996-756X"
+    ],
+    "journal_id": "S183492911",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+    ],
+    "volume": "5008",
+    "issue": "",
+    "pages": "36-36",
+    "doi": "https://doi.org/10.1117/12.472013",
+    "url": "https://doi.org/10.1117/12.472013"
+   },
+   "query": {
+    "term": "color naming agreement",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "This web-based study uses a distributed design to collect a small number of names from a large number of observers.",
+    "The data from over 700 participants results in CIELAB hues and lightnesses for the basic colors that agree with previous investigations as well as those investigations agree with each other."
+   ],
+   "paraphrase": "이 논문은 웹에서 많은 관찰자에게서 색 이름을 적게 모으는 방식을 썼고, 700명 이상의 응답으로 얻은 기본색의 CIELAB 색상·명도가 기존 연구와 일치하며 기존 연구끼리도 서로 일치한다고 보고한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 700명 이상의 응답 결과를 기존 연구와 대조해 일치함을 보고하므로 외부 기준과의 대조로 결과를 검증한 방법에 답한다. 뜻풀이의 웹 수집 방식 설명도 근거 문장으로 받쳐진다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-criteria-010": {
+   "branch": "criteria",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W4280630363",
+    "source": "OpenAlex",
+    "title": "Color associations in landscape design and subscription levels to these associations",
+    "titles": {},
+    "authors": [
+     "Emine Tarakçı Eren",
+     "Elif Merve Alpak",
+     "Tuğba Düzenli"
+    ],
+    "year": "2022",
+    "journal": "Environmental Science and Pollution Research",
+    "publisher": "Springer Science+Business Media",
+    "issns": [
+     "0944-1344",
+     "1614-7499"
+    ],
+    "journal_id": "S87561820",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Social Psychology"
+    ],
+    "volume": "29",
+    "issue": "47",
+    "pages": "70842-70861",
+    "doi": "https://doi.org/10.1007/s11356-022-20819-5",
+    "url": "https://doi.org/10.1007/s11356-022-20819-5"
+   },
+   "query": {
+    "term": "color association survey",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "In the first stage, a literature review was conducted to determine the associations that landscape colors evoke in individuals and each association was converted into a statement for each color.",
+    "In the second stage, the final 5-point Likert-type survey form was applied to the expert group (N = 200) and the participants (N = 200) to determine the agreement of these two groups with the associations."
+   ],
+   "paraphrase": "이 논문은 조경 색이 사람에게 일으키는 연상을 문헌 검토로 정해 5점 리커트 설문 문항으로 만들고, 같은 설문을 전문가 집단과 참여자 집단(각 200명)에 적용해 두 집단이 연상에 동의하는 정도를 비교했다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 문헌 검토로 연상을 정해 5점 리커트 설문을 전문가 200명과 참여자 200명에게 같이 적용해 두 집단의 동의 정도를 정했다고 적고 있어 뜻풀이가 받쳐진다. 사람 판정을 설문으로 모아 집단 간 비교하는 방법을 보여 주므로 답의 일부에 해당하지만, 웹 이미지 색 분포 추정 결과와 대조하는 방법은 아니다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-criteria-014": {
+   "branch": "criteria",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W4392667197",
+    "source": "OpenAlex",
+    "title": "Color-Emotion Associations in Art: Fuzzy Approach",
+    "titles": {},
+    "authors": [
+     "Muragul Muratbekova",
+     "Pakizar Shamoi"
+    ],
+    "year": "2024",
+    "journal": "IEEE Access",
+    "publisher": "Institute of Electrical and Electronics Engineers",
+    "issns": [
+     "2169-3536"
+    ],
+    "journal_id": "S2485537415",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Social Psychology"
+    ],
+    "volume": "12",
+    "issue": "",
+    "pages": "37937-37956",
+    "doi": "https://doi.org/10.1109/access.2024.3375361",
+    "url": "https://doi.org/10.1109/access.2024.3375361"
+   },
+   "query": {
+    "term": "color association validation",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "We conducted a 2AFC experiment involving human subjects to evaluate the proposed method.",
+    "The average hit rate of 0.77 indicates a significant correlation between the method's predictions and human perception."
+   ],
+   "paraphrase": "이 논문은 제안한 색-감정 연상 방법의 예측을 2AFC 실험으로 사람들에게 평가받았고, 평균 적중률 0.77이 예측과 사람의 지각 사이의 상관을 보였다고 보고한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 제안 방법의 예측을 2AFC 사람 실험으로 평가했고 적중률 0.77이 예측과 사람 지각 사이의 상관을 보였다고 명시하므로, 사람 판정과의 대조라는 답하는 방법에 해당하며 뜻풀이도 근거 문장으로 받쳐진다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-criteria-015": {
+   "branch": "criteria",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W7165013867",
+    "source": "OpenAlex",
+    "title": "Is “sky” bluer than “grass” is green? Word–color associations dataset for cognitive science",
+    "titles": {},
+    "authors": [
+     "Eldad Keha",
+     "Avishai Henik",
+     "Eyal Kalanthroff"
+    ],
+    "year": "2026",
+    "journal": "Behavior Research Methods",
+    "publisher": "Springer Science+Business Media",
+    "issns": [
+     "1554-351X",
+     "1554-3528"
+    ],
+    "journal_id": "S137478622",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+    ],
+    "volume": "58",
+    "issue": "7",
+    "pages": "202",
+    "doi": "https://doi.org/10.3758/s13428-026-03084-z",
+    "url": "https://doi.org/10.3758/s13428-026-03084-z"
+   },
+   "query": {
+    "term": "color association validation",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "In Experiment 2, we validated the dataset in a UK sample (N = 568) using a manual semantic Stroop task, in which words were presented in congruent or incongruent colors.",
+    "Across the validation experiments, subjective association strength was related to the objective semantic Stroop effect."
+   ],
+   "paraphrase": "단어-색 연상 자료를 영국 표본에서 의미 스트루프 과제로 검증했고, 주관적 연상 강도가 객관적 의미 스트루프 효과와 관련되었다고 보고한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이의 영국 표본 의미 스트루프 검증과 주관적 연상 강도와 객관적 효과의 관련은 근거 문장에 받쳐지고, 사람의 색 연상 판정이나 설문 자료와 대조해 결과를 검증한 방법에 해당하므로 criteria 질문에 답한다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-criteria-017": {
+   "branch": "criteria",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2755469411",
+    "source": "OpenAlex",
+    "title": "Grounding lexical diversity in human judgments",
+    "titles": {},
+    "authors": [
+     "Scott Jarvis"
+    ],
+    "year": "2017",
+    "journal": "Language Testing",
+    "publisher": "SAGE Publishing",
+    "issns": [
+     "0265-5322",
+     "1477-0946"
+    ],
+    "journal_id": "S10038439",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Developmental and Educational Psychology"
+    ],
+    "volume": "34",
+    "issue": "4",
+    "pages": "537-553",
+    "doi": "https://doi.org/10.1177/0265532217710632",
+    "url": "https://doi.org/10.1177/0265532217710632"
+   },
+   "query": {
+    "term": "human judgment",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "The present study tests whether this is true and specifically whether untrained human raters will show high levels of inter-rater reliability in their judgments of the levels of LD found in 60 texts extracted from a corpus of narratives written in English by a mix of language learners and native speakers.",
+    "The proposed method begins with human judgments of a representative subsample of a corpus, proceeds to a statistical model of objective measures that accurately predicts the human judgments, and ends with a multidimensional, corpus-specific automated measure that outputs reliable estimates of how a reliable group of human judges would rate the levels of LD in the texts of that corpus."
+   ],
+   "paraphrase": "자동 측정치를 사람 판정과 대조하는 절차로, 일부 표본에 대한 사람 판정을 먼저 얻고 객관적 측정치로 그 판정을 예측하는 통계 모형을 세운 뒤 자동 측정을 만든다. 대상은 영어 서사 텍스트 60개에 대한 비전문 평정자들의 판정 일치도이다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장은 일부 표본에 대한 사람 판정을 얻고, 그 판정을 객관적 측정치로 예측하는 통계 모형을 세운 뒤 자동 측정을 만든다고 말하며, 이는 결과를 사람 판정과 대조하는 방법에 해당한다. 뜻풀이의 대상(영어 서사 텍스트 60개에 대한 비전문 평정자의 판정 일치도)도 첫 번째 근거 문장으로 뒷받침된다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-criteria-019": {
+   "branch": "criteria",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2495633339",
+    "source": "OpenAlex",
+    "title": "Russian color names: Mapping into a perceptual color space",
+    "titles": {},
+    "authors": [
+     "О.В. Сафуанова",
+     "Nina N. Korzh"
+    ],
+    "year": "2007",
+    "journal": "John Benjamins Publishing Company eBooks",
+    "publisher": "John Benjamins Publishing Company",
+    "issns": [],
+    "journal_id": "S4306463494",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+    ],
+    "volume": "",
+    "issue": "",
+    "pages": "55-74",
+    "doi": "https://doi.org/10.1075/z.137.06saf",
+    "url": "https://doi.org/10.1075/z.137.06saf"
+   },
+   "query": {
+    "term": "color naming agreement",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "It also indicates consensus, or the degree of agreement between subjects in their color naming, while enabling one to rank the colorterm conceptions in order of denotative precision.",
+    "The purpose of the present study was to determine foci for the basic and frequently used non-basic, compound, and modified Russian color terms, as well as to assess their denotative precision ."
+   ],
+   "paraphrase": "러시아어 색채어를 대상으로, 피험자들의 색 명명에서 나타난 합의 정도(일치도)로 색채어의 지시적 정밀도를 가늠하고 순위를 매긴다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장은 피험자들의 색 명명 간 합의 정도로 색채어의 지시적 정밀도를 가늠하고 순위를 매긴다고 말하므로 뜻풀이가 받쳐진다. 사람의 색 명명 자료로 결과의 정밀도를 판정하는 방법을 제시하므로 답 범위의 일부에 답한다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-bridge-006": {
+   "branch": "bridge",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W2270878873",
+    "source": "OpenAlex",
+    "title": "Colors -- Messengers of Concepts: Visual Design Mining for Learning Color Semantics",
+    "titles": {},
+    "authors": [
+     "Ali Jahanian",
+     "Shaiyan Keshvari",
+     "S. V. N. Vishwanathan",
+     "Jan P. Allebach"
+    ],
+    "year": "2017",
+    "journal": "ACM Transactions on Computer-Human Interaction",
+    "publisher": "Association for Computing Machinery",
+    "issns": [
+     "1073-0516",
+     "1557-7325"
+    ],
+    "journal_id": "S89276529",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Social Psychology"
+    ],
+    "volume": "24",
+    "issue": "1",
+    "pages": "1-39",
+    "doi": "https://doi.org/10.1145/3009924",
+    "url": "https://doi.org/10.1145/3009924"
+   },
+   "query": {
+    "term": "color semantics",
+    "origin": "용어표",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "We adopt an extension to Latent Dirichlet Allocation (LDA) topic modeling, called LDA-dual, to infer a set of color-word topics over a corpus of 2,654 magazine covers spanning 71 distinct titles and 12 genres.",
+    "The results of our crowdsourcing experiments confirm that the model is able to successfully discover the associations between colors and linguistic concepts."
+   ],
+   "paraphrase": "잡지 표지 2,654개 이미지 자료에 LDA-dual 주제 모형(통계 모형)을 적용해 색과 단어를 잇는 주제를 추정했고, 크라우드소싱 실험에서 색과 언어 개념 사이의 연관을 찾아냈다고 확인했다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 잡지 표지 이미지 자료에 LDA-dual 주제 모형을 적용해 색과 단어의 연관을 추정했다고 명시하므로 뜻풀이가 받쳐진다. 대상 분야 자료에 통계 모형 방법을 쓴 선례이므로 answer_scope에 해당하며, 결과의 질은 묻지 않으므로 답한다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-bridge-007": {
+   "branch": "bridge",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W7222732715",
+    "source": "OpenAlex",
+    "title": "Word-color association from large-scale online data: Methodology and applications",
+    "titles": {},
+    "authors": [
+     "Sungpil Wang",
+     "Juyong M. Park"
+    ],
+    "year": "2026",
+    "journal": "PLoS ONE",
+    "publisher": "Public Library of Science",
+    "issns": [
+     "1932-6203"
+    ],
+    "journal_id": "S202381698",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+    ],
+    "volume": "21",
+    "issue": "10",
+    "pages": "e0360407-e0360407",
+    "doi": "https://doi.org/10.1371/journal.pone.0360407",
+    "url": "https://doi.org/10.1371/journal.pone.0360407"
+   },
+   "query": {
+    "term": "word color association",
+    "origin": "고정",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "Here we propose a framework that overcomes these limitations via the use of freely accessible large-scale web image data, and fully transparent and reproducible methods that allow one to build color associations for almost any given word."
+   ],
+   "paraphrase": "이 논문은 무료로 접근 가능한 대규모 웹 이미지 데이터와 투명하고 재현 가능한 방법을 써서 거의 모든 단어에 대한 색 연상을 만드는 틀을 제안한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 무료 웹 이미지 데이터와 투명하고 재현 가능한 방법으로 거의 모든 단어의 색 연상을 만든다고 말해 뜻풀이를 받친다. 웹 이미지 데이터에 재현 가능한 방법을 적용해 단어-색 연상을 추정한 선례이므로 대상 분야 자료에 방법 분야의 방법을 쓴 선례로서 갈래 질문에 답한다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-bridge-009": {
+   "branch": "bridge",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W4309758167",
+    "source": "OpenAlex",
+    "title": "Color2Vec: Web-Based Modeling of Word-Color Association with Sociocultural Contexts",
+    "titles": {},
+    "authors": [
+     "Long Xu",
+     "Su Jin Park",
+     "Sangwon Lee"
+    ],
+    "year": "2023",
+    "journal": "ACM Transactions on Computer-Human Interaction",
+    "publisher": "Association for Computing Machinery",
+    "issns": [
+     "1073-0516",
+     "1557-7325"
+    ],
+    "journal_id": "S89276529",
+    "registration": "",
+    "categories": [
+     "Social Sciences > Psychology > Social Psychology"
+    ],
+    "volume": "30",
+    "issue": "4",
+    "pages": "1-29",
+    "doi": "https://doi.org/10.1145/3571816",
+    "url": "https://doi.org/10.1145/3571816"
+   },
+   "query": {
+    "term": "word color association",
+    "origin": "고정",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "We propose a search-engine-based color palette generator inspired by Natural Language Processing algorithms that filter and cluster semantically related words.",
+    "The post-evaluation reveals that our results not only faithfully realize the given keywords but are notable indicators of inter-group dynamics; the differential recognition of the other group's identity colors reflects the direction of historic, geographic, or cultural influence."
+   ],
+   "paraphrase": "검색 엔진 기반으로 단어와 관련된 색 팔레트를 만드는 방법을 제안하며, 이는 의미상 관련된 단어를 걸러 묶는 자연어 처리 알고리즘에서 착안했고, 사후 평가에서 주어진 키워드를 충실히 반영한 결과를 보였다고 한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장이 검색 엔진 기반 색 팔레트 생성기를 NLP의 의미 군집화 알고리즘에서 착안해 단어와 색의 연상을 모형화했다고 밝히고, 사후 평가에서 키워드를 충실히 반영했다고 하므로 대상 분야 자료에 방법 분야의 방법을 쓴 선례에 해당한다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-bridge-013": {
+   "branch": "bridge",
+   "source": "OpenAlex",
+   "bibliography": {
+    "paper_id": "openalex:W1862705854",
+    "source": "OpenAlex",
+    "title": "K-means 알고리즘과 이미지 히스토그램을 이용한 WWW에서의 이미지 검색",
+    "titles": {},
+    "authors": [
+     "전우경",
+     "이일병"
+    ],
+    "year": "2008",
+    "journal": "한국정보과학회 학술발표논문집",
+    "publisher": "",
+    "issns": [],
+    "journal_id": "S4306495870",
+    "registration": "",
+    "categories": [
+     "Physical Sciences > Computer Science > Computer Vision and Pattern Recognition"
+    ],
+    "volume": "35",
+    "issue": "",
+    "pages": "227-231",
+    "doi": "",
+    "url": "http://www.dbpia.co.kr/Journal/ArticleDetail/908774"
+   },
+   "query": {
+    "term": "이미지 검색",
+    "origin": "새로 씀",
+    "field": "search",
+    "round": 1
+   },
+   "quotes": [
+    "본 논문에서는 K-means 알고리즘을 이용하여 질의어로 검색된 문서를 클러스터링 한 후, 그 문서에 속한 이미지의 히스토그램정보를 이용하여 재 클러스터링을 함으로서 사용자가 훨씬 빠르고 간편하게 원하는 이미지를 검색할 수 있는 방법을 제안한다."
+   ],
+   "paraphrase": "질의어로 검색된 웹 이미지 문서를 K-means로 클러스터링한 뒤, 그 문서의 이미지 히스토그램 정보로 다시 클러스터링하는 방법을 제안한다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "뜻풀이는 근거 문장의 K-means 클러스터링과 이미지 히스토그램 재클러스터링 내용과 일치한다. 웹 이미지 검색 결과에 K-means라는 컴퓨터 분석 방법을 적용한 선례이므로 bridge 질문의 방법 적용 선례에 답한다. 단어와 색의 연상을 추정했는지는 근거에 없으나 answer_scope는 선례 여부만 묻는다.",
+    "passed": true
+   },
+   "attribution": ""
+  },
+  "ev-bridge-015": {
+   "branch": "bridge",
+   "source": "KCI",
+   "bibliography": {
+    "paper_id": "kci:ART002810186",
+    "source": "KCI",
+    "title": "머신러닝과 KSCA를 활용한 디지털 사진의 색 분석 -한국 자연 풍경 낮과 밤 사진을 중심으로-",
+    "titles": {
+     "original": "머신러닝과 KSCA를 활용한 디지털 사진의 색 분석 -한국 자연 풍경 낮과 밤 사진을 중심으로-",
+     "foreign": "Color Analyses on Digital Photos Using Machine Learning and KSCA - Focusing on Korean Natural Daytime/nighttime Scenery -",
+     "english": "Color Analyses on Digital Photos Using Machine Learning and KSCA - Focusing on Korean Natural Daytime/nighttime Scenery -"
+    },
+    "authors": [
+     "권희은(성균관대학교 대학원)",
+     "구자준(성균관대학교)"
+    ],
+    "year": "2022",
+    "journal": "트랜스-",
+    "publisher": "트랜스미디어연구소",
+    "issns": [],
+    "journal_id": "",
+    "registration": "",
+    "categories": [
+     "뉴미디어"
+    ],
+    "volume": "12",
+    "issue": "",
+    "pages": "51-79",
+    "doi": "http://dx.doi.org/10.23086/trans.2022.12.03",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002810186"
+   },
+   "query": {
+    "term": "색 분포",
+    "origin": "용어표",
+    "field": "keyword",
+    "round": 1
+   },
+   "quotes": [
+    "대상이 된 이미지는 한국 내의 자연풍광을 다룬 사진들로 머신러닝을 활용해 낮과 밤이 어떤 색으로 표현되는지 알아보고, KSCA를 통해 색 빈도를 도출하여 두 결과를 비교, 분석하였다."
+   ],
+   "paraphrase": "한국 자연풍경 사진을 대상으로 머신러닝과 KSCA로 낮과 밤 사진의 색을 분석했다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장에 한국 자연풍광 사진을 머신러닝과 KSCA로 색 분석했다고 되어 있어 뜻풀이가 받쳐진다. 이미지 색 분포 자료에 컴퓨터 분석 방법을 적용한 선례이므로 answer_scope에 답한다. 단어 연상 추정이나 결과는 묻지 않으므로 대상이 먼 점은 거르는 이유가 되지 않는다.",
+    "passed": true
+   },
+   "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+  },
+  "ev-bridge-016": {
+   "branch": "bridge",
+   "source": "KCI",
+   "bibliography": {
+    "paper_id": "kci:ART001900132",
+    "source": "KCI",
+    "title": "영상의 색 분포를 이용한 영화 장면에 대한 시청자 정서 예측",
+    "titles": {
+     "original": "영상의 색 분포를 이용한 영화 장면에 대한 시청자 정서 예측",
+     "foreign": "Prediction of Emotion using Color Distribution of Movie Scene",
+     "english": "Prediction of Emotion using Color Distribution of Movie Scene"
+    },
+    "authors": [
+     "천효선(서울대학교 컴퓨터공학부)",
+     "장병탁(서울대학교)"
+    ],
+    "year": "2014",
+    "journal": "정보과학회 컴퓨팅의 실제 논문지",
+    "publisher": "한국정보과학회",
+    "issns": [],
+    "journal_id": "",
+    "registration": "",
+    "categories": [
+     "컴퓨터학"
+    ],
+    "volume": "20",
+    "issue": "8",
+    "pages": "467-471",
+    "doi": "",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001900132"
+   },
+   "query": {
+    "term": "색 분포",
+    "origin": "용어표",
+    "field": "title",
+    "round": 1
+   },
+   "quotes": [
+    "본 논문에서는 영화 영상의 색 분포를 기반으로 시청자의 정서를 추정하는 방법을 제안한다.",
+    "본 연구에서 제안하는 방법은 영화 영상으로부터 색을 샘플링하고 정서분포에서는 정서를 샘플링한 후 그 관계를 하이퍼네트워크 모델을 통해 학습한다."
+   ],
+   "paraphrase": "영화 영상의 색 분포 자료에 하이퍼네트워크 모델을 적용해 색과 시청자 정서의 관계를 학습하고 정서를 확률적으로 추정했다.",
+   "check": {
+    "paraphrase_supported": "예",
+    "answers_question": "예",
+    "reasons": "근거 문장은 영화 영상의 색 분포 자료에 하이퍼네트워크 모델을 적용해 색과 정서의 관계를 학습한다고 말하므로 뜻풀이가 받쳐진다. 대상은 영화 장면과 시청자 정서로 웹 이미지 색 분포와 다르지만, answer_scope는 대상 분야 자료에 방법 분야의 방법을 쓴 선례이므로 대상이 멀다는 이유로 거르지 않으며 답에 해당한다.",
+    "passed": true
+   },
+   "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+  }
+ },
+ "unused_passed": {
+  "target_theory": {
+   "ev-target_theory-001": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2979853455",
+     "source": "OpenAlex",
+     "title": "감정 어휘와 얼굴 표정에 관한 색채 연상",
+     "titles": {},
+     "authors": [
+      "이다솜",
+      "정레아",
+      "박영경"
+     ],
+     "year": "2018",
+     "journal": "한국색채학회 학술대회",
+     "publisher": "",
+     "issns": [],
+     "journal_id": "S4306495332",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "",
+     "issue": "",
+     "pages": "131-135",
+     "doi": "",
+     "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07553193"
+    },
+    "query": {
+     "term": "색채 연상",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "그 결과, 감정 어휘와 그에 대응하는 표정에 따라 연상되는 색채의 결과는 큰 차이가 없었으나, 각각의 감정에 따라 색상별 특징을 나타내는 결과를 보였다.",
+     "본 연구는 감정을 나타내는 어휘와 표정에 따라 연상되는 색채가 다를 것이라는 가설을 기초로 일본의 남녀 40명을 대상으로 연구한 선행논문 (Takahashi & Kawabata, 2017)의 실험 설계를 인용하였다."
+    ],
+    "paraphrase": "감정 어휘와 그에 대응하는 표정에 따라 연상되는 색채는 큰 차이가 없으나 감정마다 색상별 특징이 나타난다고 보고하며, 연구 대상은 일본의 남녀 40명이다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "뜻풀이의 감정 어휘와 표정에 따른 연상 색채는 큰 차이가 없으나 감정마다 색상별 특징이 나타난다는 내용과 일본 남녀 40명 대상이라는 점이 근거 문장에 그대로 있다. 이 근거는 단어와 표정이 불러일으키는 색 연상의 성질(감정별 차이와 집단 수준의 특징)을 다루므로 갈래 질문의 일부에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-003": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W4389941972",
+     "source": "OpenAlex",
+     "title": "Color Semantics in Human Cognition",
+     "titles": {},
+     "authors": [
+      "Karen B. Schloss"
+     ],
+     "year": "2023",
+     "journal": "Current Directions in Psychological Science",
+     "publisher": "SAGE Publishing",
+     "issns": [
+      "0963-7214",
+      "1467-8721"
+     ],
+     "journal_id": "S114020440",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+     ],
+     "volume": "33",
+     "issue": "1",
+     "pages": "58-67",
+     "doi": "https://doi.org/10.1177/09637214231208189",
+     "url": "https://doi.org/10.1177/09637214231208189"
+    },
+    "query": {
+     "term": "color semantics",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "People have associations between colors and concepts that influence the way they interpret color meaning in information visualizations (e.g., charts, maps, diagrams).",
+     "These associations are not limited to concrete objects (e.g., fruits, vegetables); even abstract concepts, like sleeping and driving, have systematic color-concept associations."
+    ],
+    "paraphrase": "색과 개념 사이의 연상은 구체적 대상뿐 아니라 잠자기·운전 같은 추상 개념에도 체계적으로 존재한다고 말한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "뜻풀이는 색-개념 연상이 구체적 대상뿐 아니라 잠자기·운전 같은 추상 개념에도 체계적으로 존재한다는 내용인데, 근거 문장이 정확히 이를 말하고 있다. 갈래 질문의 '연상의 성질'(체계성, 대상 범위)을 다루므로 answer_scope에 닿는다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-004": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2063369288",
+     "source": "OpenAlex",
+     "title": "Analysis of cross‐cultural color emotion",
+     "titles": {},
+     "authors": [
+      "Xiao‐Ping Gao",
+      "John Haozhong Xin",
+      "Tetsuya Sato",
+      "Aran Hansuebsai",
+      "Marcello Scalzo",
+      "Kanji Kajiwara",
+      "Shing‐Sheng Guan",
+      "J. Valldeperas",
+      "Manuel José Lis Arias",
+      "Monica Billger"
+     ],
+     "year": "2007",
+     "journal": "Color Research & Application",
+     "publisher": "Wiley",
+     "issns": [
+      "0361-2317",
+      "1520-6378"
+     ],
+     "journal_id": "S920941",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "32",
+     "issue": "3",
+     "pages": "223-229",
+     "doi": "https://doi.org/10.1002/col.20321",
+     "url": "https://doi.org/10.1002/col.20321"
+    },
+    "query": {
+     "term": "cross-cultural color",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "The 12 emotion variables could be divided into four categories, namely, activity index, potency index, definition index, and temperature index.",
+     "For each variable, there is no distinct difference among different region groups."
+    ],
+    "paraphrase": "색 감정(color emotion) 변수 12개가 활동, 힘, 명확성, 온도의 네 범주로 나뉘며, 각 변수에서 지역 집단 간 뚜렷한 차이는 없다고 보고한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 12개 감정 변수가 네 범주로 나뉘고 지역 집단 간 뚜렷한 차이가 없다고 말하므로 뜻풀이를 받친다. 갈래 질문은 연상의 설명과 개인·문화 집단 간 성질을 묻는데, 이 근거는 색 감정 변수의 구조와 문화 간 차이의 정도를 다루므로 질문의 일부(구조와 문화 집단 간 성질)에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-005": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2097039984",
+     "source": "OpenAlex",
+     "title": "Managing Images in Different Cultures: A Cross-National Study of Color Meanings and Preferences",
+     "titles": {},
+     "authors": [
+      "Thomas J. Madden",
+      "Kelly Hewett",
+      "Martin S. Roth"
+     ],
+     "year": "2000",
+     "journal": "Journal of International Marketing",
+     "publisher": "SAGE Publishing",
+     "issns": [
+      "1069-031X",
+      "1547-7215"
+     ],
+     "journal_id": "S119908498",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "8",
+     "issue": "4",
+     "pages": "90-107",
+     "doi": "https://doi.org/10.1509/jimk.8.4.90.19795",
+     "url": "https://doi.org/10.1509/jimk.8.4.90.19795"
+    },
+    "query": {
+     "term": "color meaning",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "The results show cross-cultural patterns of both similarity and dissimilarity in color preferences and color meaning associations."
+    ],
+    "paraphrase": "색 선호와 색 의미 연상에는 문화 간에 유사성과 차이가 함께 나타난다고 보고한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 색 선호와 색 의미 연상에 문화 간 유사성과 차이가 함께 나타난다고 명시하므로 뜻풀이가 받쳐진다. 이는 색 연상의 문화 간 성질을 다룬 대상 분야 논의이며, 8개국 비교 연구이므로 다른 나라 학계의 대상 논의에 해당해 갈래 질문의 일부에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-006": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2997703581",
+     "source": "OpenAlex",
+     "title": "색을 연상하는 경험적 요인에 따른 감성 평가법에 관한 연구(1)-도시와 자연의 연상색채 차이를 중심으로-",
+     "titles": {},
+     "authors": [
+      "김선화"
+     ],
+     "year": "2016",
+     "journal": "Journal of Basic Design & Art",
+     "publisher": "Korean Society of Basic Design & Art",
+     "issns": [
+      "1598-8635",
+      "2713-5993"
+     ],
+     "journal_id": "S2765058360",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "17",
+     "issue": "4",
+     "pages": "29-40",
+     "doi": "",
+     "url": "http://kiss.kstudy.com/thesis/thesis-view.asp?key=3466545"
+    },
+    "query": {
+     "term": "단어 색 연상",
+     "origin": "고정",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "‘자연’ 또는 ‘도시’와 함께 연상 색상으로서 녹색(자연:75%)과 회색(도시:75%)을 떠올리는 피험자들이 비교적 많았다.",
+     "이는 자극이 제시된 짧은 시간(학습적 경험)으로도 색사용에 영향을 주었다고 보여 진다."
+    ],
+    "paraphrase": "‘자연’과 ‘도시’ 제시어에 대해 녹색과 회색을 연상 색으로 떠올린 피험자가 비교적 많았다고 보고하며, 짧은 자극 제시도 학습적 경험으로서 색 사용에 영향을 준 것으로 보인다고 한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "뜻풀이는 '자연'과 '도시' 제시어에 녹색과 회색을 연상한 피험자가 많았고 짧은 자극도 색 사용에 영향을 준 것으로 보인다는 근거 문장으로 받쳐진다. 이 근거는 색 연상의 성질(제시어에 따른 연상 색의 집중, 짧은 학습적 경험의 영향)을 다루므로 대상 분야 질문의 일부에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-008": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2981029118",
+     "source": "OpenAlex",
+     "title": "성경에 나타난 색 이미지 연구 :청색을 중심으로",
+     "titles": {},
+     "authors": [
+      "주미경"
+     ],
+     "year": "2012",
+     "journal": "디자인지식저널",
+     "publisher": "Korea Design Knowledge Society",
+     "issns": [
+      "2092-7045"
+     ],
+     "journal_id": "S4306495591",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "23",
+     "issue": "",
+     "pages": "109-117",
+     "doi": "",
+     "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02000457"
+    },
+    "query": {
+     "term": "색 연상",
+     "origin": "씨앗",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "괴테의 색채론 Zur farbenlebre에서는 볼 수 없는 색은 존재하지 않는 색이며 인간에게 고유한 현상인 색인식의 주관성과 문화적 차를 강조하였다."
+    ],
+    "paraphrase": "초록은 괴테의 색채론이 볼 수 없는 색은 존재하지 않는 색이라고 보았고, 인간에게 고유한 현상인 색인식에 주관성과 문화적 차가 있다고 강조했다고 전한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 괴테 색채론이 볼 수 없는 색은 존재하지 않는 색이라 했고, 색인식의 주관성과 문화적 차를 강조했다고 적는다. 뜻풀이의 내용과 일치한다. 갈래 질문의 '개인과 문화 집단 사이의 성질'(주관성, 문화적 차)과 대상 분야 논의의 성질 진술에 답하므로 예로 둔다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-009": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2465068691",
+     "source": "OpenAlex",
+     "title": "색각이상자의 색채 감성 연상",
+     "titles": {},
+     "authors": [
+      "우성주",
+      "박종욱"
+     ],
+     "year": "2013",
+     "journal": "감성과학",
+     "publisher": "",
+     "issns": [
+      "1226-8593",
+      "2383-613X"
+     ],
+     "journal_id": "S4306493918",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "16",
+     "issue": "4",
+     "pages": "557-566",
+     "doi": "",
+     "url": "https://koasas.kaist.ac.kr/handle/10203/202748"
+    },
+    "query": {
+     "term": "색채 연상",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "정상인 집단의 좋아하는 색은 파랑과 빨강이고, 행복한 색은 노랑이며, 친근한 색은 초록이었다.",
+     "색각이상자 집단은 좋아하는 색으로 파랑을, 행복한 색으로 노랑을, 친근한 색으로 파랑을 선택하였다."
+    ],
+    "paraphrase": "색각 특성에 따라 나눈 정상인 집단과 색각이상자 집단은 좋아하는 색, 행복한 색, 친근한 색 항목에서 서로 다른 색을 골랐다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장이 색각 특성별 집단(정상인, 색각이상자)이 좋아하는 색, 행복한 색, 친근한 색 등에서 서로 다른 색을 골랐다고 직접 보여주므로 뜻풀이가 받쳐진다. 색 연상이 개인 집단(색각 특성) 사이에서 달라진다는 점은 대상 분야의 성질에 대한 논의로 answer_scope에 해당하며, 한 연구의 사례라도 포함된다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-010": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2108548260",
+     "source": "OpenAlex",
+     "title": "Cross-Cultural Color-Odor Associations",
+     "titles": {},
+     "authors": [
+      "Carmel Levitan",
+      "Jiana Ren",
+      "Andy T. Woods",
+      "Sanne Boesveldt",
+      "Jason Chan",
+      "Kirsten J. McKenzie",
+      "Michael Dodson",
+      "Jai Levin",
+      "Christine Xiang Ru Leong",
+      "Jasper J.F. van den Bosch"
+     ],
+     "year": "2014",
+     "journal": "PLoS ONE",
+     "publisher": "Public Library of Science",
+     "issns": [
+      "1932-6203"
+     ],
+     "journal_id": "S202381698",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+     ],
+     "volume": "9",
+     "issue": "7",
+     "pages": "e101651-e101651",
+     "doi": "https://doi.org/10.1371/journal.pone.0101651",
+     "url": "https://doi.org/10.1371/journal.pone.0101651"
+    },
+    "query": {
+     "term": "cross-cultural color",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "We conclude that culture plays a role in color-odor crossmodal associations, which likely arise, at least in part, through experience."
+    ],
+    "paraphrase": "이 논문은 색과 냄새 사이의 교차감각 연상이 문화에 따라 차이가 있고, 경험을 통해 적어도 부분적으로 생긴다고 결론짓는다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 문화에 따라 색-냄새 교차감각 연상이 다르고 경험에서 부분적으로 생긴다고 결론짓는다. 뜻풀이와 맞는다. 색 연상이 문화 집단 사이에서 달라진다는 성질을 다루므로 질문의 개인·문화 집단 간 성질에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-011": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W96989254",
+     "source": "OpenAlex",
+     "title": "Chinese Population Stereotypes: Color Associations",
+     "titles": {},
+     "authors": [
+      "Alan J. Courtney"
+     ],
+     "year": "1986",
+     "journal": "Human Factors The Journal of the Human Factors and Ergonomics Society",
+     "publisher": "SAGE Publishing",
+     "issns": [
+      "0018-7208",
+      "1547-8181"
+     ],
+     "journal_id": "S83386566",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+     ],
+     "volume": "28",
+     "issue": "1",
+     "pages": "97-99",
+     "doi": "https://doi.org/10.1177/001872088602800111",
+     "url": "https://doi.org/10.1177/001872088602800111"
+    },
+    "query": {
+     "term": "color association",
+     "origin": "씨앗",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "The results indicated that the Chinese subjects did not yield such clearcut associations as those found with U.S. subjects.",
+     "Red for stop and green for go, which have virtually perfect association for American subjects, were not particularly strong associations for the Chinese subjects."
+    ],
+    "paraphrase": "중국 윈난성 피험자 784명을 대상으로 한 종이 검사에서, 색 연상은 미국 피험자만큼 뚜렷하게 나타나지 않았고 정지=빨강, 가기=초록 같은 연상도 중국인에게는 강하지 않았다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장이 중국 피험자는 미국 피험자만큼 뚜렷한 색 연상을 보이지 않았고, 정지=빨강·가기=초록 연상도 강하지 않았다고 명시하므로 뜻풀이가 받쳐진다. 이 연구는 단어가 불러일으키는 색 연상이 집단(중국 대 미국) 사이에서 다르다는 성질을 다루므로 갈래 질문의 문화 집단 간 성질 부분에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-012": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W4408582917",
+     "source": "OpenAlex",
+     "title": "A study on pain association colors",
+     "titles": {},
+     "authors": [
+      "Subin Kim"
+     ],
+     "year": "2024",
+     "journal": "Journal of Communication Design",
+     "publisher": "CDAK Society of Communication Design",
+     "issns": [
+      "1976-1562"
+     ],
+     "journal_id": "S4210212091",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "89",
+     "issue": "0",
+     "pages": "76-89",
+     "doi": "https://doi.org/10.25111/jcd.2024.89.06",
+     "url": "https://doi.org/10.25111/jcd.2024.89.06"
+    },
+    "query": {
+     "term": "색 연상",
+     "origin": "씨앗",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "색은 개인의 경험 및 문화적 의미를 포함한 중요한 디자인적 요소로써 색의 지각적 특성을 이해하고 적용해야 의사소통의 오류를 줄일 수 있다.",
+     "통증의 유무와 강도, 유형으로 범위를 설정하고, 관련된 통증 연상 색 범주를 도출하고 특징을 규명하고자 하였다."
+    ],
+    "paraphrase": "이 논문은 색이 개인의 경험과 문화적 의미를 포함한 디자인 요소라고 말하며, 연구 대상은 통증과 관련된 연상 색(통증의 유무·강도·유형)이라고 밝힌다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "뜻풀이의 '개인의 경험과 문화적 의미를 포함한 디자인 요소'는 근거 문장과 일치하고, 통증 연상 색 대상도 근거 문장에 명시되어 있다. 근거는 통증 연상 색 범주와 특징을 다루므로 대상 분야 논의가 대상의 성질·구조에 대해 말한 것으로 갈래 질문의 일부에 답한다. 개인·문화 사이의 성질에 대한 판단은 근거 문장만으로 충분하다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-015": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W3038669968",
+     "source": "OpenAlex",
+     "title": "Lexichrome: Text Construction and Lexical Discovery with Word-Color Associations Using Interactive Visualization",
+     "titles": {},
+     "authors": [
+      "Chris Kim",
+      "Uta Hinrichs",
+      "Saif M. Mohammad",
+      "Christopher M. Collins"
+     ],
+     "year": "2020",
+     "journal": "Designing Interactive Systems Conference",
+     "publisher": "Association for Computing Machinery",
+     "issns": [],
+     "journal_id": "S4363608268",
+     "registration": "",
+     "categories": [
+      "Physical Sciences > Computer Science > Computer Graphics and Computer-Aided Design"
+     ],
+     "volume": "",
+     "issue": "",
+     "pages": "477-488",
+     "doi": "https://doi.org/10.1145/3357236.3395503",
+     "url": "https://doi.org/10.1145/3357236.3395503"
+    },
+    "query": {
+     "term": "word color association",
+     "origin": "고정",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "Based on word-color associations from a comprehensive, crowdsourced lexicon, we present Lexichrome: a web application that explores the popular perception of relationships between English words and eleven basic color terms using interactive visualization."
+    ],
+    "paraphrase": "이 논문은 크라우드소싱으로 만든 대규모 어휘집의 단어-색 연관을 바탕으로, 영어 단어와 11개 기본 색 용어 사이의 대중적 인식 관계를 탐색하는 웹 도구를 제시한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장이 크라우드소싱 어휘집의 단어-색 연관을 바탕으로 영어 단어와 11개 기본 색 용어의 대중적 인식 관계를 탐색한다고 명시해 뜻풀이를 받친다. 이 논문은 단어와 색 연상의 성질을 다루므로 대상 분야 논의에 해당해 질문의 일부에 답하며, 어떤 성질을 가진다고 말했는지는 초록의 단어-색 연관 인식 탐색이 부분적으로 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-016": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W3198932865",
+     "source": "OpenAlex",
+     "title": "커피 향미의 연상 색채에 따른 패키지 컬러",
+     "titles": {},
+     "authors": [
+      "김시은",
+      "이윤진"
+     ],
+     "year": "2018",
+     "journal": "한국색채학회 학술대회",
+     "publisher": "",
+     "issns": [],
+     "journal_id": "S4306495332",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "",
+     "issue": "",
+     "pages": "122-126",
+     "doi": "",
+     "url": "https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE07553191"
+    },
+    "query": {
+     "term": "색채 연상",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "연상 색채에 대한 연구는 심리와 밀접한 관계가 있어 색채분야 뿐만 아니라 다양한 분야의 전문가들이 끊임없이 연구해 왔다.",
+     "색상뿐만 아니라 색조 또한 영향을 미치는 것을 확인했다."
+    ],
+    "paraphrase": "연상 색채 연구는 심리와 밀접하며 여러 분야 전문가들이 꾸준히 연구해 왔다고 말하고, 연상에는 색상뿐 아니라 색조도 영향을 준다고 말한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장이 연상 색채 연구가 심리와 밀접하며 여러 분야에서 꾸준히 연구되어 왔다고 말하고, 연상에 색상뿐 아니라 색조도 영향을 준다고 확인했다고 말해 뜻풀이가 받쳐진다. 대상 분야의 논의가 연상 색채의 성질에 대해 말한 것이므로 갈래 질문의 일부(연상의 성질, 색조 영향)에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-017": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2282610686",
+     "source": "OpenAlex",
+     "title": "P-06 The Diversity of Color: An Analysis of Cross-Cultural Color Symbolism",
+     "titles": {},
+     "authors": [
+      "Erica L Bradfield"
+     ],
+     "year": "2014",
+     "journal": "Digital Commons - Andrews University (Andrews University)",
+     "publisher": "Andrews University",
+     "issns": [],
+     "journal_id": "S4377196503",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+     ],
+     "volume": "",
+     "issue": "",
+     "pages": "",
+     "doi": "",
+     "url": "https://digitalcommons.andrews.edu/honors-undergraduate-poster-symposium/2014-presentations/honors-thesis-presentations/6"
+    },
+    "query": {
+     "term": "cross-cultural color",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "Does a person’s perception of color symbolism depend on their cultural geographic origin?",
+     "The hypothesis states that the color perceived to be symbolic of various life events such as weddings, births, and deaths or emotions such as happiness and sadness, will vary based on a person’s cultural geographic origin."
+    ],
+    "paraphrase": "이 논문은 색의 상징에 대한 인식이 문화적 출신에 따라 달라지는지 묻고, 결혼·출생·죽음 같은 생애 사건과 행복·슬픔 같은 감정에 상징적으로 떠오르는 색이 문화 출신에 따라 다를 것이라는 가설을 세운다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장이 문화 출신에 따라 생애 사건과 감정에 떠오르는 상징색이 달라진다는 가설을 직접 제시하므로 뜻풀이를 받친다. 대상 분야 논의가 색 상징의 문화 간 차이라는 성질을 말하므로 답한다(상징색 인식의 문화 의존성에 대한 부분 답).",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-018": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2061799906",
+     "source": "OpenAlex",
+     "title": "Color Associations of Children",
+     "titles": {},
+     "authors": [
+      "Deborah A Byrnes"
+     ],
+     "year": "1983",
+     "journal": "The Journal of Psychology",
+     "publisher": "Taylor & Francis",
+     "issns": [
+      "0022-3980",
+      "1940-1019"
+     ],
+     "journal_id": "S49549746",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "113",
+     "issue": "2",
+     "pages": "247-250",
+     "doi": "https://doi.org/10.1080/00223980.1983.9923582",
+     "url": "https://doi.org/10.1080/00223980.1983.9923582"
+    },
+    "query": {
+     "term": "color association",
+     "origin": "씨앗",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "Their responses showed a predominant color in the cases of love (red), death (black), and anger (red, closely followed by black)."
+    ],
+    "paraphrase": "아동 337명의 자유 색 연상에서 사랑은 빨강, 죽음은 검정, 분노는 빨강이 주로 나타났다고 보고한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장이 사랑=빨강, 죽음=검정, 분노=빨강(검정 다음)을 직접 보고하므로 뜻풀이가 받쳐지며, 아동의 단어별 색 연상 성질을 다뤄 대상 분야 논의로 answer_scope에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-021": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2997309444",
+     "source": "OpenAlex",
+     "title": "1차색의 추상적 상징에 대한 색채연상 특성연구",
+     "titles": {},
+     "authors": [
+      "주정희",
+      "최경실"
+     ],
+     "year": "2018",
+     "journal": "한국공간디자인학회 논문집",
+     "publisher": "",
+     "issns": [
+      "1976-4405"
+     ],
+     "journal_id": "S4306496566",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "13",
+     "issue": "5",
+     "pages": "81-90",
+     "doi": "",
+     "url": "https://kiss.kstudy.com/thesis/thesis-view.asp?key=3639941"
+    },
+    "query": {
+     "term": "색 연상",
+     "origin": "씨앗",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "인간의 색채연상은 구체적인 이미지를 보고 색채를 기억할 경우도 독립된 색채 표본을 보고 상징을 연상할 경우도 장기기억 속 저장된 시각 경험에 의한 프로토타입을 호출하고 언어를 연상, 색채를 연상하는 유사한 특징이 있다.",
+     "성별에 따라 색채연상에는 유의미한 차이를 보이며 여자가 더 잘 연상한다는 결론을 얻었다."
+    ],
+    "paraphrase": "이 논문은 색 연상을 장기기억 속 저장된 시각 경험에 의한 프로토타입을 호출하고 언어를 연상해 색채를 떠올리는 과정으로 설명하며, 연상 정도는 성별에 따라 유의미하게 달라 여성이 더 잘 연상한다고 보고한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 색 연상이 장기기억의 시각 경험 프로토타입을 호출하고 언어를 연상해 색채를 떠올리는 과정이라고 설명하고 성별에 따른 연상 차이를 보고하므로 뜻풀이가 받쳐지며, 대상 분야(색채연상)의 성질과 개인 간 차이를 말하므로 갈래 질문의 설명 부분과 개인 간 성질 부분에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-026": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W7131295743",
+     "source": "OpenAlex",
+     "title": "Age-Related Changes in Color Perception and Color Image Recognition",
+     "titles": {},
+     "authors": [
+      "Jeong Min Kho",
+      "Jeong Min Kho",
+      "Chun Mei Liang",
+      "Chun Mei Liang",
+      "Jee Hyun Lee",
+      "Jee Hyun Lee"
+     ],
+     "year": "2026",
+     "journal": "Archives of Design Research",
+     "publisher": "Korean Society of Design Science",
+     "issns": [
+      "1226-8046",
+      "2288-2987"
+     ],
+     "journal_id": "S2764375288",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "39",
+     "issue": "1",
+     "pages": "413-436",
+     "doi": "https://doi.org/10.15187/adr.2026.02.39.1.413",
+     "url": "https://doi.org/10.15187/adr.2026.02.39.1.413"
+    },
+    "query": {
+     "term": "색채 연상",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "또한, 동일한 형용사에서 연상 색채의 감성 차이를 파악함으로써, 노화 현상에 의한 색채지각뿐 아니라 연령에 따른 색채 감성 차이를 도출할 수 있었다."
+    ],
+    "paraphrase": "노인과 20~30대를 비교해, 같은 형용사에서 연상되는 색의 감성 차이가 연령에 따라 나타난다고 말한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 같은 형용사에서 연상되는 색의 감성 차이가 연령에 따라 나타난다고 말해, 단어-색 연상이 집단(연령) 사이에서 달라진다는 성질을 다룬다. 이는 질문의 일부에 답하므로 예로 두며, 연상을 설명하는 방식이나 문화 집단 사이의 차이는 다루지 않는다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-028": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W7165013867",
+     "source": "OpenAlex",
+     "title": "Is “sky” bluer than “grass” is green? Word–color associations dataset for cognitive science",
+     "titles": {},
+     "authors": [
+      "Eldad Keha",
+      "Avishai Henik",
+      "Eyal Kalanthroff"
+     ],
+     "year": "2026",
+     "journal": "Behavior Research Methods",
+     "publisher": "Springer Science+Business Media",
+     "issns": [
+      "1554-351X",
+      "1554-3528"
+     ],
+     "journal_id": "S137478622",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+     ],
+     "volume": "58",
+     "issue": "7",
+     "pages": "202",
+     "doi": "https://doi.org/10.3758/s13428-026-03084-z",
+     "url": "https://doi.org/10.3758/s13428-026-03084-z"
+    },
+    "query": {
+     "term": "word color association",
+     "origin": "고정",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "Although many studies have used word-color associations to examine cognitive processes, the selection of color-associated stimuli has often been arbitrary and rarely validated through independent behavioral measures.",
+     "Across the validation experiments, subjective association strength was related to the objective semantic Stroop effect."
+    ],
+    "paraphrase": "이 논문은 단어-색 연상 연구에서 자극 선택이 임의적이고 독립적인 행동 측정으로 거의 검증되지 않았다고 지적하며, 연상의 주관적 강도가 의미 스트루프 효과와 관련된다고 보고한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장이 단어-색 연상 연구에서 자극 선택이 임의적이고 독립적 행동 측정으로 거의 검증되지 않았다고 지적하며 연상 강도가 의미 스트루프 효과와 관련된다고 보고하므로, 뜻풀이가 근거 문장으로 받쳐진다. 대상 분야인 단어-색 연상의 성질(주관적 연상 강도와 객관적 효과의 관계, 자극 선택의 한계)을 말하므로 갈래 질문의 일부에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-029": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W224572144",
+     "source": "OpenAlex",
+     "title": "A Bayesian Model of Grounded Color Semantics",
+     "titles": {},
+     "authors": [
+      "Brian McMahan",
+      "Matthew Stone"
+     ],
+     "year": "2015",
+     "journal": "Transactions of the Association for Computational Linguistics",
+     "publisher": "Association for Computational Linguistics",
+     "issns": [
+      "2307-387X"
+     ],
+     "journal_id": "S2729999759",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+     ],
+     "volume": "3",
+     "issue": "",
+     "pages": "103-115",
+     "doi": "https://doi.org/10.1162/tacl_a_00126",
+     "url": "https://doi.org/10.1162/tacl_a_00126"
+    },
+    "query": {
+     "term": "color semantics",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "Natural language meanings allow speakers to encode important real-world distinctions, but corpora of grounded language use also reveal that speakers categorize the world in different ways and describe situations with different terminology.",
+     "The results are available as a Lexicon of Uncertain Color Standards (LUX), which supports future efforts in grounded language understanding and generation by probabilistically mapping 829 English color descriptions to potentially context-sensitive regions in HSV color space."
+    ],
+    "paraphrase": "화자들이 세계를 서로 다르게 범주화하고 서로 다른 용어를 쓰기 때문에 색 표현의 의미에 화자 간 변이가 있으며, 이 논문은 그 변이를 범주 경계의 불확실성과 선호 어휘의 분포로 모델링하고 829개 영어 색 표현을 HSV 색 공간의 영역으로 대응시킨다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 화자의 범주화와 어휘 선택 차이로 인한 색 표현 의미의 변이를 다루고, 829개 영어 색 표현을 HSV 색 공간에 대응시킨다고 밝혀 뜻풀이의 핵심(화자 간 변이, 모델링, 대응)을 받쳐준다. 대상 분야 논의가 색 연상의 성질(화자 간 변이, 불확실한 범주 경계)에 대해 말하므로 갈래 질문의 일부에 답하지만, 개인과 문화 집단 사이의 연상 구분이나 색 심리학의 설명 체계에 대해서는 근거가 직접 말하지 않아 부분 답으로 본다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-030": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W4391181178",
+     "source": "OpenAlex",
+     "title": "A Study on the Correlation between the Scent of Traditional Chinese Incense and Chinese Associative Color Sensations -focused on emotional adjectives language analysis-",
+     "titles": {},
+     "authors": [
+      "Si Hao Li",
+      "Yong‐Jin Park"
+     ],
+     "year": "2023",
+     "journal": "Journal of Basic Design & Art",
+     "publisher": "Korean Society of Basic Design & Art",
+     "issns": [
+      "1598-8635",
+      "2713-5993"
+     ],
+     "journal_id": "S2765058360",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "24",
+     "issue": "6",
+     "pages": "321-346",
+     "doi": "https://doi.org/10.47294/ksbda.24.6.21",
+     "url": "http://dx.doi.org/10.47294/ksbda.24.6.21"
+    },
+    "query": {
+     "term": "색 연상",
+     "origin": "씨앗",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "연구결과 향의 종류별 속성과 향기 특징, 문화적 배경에 따라 다르게 느껴지는 것으로 나타났다.",
+     "본 연구는 중국의 대표적인 전통향인 침향, 단향, 용연향, 사향 등에 대한 조사를 통해 향의 향기와 연상 색감의 관련성 탐구를 목적으로 하며, 구체적인 연구를 위해 다음과 같은 연구방법을 사용하였다."
+    ],
+    "paraphrase": "향에서 떠올린 색 연상이 향의 종류와 문화적 배경에 따라 다르게 느껴진다고 보고하며, 연구 대상은 중국 전통향인 침향, 단향, 용연향, 사향이다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "뜻풀이는 향에서 떠올린 색 연상이 향의 종류와 문화적 배경에 따라 다르게 느껴진다는 근거 문장과 맞고, 연구 대상(침향, 단향, 용연향, 사향)도 초록에 그대로 있다. 근거는 중국 전통향의 색 연상이 향의 종류와 문화 배경에 따라 달라진다는 점을 보고하므로 대상 분야 논의의 성질(문화에 따른 차이)에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-032": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2237836003",
+     "source": "OpenAlex",
+     "title": "Effects of color on expectations of drug effects: A cross‐gender cross‐cultural study",
+     "titles": {},
+     "authors": [
+      "Da Tao",
+      "Tieyan Wang",
+      "Tieshan Wang"
+     ],
+     "year": "2016",
+     "journal": "Color Research & Application",
+     "publisher": "Wiley",
+     "issns": [
+      "0361-2317",
+      "1520-6378"
+     ],
+     "journal_id": "S920941",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "42",
+     "issue": "1",
+     "pages": "124-130",
+     "doi": "https://doi.org/10.1002/col.22024",
+     "url": "https://doi.org/10.1002/col.22024"
+    },
+    "query": {
+     "term": "cross-cultural color",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "To study the role of color in expectations of drug effects, 80 Chinese participants (40 females and 40 males) were asked to classify each of seven single colored capsules and six differently colored two‐piece capsules into one of four classifications of drug effects.",
+     "While the cross‐group comparison revealed consistent red‐stimulant and blue‐depressant associations across the five cultural groups, disagreements existed for other colors among the groups."
+    ],
+    "paraphrase": "색과 약효 기대 사이의 연상은 다섯 문화 집단에서 빨강-각성제, 파랑-진정제 연상은 일관되었으나 다른 색에서는 집단마다 어긋났다고 보고한다. 성별에 따른 차이도 두드러졌다고 밝힌다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 다섯 문화 집단에서 빨강-각성제, 파랑-진정제 연상이 일관되고 다른 색은 집단마다 어긋났다고 말하므로 뜻풀이의 문화 집단 간 연상 성질 서술을 받친다. 약물 기대라는 좁은 맥락이지만 단어 색 연상 대상의 집단 간 성질에 대한 대상 분야 논의이므로 answer_scope에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-033": {
+    "branch": "target_theory",
+    "source": "KCI",
+    "bibliography": {
+     "paper_id": "kci:ART003236168",
+     "source": "KCI",
+     "title": "언어에 따라 연상되는 색채의 분포 형태 분석 및 이의 활용 방안에 대한 연구: 생활체육 관련 단어 사례 연구",
+     "titles": {
+      "original": "언어에 따라 연상되는 색채의 분포 형태 분석 및 이의 활용 방안에 대한 연구: 생활체육 관련 단어 사례 연구",
+      "foreign": "Exploring Word-Color Association Patterns and Implications for Design: A Case Study of Everyday Sports-Related Vocabularies",
+      "english": "Exploring Word-Color Association Patterns and Implications for Design: A Case Study of Everyday Sports-Related Vocabularies"
+     },
+     "authors": [
+      "이준용(국민대학교)",
+      "유환규(국민대학교)",
+      "권효선(국민대학교)"
+     ],
+     "year": "2025",
+     "journal": "디자인학연구",
+     "publisher": "한국디자인학회",
+     "issns": [],
+     "journal_id": "",
+     "registration": "",
+     "categories": [
+      "디자인"
+     ],
+     "volume": "38",
+     "issue": "3",
+     "pages": "271-290",
+     "doi": "http://dx.doi.org/10.15187/adr.2025.08.38.3.271",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236168"
+    },
+    "query": {
+     "term": "word color association",
+     "origin": "고정",
+     "field": "title",
+     "round": 1
+    },
+    "quotes": [
+     "이러한 색채 연상은 단어의 의미나 개인의 경험에 따라 다양하게 나타나며, 연상된 색채를 수집한다면 특정 단어에 대한 색채 분포를 도출할 수 있을 것이다.",
+     "생활체육 관련 단어(달리기, 등산, 스트레칭, 축구, 헬스) 5개의 단어를 선정하여, 온라인 설문조사를 통해 총 118명의 응답을 수집하였다."
+    ],
+    "paraphrase": "단어가 떠올리는 색 연상은 단어의 의미와 개인의 경험에 따라 다양하게 나타난다고 말하며, 이 연구는 생활체육 관련 단어 5개에 대해 118명의 응답을 수집했다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "뜻풀이는 근거 문장의 '의미나 개인의 경험에 따라 다양하게 나타난다'와 '118명 응답 수집'으로 받쳐진다. 색 연상이 단어의 의미와 개인 경험에 따라 달라진다는 성질을 말하므로 질문의 개인 간 성질에 일부 답하며, 문화 집단 간 차이는 근거에 없다.",
+     "passed": true
+    },
+    "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+   },
+   "ev-target_theory-035": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W4402497499",
+     "source": "OpenAlex",
+     "title": "Comparative Study on Psychological Characteristics of Five Colors in East and West",
+     "titles": {},
+     "authors": [
+      "Insuk Bak"
+     ],
+     "year": "2024",
+     "journal": "Studies on humanities and social sciences",
+     "publisher": "International Society for Humanities and Social Studies",
+     "issns": [
+      "2714-0334"
+     ],
+     "journal_id": "S4404674039",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "6",
+     "issue": "4",
+     "pages": "71-86",
+     "doi": "https://doi.org/10.62783/shss.6.4.6",
+     "url": "http://dx.doi.org/10.62783/shss.6.4.6"
+    },
+    "query": {
+     "term": "색채 심리",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "동·서양의 오색에 대한 심리 인식을 분석한 결과, 서양은 사물을 광학적, 과학적, 분석적으로 관찰하는 합리주의 정신에 기조를 두고 있고, 동양은 음양오행의 이치에 따라서 의미를 부여하고 있으며, 색채가 인간의 감정이나 정서에 미치는 영향이 있다.",
+     "먼저 동·서양 고유의 색채 관념을 개괄하고 이를 토대로 동·서양의 다섯 가지 색채의 심리적인 특성을 비교하는 연구로써 학술성이 담보되는 문헌과 선행논저를 인용·참고하는 질적 연구를 채택하였다."
+    ],
+    "paraphrase": "이 논문은 청·적·황·백·흑 오색의 심리 인식을 문헌 기반 질적 연구로 비교하며, 서양은 사물을 과학적·분석적으로 보는 합리주의 기조에, 동양은 음양오행의 이치에 따라 의미를 부여하는 방식에 있다고 말하고, 색이 감정과 정서에 영향을 준다고 본다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "뜻풀이의 서양 합리주의 기조, 동양 음양오행에 따른 의미 부여, 색이 감정과 정서에 영향을 준다는 내용이 근거 문장에 모두 나타나고, 동·서양 오색의 심리적 특성 비교가 색 연상의 성질을 논한 대상 분야 논의에 해당한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-037": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W7130333042",
+     "source": "OpenAlex",
+     "title": "CONSISTENCY OF COLOR MEANING IN ANTONYMS AND THEIR NATIONAL CHARACTERISTICS IN THE CONTEXT OF CHINESE LANGUAGE",
+     "titles": {},
+     "authors": [
+      "Nigora Saliyeva"
+     ],
+     "year": "2026",
+     "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+     "publisher": "European Organization for Nuclear Research",
+     "issns": [],
+     "journal_id": "S4306400562",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+     ],
+     "volume": "",
+     "issue": "",
+     "pages": "",
+     "doi": "https://doi.org/10.5281/zenodo.18677212",
+     "url": "https://doi.org/10.5281/zenodo.18677212"
+    },
+    "query": {
+     "term": "color meaning",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "Alongside its literal meaning of a concept, a word also carries a perceptual color meaning.",
+     "Color meaning usually encompasses emotional, stylistic, and imagery aspects."
+    ],
+    "paraphrase": "단어는 개념의 문자 뜻과 함께 지각적 색채 의미를 지니며, 이 색채 의미는 보통 정서적·문체적·이미지적 측면을 포함한다고 말한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "뜻풀이의 지각적 색채 의미와 정서·문체·이미지 측면은 근거 문장에 그대로 있어 받쳐진다. 근거는 단어의 색 연상이 문자 뜻과 함께 지니는 성질과 그 구성 측면을 말하므로, 질문의 연상 성질 부분에 답한다. 다만 개인·문화 집단 사이의 성질이나 설명 방식은 근거에 없어 질문의 일부만 다룬다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-target_theory-038": {
+    "branch": "target_theory",
+    "source": "KCI",
+    "bibliography": {
+     "paper_id": "kci:ART002321228",
+     "source": "KCI",
+     "title": "환경이미지와 색연상 연구",
+     "titles": {
+      "original": "환경이미지와 색연상 연구",
+      "foreign": "A Study on color association and Environment Image",
+      "english": "A Study on color association and Environment Image"
+     },
+     "authors": [
+      "주미경(삼육대학교)"
+     ],
+     "year": "2018",
+     "journal": "조형미디어학",
+     "publisher": "한국일러스아트학회",
+     "issns": [],
+     "journal_id": "",
+     "registration": "",
+     "categories": [
+      "기타미술"
+     ],
+     "volume": "21",
+     "issue": "1",
+     "pages": "245-255",
+     "doi": "",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002321228"
+    },
+    "query": {
+     "term": "색 연상",
+     "origin": "씨앗",
+     "field": "title",
+     "round": 1
+    },
+    "quotes": [
+     "색 감성 부분인 색연상을 통한 이미지 구성과 이미지 전달의 인지심리학적인 상징적 색연상 근거를 찾고자 한다."
+    ],
+    "paraphrase": "이 논문은 환경 이미지와 색연상의 관계를 다루며, 색연상이 개인의 선천적 유전과 후천적 사회 상황을 반영한 상징적 표상이 될 수 있다고 말한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 색연상이 선천적 유전과 후천적 사회 상황이 반영된 상징적 표상이 될 수 있다고 말하며, 뜻풀이의 '상징적 표상' 주장을 받친다. 색연상의 성질(개인·사회적 반영)을 다루므로 대상 분야의 성질에 대한 논의로 답에 쓸 수 있다.",
+     "passed": true
+    },
+    "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+   },
+   "ev-target_theory-039": {
+    "branch": "target_theory",
+    "source": "KCI",
+    "bibliography": {
+     "paper_id": "kci:ART001717940",
+     "source": "KCI",
+     "title": "성경에 나타난 ‘색 연상’에 관한 연구 -기독교인 중심으로-",
+     "titles": {
+      "original": "성경에 나타난 ‘색 연상’에 관한 연구 -기독교인 중심으로-",
+      "foreign": "A Study on Color Association of the Bible -Focused on the Christians-",
+      "english": "A Study on Color Association of the Bible -Focused on the Christians-"
+     },
+     "authors": [
+      "주미경(삼육대학교)"
+     ],
+     "year": "2012",
+     "journal": "디자인지식저널",
+     "publisher": "한국디자인지식학회",
+     "issns": [],
+     "journal_id": "",
+     "registration": "",
+     "categories": [
+      "디자인"
+     ],
+     "volume": "",
+     "issue": "24",
+     "pages": "270-281",
+     "doi": "http://dx.doi.org/10.17246/jkdk.2012..24.026",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001717940"
+    },
+    "query": {
+     "term": "색 연상",
+     "origin": "씨앗",
+     "field": "title",
+     "round": 1
+    },
+    "quotes": [
+     "조사 분석 결과 색은 교육과 환경에 따라 ‘색 연상’ 어휘차가 있고, 타 집단보다 구체적 연상 어휘가 다양하게 표현 되어졌다."
+    ],
+    "paraphrase": "색 연상 어휘는 교육과 환경에 따라 차이가 있고, 특정 집단에서는 구체적 연상 어휘가 더 다양하게 나타났다고 말한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 색 연상 어휘가 교육과 환경에 따라 차이가 나고 특정 집단에서 구체적 연상 어휘가 더 다양하다고 말하므로 뜻풀이가 받쳐진다. 이 연구는 성경 성소 색채를 다룬 기독교인 대상 조사로, 색 연상 어휘의 집단별 차이를 말하여 색 연상의 문화·집단 간 성질에 대한 대상 분야 논의에 답한다.",
+     "passed": true
+    },
+    "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+   },
+   "ev-target_theory-040": {
+    "branch": "target_theory",
+    "source": "KCI",
+    "bibliography": {
+     "paper_id": "kci:ART002319755",
+     "source": "KCI",
+     "title": "한국과 헝가리의 민요에 나타난 색채상징",
+     "titles": {
+      "original": "한국과 헝가리의 민요에 나타난 색채상징",
+      "foreign": "Color symbol of Korean – Hungarian follksongs",
+      "english": "Color symbol of Korean – Hungarian follksongs"
+     },
+     "authors": [
+      "한경민(한국외국어대학교)"
+     ],
+     "year": "2018",
+     "journal": "외국문학연구",
+     "publisher": "외국문학연구소",
+     "issns": [],
+     "journal_id": "",
+     "registration": "",
+     "categories": [
+      "문학"
+     ],
+     "volume": "",
+     "issue": "69",
+     "pages": "287-306",
+     "doi": "http://dx.doi.org/10.22344/fls.2018.69.287",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002319755"
+    },
+    "query": {
+     "term": "color meaning",
+     "origin": "새로 씀",
+     "field": "keyword",
+     "round": 1
+    },
+    "quotes": [
+     "한국에서는 색이 단순한 색상이 아니라 방향, 계절, 장기와 연결되며, 더 나아가 이념과도 이어진다.",
+     "또한 한국의 색채어는 농담이나 명도에 따라 많은 파생어가 나타난다는 특성을 가지고 있다."
+    ],
+    "paraphrase": "한국에서는 색이 방향, 계절, 장기, 이념과 이어지고 색채어는 농담이나 명도에 따라 많은 파생어를 가진다고 말한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "뜻풀이의 한국에서 색이 방향·계절·장기·이념과 이어진다는 내용과 색채어가 농담·명도에 따라 파생어를 가진다는 내용이 근거 문장에 그대로 있어 받쳐진다. 한국 민요 색채상징 연구로서 대상 분야의 색채어 성질을 말하므로 갈래 질문의 연상 설명과 개인·문화 집단 간 성질 중 문화 집단의 성질에 답한다.",
+     "passed": true
+    },
+    "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+   },
+   "ev-target_theory-043": {
+    "branch": "target_theory",
+    "source": "KCI",
+    "bibliography": {
+     "paper_id": "kci:ART002044369",
+     "source": "KCI",
+     "title": "적색의 인식에 관한 한·일대조연구",
+     "titles": {
+      "original": "적색의 인식에 관한 한·일대조연구",
+      "foreign": "The Contrastive Study on Red Color of recognition in Korean and Japanese",
+      "english": "The Contrastive Study on Red Color of recognition in Korean and Japanese"
+     },
+     "authors": [
+      "이우제(백석예술대학교)"
+     ],
+     "year": "2015",
+     "journal": "일본어교육연구",
+     "publisher": "한국일어교육학회",
+     "issns": [],
+     "journal_id": "",
+     "registration": "",
+     "categories": [
+      "일본어교육"
+     ],
+     "volume": "",
+     "issue": "33",
+     "pages": "241-254",
+     "doi": "",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002044369"
+    },
+    "query": {
+     "term": "color semantics",
+     "origin": "새로 씀",
+     "field": "keyword",
+     "round": 1
+    },
+    "quotes": [
+     "한국어의 [빨간-/붉은-]에 대한 인식은 적색 색채로써의 인식이나 그 밝기의 따라 밝은 계통은 [빨간-] 을, 어두운 계통은 [붉은-]으로 달라진다는 것을 알 수 있었다.",
+     "공통적으로는 어떠한 대상 전체 또는 일부분에 대해 적색으로 인식하는 것은 대상 그 자체가 적색이라는 이유보다는 그 대상이 소속된 또는 대립하는 대상의 그룹 내에서 구별의 한 기준으로 색채인식이 적용된다는 것이 확인되었다."
+    ],
+    "paraphrase": "이 논문은 한국어에서 적색 계열 단어가 밝기에 따라 '빨간-'과 '붉은-'으로 나뉘고, 적색 인식은 대상 자체의 색보다 소속 집단 안에서 구별 기준으로 적용된다고 보고한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장이 한국어 적색 단어의 밝기별 구분(빨간-/붉은-)과 적색 인식이 소속 집단 내 구별 기준으로 적용된다는 점을 직접 밝히므로 뜻풀이가 받쳐지고, 대상 분야(색 연상의 언어 반영과 성질)의 논의에 해당해 질문의 일부에 답한다.",
+     "passed": true
+    },
+    "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+   },
+   "ev-target_theory-044": {
+    "branch": "target_theory",
+    "source": "KCI",
+    "bibliography": {
+     "paper_id": "kci:ART001447837",
+     "source": "KCI",
+     "title": "한글자모 연상색채 이미지에 관한 연구",
+     "titles": {
+      "original": "한글자모 연상색채 이미지에 관한 연구",
+      "foreign": "A Study on Color Image to e Suggestive of Korean Character",
+      "english": "A Study on Color Image to e Suggestive of Korean Character"
+     },
+     "authors": [
+      "정현선(홍익대학교)",
+      "박연선(홍익대학교)"
+     ],
+     "year": "2010",
+     "journal": "한국색채학회논문집",
+     "publisher": "한국색채학회",
+     "issns": [],
+     "journal_id": "",
+     "registration": "",
+     "categories": [
+      "미술"
+     ],
+     "volume": "24",
+     "issue": "2",
+     "pages": "55-66",
+     "doi": "http://dx.doi.org/10.17289/jkscs.24.2.201005.55",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001447837"
+    },
+    "query": {
+     "term": "색채 연상",
+     "origin": "새로 씀",
+     "field": "title",
+     "round": 1
+    },
+    "quotes": [
+     "공감각 현상을 보이지 않는 색채를 정상적으로 인지하는 미술이나 디자인을 전공하는 20대 남 ․여 대학생들에 있어서 한글의 특정 자음으로 부터 특정 색채를 연상하는 경향이 자음과 색상을 연상시키는데 특정 경향성이 있는 것으로 분석되었다."
+    ],
+    "paraphrase": "이 논문은 공감각이 없는 20대 미술·디자인 전공 대학생들에게서 한글 특정 자음으로부터 특정 색을 연상하는 경향이 특정하게 나타난다고 분석했다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 공감각이 없는 20대 미술·디자인 전공 대학생에게서 한글 특정 자음과 특정 색 연상의 경향성이 나타난다고 분석했다고 적어, 뜻풀이의 내용을 받친다. 단어가 불러일으키는 색 연상이 집단 수준에서 특정 경향성을 가진다는 성질에 대해 말하므로 질문의 일부에 답하며, 연상을 나누는 설명 방식은 다루지 않는다.",
+     "passed": true
+    },
+    "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+   },
+   "ev-target_theory-045": {
+    "branch": "target_theory",
+    "source": "KCI",
+    "bibliography": {
+     "paper_id": "kci:ART001538989",
+     "source": "KCI",
+     "title": "보라색의 고급스러운 이미지와 색의 연상에 관한 연구 -20대 대학생을 중심으로-",
+     "titles": {
+      "original": "보라색의 고급스러운 이미지와 색의 연상에 관한 연구 -20대 대학생을 중심으로-",
+      "foreign": "A Study on Color Association and Luxurious Image Based on the Purple -Focused on University Students in Their Twenties-",
+      "english": "A Study on Color Association and Luxurious Image Based on the Purple -Focused on University Students in Their Twenties-"
+     },
+     "authors": [
+      "한귀자(서울과학기술대학교)"
+     ],
+     "year": "2011",
+     "journal": "한국디자인문화학회지",
+     "publisher": "한국디자인문화학회",
+     "issns": [],
+     "journal_id": "",
+     "registration": "",
+     "categories": [
+      "디자인"
+     ],
+     "volume": "17",
+     "issue": "1",
+     "pages": "629-640",
+     "doi": "",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001538989"
+    },
+    "query": {
+     "term": "색 연상",
+     "origin": "씨앗",
+     "field": "title",
+     "round": 1
+    },
+    "quotes": [
+     "또한 색의 연상과 이미지는 사회 문화에 따라 다양하고 다르게 해석 되므로 색채에 대한 같은 공감대를 형성하는 것만이 동시대의 문화를 공유하는 것이라 할 수 있겠다.",
+     "고급스러운 이미지와 보라색의 연관성에서는 여성이 남성보다, 연령이 낮을수록 고급스러운 이미지로 평가 하였다."
+    ],
+    "paraphrase": "이 논문은 색의 연상과 이미지가 사회 문화에 따라 다양하게 다르게 해석된다고 말하며, 설문에서는 고급스러운 이미지와 보라색의 연관을 여성이 남성보다, 연령이 낮을수록 높게 평가했다고 보고한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장이 색의 연상과 이미지가 사회 문화에 따라 다르게 해석된다고 말하고, 고급스러운 이미지와 보라색의 연관이 성별과 연령에 따라 다르다고 보고하므로 뜻풀이가 받쳐지며, 집단(문화)과 개인 사이의 연상 성질에 대해 답한다.",
+     "passed": true
+    },
+    "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+   },
+   "ev-target_theory-048": {
+    "branch": "target_theory",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2754844311",
+     "source": "OpenAlex",
+     "title": "Color naming across languages reflects color use",
+     "titles": {},
+     "authors": [
+      "Edward A. F. Gibson",
+      "Richard Futrell",
+      "Julian Jara‐Ettinger",
+      "Kyle Mahowald",
+      "Leon Bergen",
+      "Sivalogeswaran Ratnasingam",
+      "Mitchell Gibson",
+      "Steven T. Piantadosi",
+      "Bevil R. Conway"
+     ],
+     "year": "2017",
+     "journal": "Proceedings of the National Academy of Sciences",
+     "publisher": "National Academy of Sciences",
+     "issns": [
+      "0027-8424",
+      "1091-6490"
+     ],
+     "journal_id": "S125754415",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+     ],
+     "volume": "114",
+     "issue": "40",
+     "pages": "10785-10790",
+     "doi": "https://doi.org/10.1073/pnas.1619666114",
+     "url": "https://doi.org/10.1073/pnas.1619666114"
+    },
+    "query": {
+     "term": "color naming agreement",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "We present an analysis of color statistics in a large databank of natural images curated by human observers for salient objects and show that objects tend to have warm rather than cool colors.",
+     "We show that potential methodological issues with the WCS do not corrupt information-theoretic analyses, by collecting original data using two extreme versions of the color-naming task, in three groups: the Tsimane', a remote Amazonian hunter-gatherer isolate; Bolivian-Spanish speakers; and English speakers."
+    ],
+    "paraphrase": "자연 이미지의 색 통계를 사람이 고른 대규모 자료로 분석해 대상이 차가운 색보다 따뜻한 색을 가진다고 보이고, WCS의 방법적 문제가 정보이론 분석을 훼손하지 않는지 원자료 수집으로 확인한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "뜻풀이의 두 부분(대상이 따뜻한 색을 띤다는 색 통계 분석, WCS 방법 문제의 확인)이 근거 문장에 그대로 받쳐진다. 초록은 언어별 색 이름 붙이기가 보편적 유용성을 따르며 문화 집단(Tsimane')마다 색 이름 사용이 다르다고 말하므로, 질문 가운데 색 명명의 구조와 문화 집단 사이의 성질에 대한 부분에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   }
+  },
+  "bridge": {
+   "ev-bridge-005": {
+    "branch": "bridge",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W325849173",
+     "source": "OpenAlex",
+     "title": "Color Semantics for Image Indexing",
+     "titles": {},
+     "authors": [
+      "Martin Solli",
+      "Reiner Lenz"
+     ],
+     "year": "2010",
+     "journal": "DiVA (Linkoping University)",
+     "publisher": "Linköping University",
+     "issns": [],
+     "journal_id": "S4306400838",
+     "registration": "",
+     "categories": [
+      "Physical Sciences > Computer Science > Computer Vision and Pattern Recognition"
+     ],
+     "volume": "",
+     "issue": "",
+     "pages": "353-358",
+     "doi": "",
+     "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-57481"
+    },
+    "query": {
+     "term": "color semantics",
+     "origin": "용어표",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "From a modified approach for statistical analysis of images, involving transformations of ordinary RGB-histograms, a semantic image descriptor is derived, containing semantic information about both color combinations and single colors in the image."
+    ],
+    "paraphrase": "이미지에 대한 통계 분석 방법을 바꾸어, 일반 RGB 히스토그램을 변환해 색 조합과 단일 색의 의미 정보를 담은 의미 이미지 기술자를 도출한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장이 통계 분석 방법을 이미지 색 자료(RGB 히스토그램 변환)에 적용해 색과 색 조합의 의미 정보를 담은 기술자를 도출한다고 말하므로 뜻풀이가 받쳐지고, 대상 분야 자료에 방법 분야의 통계 방법을 쓴 선례로서 갈래 질문에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   }
+  },
+  "premise": {
+   "ev-premise-010": {
+    "branch": "premise",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W4408582917",
+     "source": "OpenAlex",
+     "title": "A study on pain association colors",
+     "titles": {},
+     "authors": [
+      "Subin Kim"
+     ],
+     "year": "2024",
+     "journal": "Journal of Communication Design",
+     "publisher": "CDAK Society of Communication Design",
+     "issns": [
+      "1976-1562"
+     ],
+     "journal_id": "S4210212091",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "89",
+     "issue": "0",
+     "pages": "76-89",
+     "doi": "https://doi.org/10.25111/jcd.2024.89.06",
+     "url": "https://doi.org/10.25111/jcd.2024.89.06"
+    },
+    "query": {
+     "term": "색 연상",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "둘째, 통증 연상 색인 빨강(R)은 강도가 세어질수록 명도는 점점 낮아진다."
+    ],
+    "paraphrase": "통증 연상 색인 빨강의 명도는 통증 강도가 세어질수록 점점 낮아져, 연상 색이 강도에 따라 수치 척도 위에서 체계적으로 달라짐을 보고한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 통증 연상 색 빨강의 명도와 채도가 강도에 따라 체계적으로 변한다고 보고하므로, 연상을 명도·채도 같은 수치 척도로 옮겨 다룰 수 있다는 전제 3에 대한 부분적 지지로 답한다. 다만 '안정된 성질'이라는 점은 직접 다루지 않으며, 뜻풀이의 '수치 척도 위에서'는 근거 문장에 명시되지 않은 추론이다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-premise-011": {
+    "branch": "premise",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2995068640",
+     "source": "OpenAlex",
+     "title": "Comparative Analysis of Movie Poster Colors According to Genre - On thriller/mystery, comedy & melo/romance movies(2010~2015) -",
+     "titles": {},
+     "authors": [
+      "강원대학교 산업대학원 디자인학과",
+      "Se Jin Kim",
+      "In Sook Choi",
+      "Sung Min Seok"
+     ],
+     "year": "2017",
+     "journal": "일러스트레이션 포럼",
+     "publisher": "",
+     "issns": [
+      "1738-1541",
+      "1975-1257",
+      "2713-6485"
+     ],
+     "journal_id": "S4306495791",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "53",
+     "issue": "",
+     "pages": "33-42",
+     "doi": "https://doi.org/10.37379/jksir.2017.50.53.4",
+     "url": "https://doi.org/10.37379/jksir.2017.50.53.4"
+    },
+    "query": {
+     "term": "색채 연상",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "이에 본 연구는 흥행영화 총 90편을 선정하여, 스릴러/미스터리, 코미디, 멜로/로맨스 장르의 영화포스터 색채를 먼셀칼라를 기준으로 사용빈도를 측정한 후, 이를 토대로 색채의 감정 언어를 도출하여 각 장르별 감정적 특징과 색채사용의 상관성을 도출하고자 하였다."
+    ],
+    "paraphrase": "흥행영화 90편의 장르별 영화포스터 색채를 먼셀칼라 기준으로 사용빈도를 측정하고, 그 색채에서 감정 언어를 도출했다고 밝힌다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장이 영화포스터 색채를 먼셀칼라 기준으로 사용빈도를 측정하고 그 색채에서 감정 언어를 도출한다고 밝혀 뜻풀이를 받친다. 전제 3의 수치 척도 이전 가능성에 대해 먼셀이라는 수치 척도로 색 연상을 옮겼고 장르별 상관을 보고했으므로 일부에 답하지만, 안정성은 직접 다루지 않는다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-premise-017": {
+    "branch": "premise",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2997309444",
+     "source": "OpenAlex",
+     "title": "1차색의 추상적 상징에 대한 색채연상 특성연구",
+     "titles": {},
+     "authors": [
+      "주정희",
+      "최경실"
+     ],
+     "year": "2018",
+     "journal": "한국공간디자인학회 논문집",
+     "publisher": "",
+     "issns": [
+      "1976-4405"
+     ],
+     "journal_id": "S4306496566",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "13",
+     "issue": "5",
+     "pages": "81-90",
+     "doi": "",
+     "url": "https://kiss.kstudy.com/thesis/thesis-view.asp?key=3639941"
+    },
+    "query": {
+     "term": "색 연상",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "오랜 기간 한 문화권에서 공유되어온 개념이 오랜 시간 굳어져 색채상징으로 나타나는데 문화권에 상관없이 노랑에 대한 낮은 연상과 성별에 따른 차이 등은 같은 특징이라 연구자는 결론 내린다.",
+     "KS 한국 표준색 디지털 팔레트에서 추출한 1차 색 자극물에 대해 Google 온라인 설문지를 사용하여 추상적 상징에 대한 연상 정도를 평가하도록 하였다."
+    ],
+    "paraphrase": "연구자는 노랑의 낮은 연상과 성별 차이 같은 특징이 문화권에 상관없이 같다고 결론 내리며, 색 연상은 Google 설문에서 피험자가 평가한 연상 정도로 측정되었다고 밝힌다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 노랑의 낮은 연상과 성별 차이가 문화권과 상관없이 같은 특징이라는 안정성 결론을 담고 있고, 연상 정도를 설문으로 평가해 수치화했다는 점도 보여 전제 3의 안정성과 수치 측정 부분에 답한다. 재현 가능성은 직접 다루지 않으므로 일부 답이다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-premise-018": {
+    "branch": "premise",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W1995656079",
+     "source": "OpenAlex",
+     "title": "Color Vision Defectives' Utilization of Cultural Contents and Color Emotion Association",
+     "titles": {},
+     "authors": [
+      "우성주",
+      "Chongwook Park"
+     ],
+     "year": "2015",
+     "journal": "Journal of Korea Society of Color Studies",
+     "publisher": "Korea Society of Color Studies",
+     "issns": [
+      "1226-6450",
+      "2733-872X"
+     ],
+     "journal_id": "S2764467928",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "29",
+     "issue": "1",
+     "pages": "69-82",
+     "doi": "https://doi.org/10.17289/jkscs.29.1.201502.69",
+     "url": "https://doi.org/10.17289/jkscs.29.1.201502.69"
+    },
+    "query": {
+     "term": "색채 연상",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "셋째, 색각이상자들은 색채를 감성적으로 수용하는 반응이 본질적으로 약간의 차이를 보일 수밖에 없으며, 적색약자와 녹색약자 사이에서도 같은 색에 대한 상이한 감성 반응을 보이고 있음을 확인할 수 있다."
+    ],
+    "paraphrase": "색각이상자들의 색채 감성 반응이 집단 사이에서 서로 다르게 나타난다고 보고한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 적색약자와 녹색약자 사이에서 같은 색에 대한 감성 반응이 다르다고 보고하여, 전제 3의 색 연상이 안정된 성질이라는 주장을 반박하는 방향으로 답한다. 재현 가능한 수치 척도로 옮길 수 있는지는 다루지 않으므로 전제 3의 일부에만 답한다. 뜻풀이의 집단 간 차이 보고도 근거 문장으로 받쳐진다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-premise-020": {
+    "branch": "premise",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2025644162",
+     "source": "OpenAlex",
+     "title": "Color associations for days and letters across different languages",
+     "titles": {},
+     "authors": [
+      "Romke Rouw",
+      "Laura K. Case",
+      "Radhika S. Gosavi",
+      "Vilayanur Subramanian Ramachandran"
+     ],
+     "year": "2014",
+     "journal": "Frontiers in Psychology",
+     "publisher": "Frontiers Media",
+     "issns": [
+      "1664-1078"
+     ],
+     "journal_id": "S9692511",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+     ],
+     "volume": "5",
+     "issue": "",
+     "pages": "369-369",
+     "doi": "https://doi.org/10.3389/fpsyg.2014.00369",
+     "url": "https://doi.org/10.3389/fpsyg.2014.00369"
+    },
+    "query": {
+     "term": "color association",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "consistencies were found across the three language groups in color preferences for both days and letters."
+    ],
+    "paraphrase": "요일과 글자에 대한 색 선호는 세 언어 집단 사이에서 일관성이 나타났다고 보고한다. 웹 이미지 색 분포나 사람 보고와의 대응은 다루지 않는다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "뜻풀이의 요일·글자 색 선호가 세 언어 집단에서 일관되었다는 내용은 근거 문장으로 받쳐진다. 전제 3(색 연상이 재현 가능한 수치 척도로 옮길 수 있는 안정된 성질)에 대해, 일관성이 보고되었다는 점은 안정성을 지지하는 근거가 되므로 답에 쓸 수 있다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-premise-022": {
+    "branch": "premise",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W4387695047",
+     "source": "OpenAlex",
+     "title": "A Study on Differences in Color and Emotional Vocabulary by Genre of Classical Music",
+     "titles": {},
+     "authors": [
+      "Sook Hyun Han",
+      "Sook Hyun Han"
+     ],
+     "year": "2023",
+     "journal": "일러스트레이션 포럼",
+     "publisher": "",
+     "issns": [
+      "1738-1541",
+      "1975-1257",
+      "2713-6485"
+     ],
+     "journal_id": "S4306495791",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "76",
+     "issue": "",
+     "pages": "179-189",
+     "doi": "https://doi.org/10.37379/jksir.2023.76.16",
+     "url": "http://dx.doi.org/10.37379/jksir.2023.76.16"
+    },
+    "query": {
+     "term": "색채 연상",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "각 장르별로 대부분 비슷 한 색채연상 결과를 나타냈지만"
+    ],
+    "paraphrase": "장르별 클래식 음악을 대상으로 한 설문에서 응답자들의 색채 연상이 장르별로 대부분 비슷하게 나왔다고 보고한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "뜻풀이는 장르별 설문에서 색채 연상이 대부분 비슷했다는 내용인데 근거 문장('각 장르별로 대부분 비슷한 색채연상 결과를 나타냈지만')이 이를 직접 받친다. 전제 3은 색 연상이 재현 가능한 수치 척도로 옮길 수 있는 안정된 성질이라는 주장인데, 이 연구는 장르별 연상이 대체로 일관된다는 관찰만 제시하고 수치 척도화나 재현성은 다루지 않아 전제 3을 간접적으로만 건드린다. 다만 안정성을 지지하는 방향의 근거로 볼 수 있어 답의 일부에 닿으므로 예로 둔다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-premise-025": {
+    "branch": "premise",
+    "source": "KCI",
+    "bibliography": {
+     "paper_id": "kci:ART003236168",
+     "source": "KCI",
+     "title": "언어에 따라 연상되는 색채의 분포 형태 분석 및 이의 활용 방안에 대한 연구: 생활체육 관련 단어 사례 연구",
+     "titles": {
+      "original": "언어에 따라 연상되는 색채의 분포 형태 분석 및 이의 활용 방안에 대한 연구: 생활체육 관련 단어 사례 연구",
+      "foreign": "Exploring Word-Color Association Patterns and Implications for Design: A Case Study of Everyday Sports-Related Vocabularies",
+      "english": "Exploring Word-Color Association Patterns and Implications for Design: A Case Study of Everyday Sports-Related Vocabularies"
+     },
+     "authors": [
+      "이준용(국민대학교)",
+      "유환규(국민대학교)",
+      "권효선(국민대학교)"
+     ],
+     "year": "2025",
+     "journal": "디자인학연구",
+     "publisher": "한국디자인학회",
+     "issns": [],
+     "journal_id": "",
+     "registration": "",
+     "categories": [
+      "디자인"
+     ],
+     "volume": "38",
+     "issue": "3",
+     "pages": "271-290",
+     "doi": "http://dx.doi.org/10.15187/adr.2025.08.38.3.271",
+     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236168"
+    },
+    "query": {
+     "term": "color association",
+     "origin": "새로 씀",
+     "field": "title",
+     "round": 1
+    },
+    "quotes": [
+     "생활체육 관련 단어(달리기, 등산, 스트레칭, 축구, 헬스) 5개의 단어를 선정하여, 온라인 설문조사를 통해 총 118명의 응답을 수집하였다.",
+     "대부분의 단어는 하나의 고정된 색채에 수렴하지 않고 색상, 채도, 명도에 걸쳐 다양하게 분포 형태를 보였다."
+    ],
+    "paraphrase": "생활체육 관련 단어 5개에 대해 온라인 설문으로 118명의 응답을 모았고, 대부분의 단어는 하나의 고정된 색에 수렴하지 않고 색상·채도·명도에 걸쳐 넓게 분포했다고 보고한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "뜻풀이의 '수렴하지 않고 넓게 분포'는 근거 문장 두 번째 인용문(대부분의 단어가 고정된 색에 수렴하지 않고 색상·채도·명도에 걸쳐 다양하게 분포)으로 받쳐진다. 전제 3의 '안정된 성질'에 대해, 연상이 고정되지 않고 넓게 퍼진다는 결과는 안정성을 약화하는 방향의 반박 근거가 되므로 답이 된다. 다만 재현 가능성까지 직접 다루지는 않는다.",
+     "passed": true
+    },
+    "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+   }
+  },
+  "criteria": {
+   "ev-criteria-004": {
+    "branch": "criteria",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2108548260",
+     "source": "OpenAlex",
+     "title": "Cross-Cultural Color-Odor Associations",
+     "titles": {},
+     "authors": [
+      "Carmel Levitan",
+      "Jiana Ren",
+      "Andy T. Woods",
+      "Sanne Boesveldt",
+      "Jason Chan",
+      "Kirsten J. McKenzie",
+      "Michael Dodson",
+      "Jai Levin",
+      "Christine Xiang Ru Leong",
+      "Jasper J.F. van den Bosch"
+     ],
+     "year": "2014",
+     "journal": "PLoS ONE",
+     "publisher": "Public Library of Science",
+     "issns": [
+      "1932-6203"
+     ],
+     "journal_id": "S202381698",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Experimental and Cognitive Psychology"
+     ],
+     "volume": "9",
+     "issue": "7",
+     "pages": "e101651-e101651",
+     "doi": "https://doi.org/10.1371/journal.pone.0101651",
+     "url": "https://doi.org/10.1371/journal.pone.0101651"
+    },
+    "query": {
+     "term": "color association validation",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "We used representational dissimilarity analysis to probe for variations in the patterns of color-odor associations across cultures; we found that US and German participants had the most similar patterns of associations, followed by German and Malay participants."
+    ],
+    "paraphrase": "사람들이 고른 색-냄새 연상 패턴을 표상 비유사성 분석(RDA)으로 문화권 사이에서 비교해, 연상 패턴이 어느 집단끼리 더 비슷한지 보여 준다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "뜻풀이의 RDA 문화권 간 비교와 미국·독일 연상 패턴이 더 비슷하다는 내용이 근거 문장에 그대로 있다. 사람이 고른 색 판정 자료를 RDA로 대조하는 방법이므로 answer_scope의 사람 판정과의 비교 방법에 해당하지만, 웹 이미지 추정 결과를 직접 대조하지는 않는다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-criteria-007": {
+    "branch": "criteria",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W4409736329",
+     "source": "OpenAlex",
+     "title": "GenColor: Generative Color-Concept Association in Visual Design",
+     "titles": {},
+     "authors": [
+      "Yihan Hou",
+      "Xingchen Zeng",
+      "Yusong Wang",
+      "Manling Yang",
+      "Xiaojiao Chen",
+      "Wei Zeng"
+     ],
+     "year": "2025",
+     "journal": "CHI Conference on Human Factors in Computing Systems",
+     "publisher": "Association for Computing Machinery",
+     "issns": [],
+     "journal_id": "S4363607743",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "",
+     "issue": "",
+     "pages": "1-19",
+     "doi": "https://doi.org/10.1145/3706598.3713418",
+     "url": "https://doi.org/10.1145/3706598.3713418"
+    },
+    "query": {
+     "term": "color association validation",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "Quantitative comparisons with expert designs validate our approach's effectiveness, and we demonstrate the applicability through cases in various design scenarios and a gallery.",
+     "In response, we introduce a generative approach for mining semantically resonant colors leveraging images generated by text-to-image models."
+    ],
+    "paraphrase": "이 논문은 텍스트-이미지 모델이 생성한 이미지에서 추출한 색 연상을 전문가 디자인과 정량적으로 비교하여 접근법의 효과를 검증한다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "뜻풀이의 전문가 디자인과의 정량적 비교는 근거 문장 'Quantitative comparisons with expert designs validate our approach's effectiveness'로 받쳐지며, 외부 기준과의 대조를 통한 결과 검증이라 criteria 갈래의 answer_scope에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-criteria-016": {
+    "branch": "criteria",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2913008100",
+     "source": "OpenAlex",
+     "title": "A cross‐cultural clustering study of similarities and dissimilarities based on concept words cheap, reliable, and high quality and their corresponding color associations",
+     "titles": {},
+     "authors": [
+      "Ahsan Abdullah"
+     ],
+     "year": "2019",
+     "journal": "Color Research & Application",
+     "publisher": "Wiley",
+     "issns": [
+      "0361-2317",
+      "1520-6378"
+     ],
+     "journal_id": "S920941",
+     "registration": "",
+     "categories": [
+      "Social Sciences > Psychology > Social Psychology"
+     ],
+     "volume": "44",
+     "issue": "3",
+     "pages": "433-445",
+     "doi": "https://doi.org/10.1002/col.22354",
+     "url": "https://doi.org/10.1002/col.22354"
+    },
+    "query": {
+     "term": "color association validation",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "In this article, using proven data mining techniques, we perform cross‐cultural clustering of word‐color associations for 344 respondents from three cultures, that is, the United States, Pakistan, and Kingdom of Saudi Arabia.",
+     "In this article, we also do a technical comparison of the proposed technique with three traditional techniques used for such analysis, that is, hierarchical clustering, k‐means clustering and factor analysis; along with related comparison with principal component analysis and multidimensional scaling."
+    ],
+    "paraphrase": "설문 응답자 344명의 단어-색 연상 자료를 군집 분석으로 묶고 기존 기법들(계층적 군집, k-means, 요인분석 등)과 기술적으로 비교한다는 내용으로, 웹 이미지 색 분포 추정 결과를 사람의 연상 자료와 대조하는 방법은 다루지 않는다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 344명의 단어-색 연상 자료를 군집 분석하고 기존 기법과 기술적으로 비교한다고 밝혀 뜻풀이의 핵심을 받친다. 결과를 검증하거나 대조하는 방법(통계적 자료 검증, 기존 기법과의 비교)을 일부 다루므로 갈래 질문의 일부에 답한다.",
+     "passed": true
+    },
+    "attribution": ""
+   },
+   "ev-criteria-018": {
+    "branch": "criteria",
+    "source": "OpenAlex",
+    "bibliography": {
+     "paper_id": "openalex:W2048788762",
+     "source": "OpenAlex",
+     "title": "Inter-individual variations in color naming and the structure of 3D color space",
+     "titles": {},
+     "authors": [
+      "Jordi Roca-Vila",
+      "Angela Owen",
+      "Gabriele Jordan",
+      "Yazhu Ling",
+      "Carlos Alejandro Párraga",
+      "Anya C. Hurlbert"
+     ],
+     "year": "2011",
+     "journal": "Journal of Vision",
+     "publisher": "Association for Research in Vision and Ophthalmology",
+     "issns": [
+      "1534-7362"
+     ],
+     "journal_id": "S137468011",
+     "registration": "",
+     "categories": [
+      "Physical Sciences > Physics and Astronomy > Atomic and Molecular Physics, and Optics"
+     ],
+     "volume": "11",
+     "issue": "11",
+     "pages": "386-386",
+     "doi": "https://doi.org/10.1167/11.11.386",
+     "url": "https://doi.org/10.1167/11.11.386"
+    },
+    "query": {
+     "term": "color naming agreement",
+     "origin": "새로 씀",
+     "field": "search",
+     "round": 1
+    },
+    "quotes": [
+     "Here we demonstrate a new method to quantify color naming ability by deriving a compact computational description of individual 3D color spaces.",
+     "The indices both capture the structure of subjective color spaces and allow us to quantify inter-individual differences in color naming ability."
+    ],
+    "paraphrase": "색 이름 짓기 능력을 개인별 3D 색 공간의 계산적 기술로 수량화하는 방법을 제시하며, 그 지표가 주관적 색 공간 구조를 포착한다고 말한다. 웹 이미지 색 분포와의 대조 방법은 다루지 않는다.",
+    "check": {
+     "paraphrase_supported": "예",
+     "answers_question": "예",
+     "reasons": "근거 문장은 색 이름 짓기 능력을 개인별 3D 색 공간의 계산적 기술로 수량화하고 지표가 주관적 색 공간 구조를 포착한다고 말하며, 이는 사람 색 연상 판정을 기준 집단과 대조하는 방법으로 answer_scope에 닿는다. 웹 이미지 자료와의 대조는 다루지 않는다는 뜻풀이의 부정 진술은 근거 문장으로 뒷받침된다.",
+     "passed": true
+    },
+    "attribution": ""
+   }
+  }
+ },
+ "dropped_sentences": [
+  {
+   "no": "1.5",
+   "item": "1",
+   "text": "모형이 예측한 색 이름 소속도를 별도 심리물리 실험에서 얻은 주관적 값과 직접 비교해 검증하며, 사람 판정으로 객관 측정을 예측하는 통계 모형을 세운 뒤 자동 측정을 만드는 절차도 쓰인다.",
+   "cites": [
+    "6.1"
+   ],
+   "verdict": "안 따라 나옴",
+   "reason": "1.5는 6.1을 그대로 옮겼지만 6.1의 근거 인용은 색 이름 소속도 검증과 영어 서사 텍스트 어휘 다양성 판정이라는 서로 다른 연구를 가리킨다. 색 이름 소속도 인용은 모형 검증을 말하나 사람 판정으로 통계 모형을 세워 자동 측정을 만드는 절차는 텍스트 연구의 것이어서, 한 방법에 두 절차가 함께 쓰인다는 주장은 근거에서 따라 나오지 않는다.",
+   "why": "고친 뒤에도 받쳐지지 않음"
+  },
+  {
+   "no": "2.6",
+   "item": "2",
+   "text": "색각이상자 집단과 정상인 집단은 좋아하는 색과 친근한 색 항목에서 서로 다른 색을 골랐다.",
+   "cites": [
+    "ev-target_theory-009"
+   ],
+   "verdict": "일부만",
+   "reason": "친근한 색은 정상인이 초록, 색각이상자가 파랑으로 서로 달라 받쳐진다. 그러나 좋아하는 색은 두 집단 모두 파랑을 골랐고 정상인은 빨강도 골랐을 뿐이라, 서로 다른 색을 골랐다는 주장은 근거와 맞지 않는다.",
+   "why": "고친 뒤에도 받쳐지지 않음"
+  }
+ ],
+ "stage_status": {
+  "S0": "정상",
+  "S1": "정상",
+  "method": "정상",
+  "premise": "정상",
+  "target_theory": "정상",
+  "criteria": "정상",
+  "bridge": "정상",
+  "S3": "정상",
+  "S4": "실패",
+  "S5": "정상",
+  "S6": "정상"
+ },
+ "attribution": "출처: 한국학술지인용색인(KCI) Open API, 한국연구재단"
+}

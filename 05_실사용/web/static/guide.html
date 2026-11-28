@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>융합 분야 선행 연구 조사 하네스</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbfaf7; --surface:#ffffff; --ink:#1f2328; --muted:#5f6670; --line:#e3e0d8;
+  --accent:#2f5d8a; --accent-soft:#e8eff6;
+  --ok:#2e7d4f; --ok-soft:#e6f3ea; --part:#9a6b00; --part-soft:#fbf1d9;
+  --bad:#a33a3a; --bad-soft:#f8e5e5; --info:#5a4b8a; --info-soft:#ece8f6;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#16181c; --surface:#1e2127; --ink:#e7e9ec; --muted:#a2a9b3; --line:#323741;
+    --accent:#8db8e3; --accent-soft:#22303e;
+    --ok:#7fcf9c; --ok-soft:#1d2e24; --part:#e2bb5e; --part-soft:#332a14;
+    --bad:#ec9a9a; --bad-soft:#3a2222; --info:#b9aaf0; --info-soft:#2a2540;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#16181c; --surface:#1e2127; --ink:#e7e9ec; --muted:#a2a9b3; --line:#323741;
+  --accent:#8db8e3; --accent-soft:#22303e;
+  --ok:#7fcf9c; --ok-soft:#1d2e24; --part:#e2bb5e; --part-soft:#332a14;
+  --bad:#ec9a9a; --bad-soft:#3a2222; --info:#b9aaf0; --info-soft:#2a2540;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all}
+main{max-width:760px;margin:0 auto;padding:40px 16px 80px}
+h1{font-size:1.75rem;margin:0 0 8px;letter-spacing:-.01em}
+.lead{color:var(--muted);margin:0 0 32px}
+h2{font-size:1.2rem;margin:48px 0 12px;padding-top:8px;border-top:1px solid var(--line)}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:1.2em}
+li{margin:4px 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:12px 0}
+.figure{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px;margin:16px 0;overflow-x:auto}
+.figure svg{display:block;width:100%;height:auto;min-width:520px}
+.cap{font-size:.875rem;color:var(--muted);margin-top:6px}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:8px 0 12px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:500;color:var(--muted);font-size:.85rem}
+td:first-child{white-space:nowrap;font-weight:500}
+td.grp{font-weight:700;color:var(--accent);font-size:.9rem;padding-top:16px;white-space:normal}
+.ex{color:var(--muted)}
+.badges{display:grid;grid-template-columns:auto 1fr;gap:8px 12px;align-items:start;margin:8px 0 12px}
+.badge{display:inline-block;font-size:.85rem;font-weight:500;padding:2px 10px;border-radius:999px;white-space:nowrap}
+.b-ok{background:var(--ok-soft);color:var(--ok)}
+.b-follow{background:var(--accent-soft);color:var(--accent)}
+.b-part{background:var(--part-soft);color:var(--part)}
+.b-bad{background:var(--bad-soft);color:var(--bad)}
+.note{border-left:3px solid var(--accent);padding:4px 0 4px 14px;margin:12px 0;color:var(--ink)}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-left:36px;margin:10px 0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-size:.85rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+.fb{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.fb span{border:1px solid var(--line);border-radius:6px;padding:2px 10px;font-size:.9rem;background:var(--surface)}
+.cta{display:inline-block;margin-top:8px;background:var(--accent);color:var(--surface);padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:500}
+header.top{border-bottom:1px solid var(--line);background:var(--surface)}
+header.top div{max-width:860px;margin:0 auto;padding:10px 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header.top strong{margin-right:auto}
+header.top a{text-decoration:none;font-size:.95rem;color:var(--accent)}
+header.top button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--accent);background:transparent;color:var(--accent)}
+@media (max-width:560px){td:first-child{white-space:normal}header.top strong{width:100%}}
+</style>
+</head>
+<body>
+<!--NAV-->
+<main>
+<h1>융합 분야 선행 연구 조사 하네스</h1>
+<p class="lead">연구를 시작하기 전에 "이 물음에 답하려면 무엇을 읽어야 하나"를 대신 조사합니다. 한 분야가 연구해 온 대상을 다른 분야의 방법으로 보려는 연구, 예를 들어 법학이 다뤄 온 판례를 네트워크 분석으로 보는 연구를 위해 만들었습니다.</p>
+
+<h2>어떻게 찾나</h2>
+<p>물음 하나를 다섯 갈래로 나눠 따로 찾습니다. 하나로 찾으면 대상 분야의 문헌만 남고, 다른 분야에서 가져와야 할 방법과 검증 기준이 빠지기 쉽기 때문입니다.</p>
+
+<div class="figure" role="img" aria-label="물음이 다섯 갈래로 나뉘어 검색되고, 근거 확인과 답 쓰기, 답 대조를 거쳐 결과가 되는 흐름">
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" font-family="Noto Sans KR, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="var(--muted)"/>
+    </marker>
+  </defs>
+  <!-- 물음 -->
+  <rect x="10" y="118" width="110" height="64" rx="10" fill="var(--accent-soft)" stroke="var(--accent)"/>
+  <text x="65" y="146" text-anchor="middle" font-size="15" font-weight="700" fill="var(--accent)">물음</text>
+  <text x="65" y="166" text-anchor="middle" font-size="11" fill="var(--muted)">대상·자료·물음</text>
+  <!-- 갈래 -->
+  <g font-size="13" fill="var(--ink)">
+    <rect x="175" y="20"  width="150" height="38" rx="8" fill="var(--surface)" stroke="var(--line)"/><text x="250" y="44" text-anchor="middle">쓸 수 있는 방법</text>
+    <rect x="175" y="74"  width="150" height="38" rx="8" fill="var(--surface)" stroke="var(--line)"/><text x="250" y="98" text-anchor="middle">대상 분야의 논의</text>
+    <rect x="175" y="128" width="150" height="38" rx="8" fill="var(--surface)" stroke="var(--line)"/><text x="250" y="152" text-anchor="middle">두 분야를 이은 선례</text>
+    <rect x="175" y="182" width="150" height="38" rx="8" fill="var(--surface)" stroke="var(--line)"/><text x="250" y="206" text-anchor="middle">물음의 전제</text>
+    <rect x="175" y="236" width="150" height="38" rx="8" fill="var(--surface)" stroke="var(--line)"/><text x="250" y="260" text-anchor="middle">검증 기준</text>
+  </g>
+  <g stroke="var(--muted)" stroke-width="1.3" fill="none" marker-end="url(#ar)">
+    <path d="M120,150 C150,150 150,39 173,39"/>
+    <path d="M120,150 C150,150 150,93 173,93"/>
+    <path d="M120,150 L173,147"/>
+    <path d="M120,150 C150,150 150,201 173,201"/>
+    <path d="M120,150 C150,150 150,255 173,255"/>
+  </g>
+  <!-- 검색 -->
+  <rect x="370" y="100" width="100" height="100" rx="10" fill="var(--surface)" stroke="var(--line)"/>
+  <text x="420" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">검색</text>
+  <text x="420" y="160" text-anchor="middle" font-size="11" fill="var(--muted)">KCI</text>
+  <text x="420" y="176" text-anchor="middle" font-size="11" fill="var(--muted)">OpenAlex</text>
+  <g stroke="var(--muted)" stroke-width="1.3" fill="none" marker-end="url(#ar)">
+    <path d="M325,39 C350,39 345,130 368,130"/>
+    <path d="M325,93 C345,93 345,140 368,140"/>
+    <path d="M325,147 L368,150"/>
+    <path d="M325,201 C345,201 345,160 368,160"/>
+    <path d="M325,255 C350,255 345,170 368,170"/>
+  </g>
+  <!-- 확인 → 답 → 대조 -->
+  <rect x="505" y="40" width="200" height="54" rx="10" fill="var(--surface)" stroke="var(--line)"/>
+  <text x="605" y="63" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">근거 확인</text>
+  <text x="605" y="82" text-anchor="middle" font-size="11" fill="var(--muted)">초록에 실제로 있는 말만 남김</text>
+  <rect x="505" y="123" width="200" height="54" rx="10" fill="var(--surface)" stroke="var(--line)"/>
+  <text x="605" y="146" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">답 쓰기</text>
+  <text x="605" y="165" text-anchor="middle" font-size="11" fill="var(--muted)">근거가 있는 문장만</text>
+  <rect x="505" y="206" width="200" height="54" rx="10" fill="var(--ok-soft)" stroke="var(--ok)"/>
+  <text x="605" y="229" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ok)">답 대조</text>
+  <text x="605" y="248" text-anchor="middle" font-size="11" fill="var(--muted)">문장마다 근거와 다시 맞춰 봄</text>
+  <g stroke="var(--muted)" stroke-width="1.3" fill="none" marker-end="url(#ar)">
+    <path d="M470,130 C490,130 485,67 503,67"/>
+    <path d="M605,94 L605,121"/>
+    <path d="M605,177 L605,204"/>
+  </g>
+</svg>
+<div class="cap">갈래마다 검색어를 따로 만들어 찾고, 찾은 문헌의 초록에 실제로 있는 문장만 근거로 남깁니다. 다 쓴 답은 다른 모델이 문장마다 근거와 다시 대조합니다.</div>
+</div>
+
+<h2>쓰는 법</h2>
+<ol class="steps">
+  <li>입력 화면에서 칸을 채웁니다.</li>
+  <li>실행을 누르면 대기열에 들어갑니다. 한 번에 하나씩 돌고, 한 번에 <strong>약 10분</strong> 걸립니다. 창을 닫아도 실행은 계속됩니다.</li>
+  <li>끝나면 결과 페이지에서 읽고, 문장과 문헌에 피드백을 남깁니다.</li>
+</ol>
+
+<div class="card">
+<table>
+  <thead><tr><th>칸</th><th>무엇을 쓰나</th><th>예 (게재된 초단편 연구)</th></tr></thead>
+  <tbody>
+    <tr><td colspan="3" class="grp">대상 쪽: 무엇을 보나</td></tr>
+    <tr><td>대상</td><td>연구하려는 것</td><td class="ex">한국어 초단편</td></tr>
+    <tr><td>대상 분야</td><td>그 대상을 원래 연구해 온 분야 하나</td><td class="ex">한국 현대문학</td></tr>
+    <tr><td colspan="3" class="grp">방법 쪽: 어떻게 보나</td></tr>
+    <tr><td>자료와 표현</td><td>어떤 자료를 어떤 형태로 바꿔 볼지</td><td class="ex">2,636편, 문장별 놀람값(surprisal)의 흐름</td></tr>
+    <tr><td>염두에 둔 방법</td><td>선택. 이미 생각한 방법이 있으면</td><td class="ex">(비워 둠)</td></tr>
+    <tr><td colspan="3" class="grp">물음과 조건</td></tr>
+    <tr><td>물음</td><td>연구를 시작할 때의 물음. 기대하는 결과는 넣지 않습니다</td><td class="ex">서사 전개의 유형을 나눌 수 있는가</td></tr>
+    <tr><td>조건</td><td>선택. 지켜야 할 조건이 있으면</td><td class="ex">(비워 둠)</td></tr>
+  </tbody>
+</table>
+</div>
+<p>입력 화면에서도 대상 쪽과 방법 쪽이 두 상자로 나뉘어 있습니다. 대상 분야에는 방법을 가져올 분야(예: 계산언어학)가 아니라, 대상을 원래 연구해 온 분야(예: 한국 현대문학)를 적습니다.</p>
+<p>한국 관련 물음이면 한국 학술지(KCI)도 찾고, 아니면 해외 문헌(OpenAlex)만 찾습니다. 대상, 대상 분야, 자료와 표현 칸에 ‘한국’(또는 대한민국, 국내, 국어, 국문, Korea)이 있으면 늘 KCI도 찾고, 없으면 입력을 보고 판정합니다. 판정 결과는 결과 화면의 ‘비어 있는 곳’에 적힙니다.</p>
+<div class="note"><strong>물음에는 기대하는 결과를 넣지 마세요.</strong> "A는 B다"가 아니라 "A를 잴 수 있는가", "A가 B와 관련 있는지"처럼 씁니다. 결과를 넣으면 그 결과를 받치는 문헌 쪽으로 쏠립니다. 대상 분야는 하나만 씁니다.</div>
+
+<h2>결과 읽는 법</h2>
+<p>결과는 여덟 항입니다. 문장마다 아래에 근거 문헌(저자, 연도, 제목, DOI, 소스)이 달려 있습니다.</p>
+<div class="card">
+<table>
+  <tbody>
+    <tr><td>1 답</td><td>찾은 근거로 말할 수 있는 만큼의 답과 그 조건</td></tr>
+    <tr><td>2 대상 분야</td><td>대상 분야가 이 대상을 어떻게 정의하고 나눠 왔나</td></tr>
+    <tr><td>3 방법</td><td>쓸 수 있는 방법과 각 방법이 가정하는 것</td></tr>
+    <tr><td>4 선례</td><td>같은 대상, 가까운 대상, 먼 대상에 이미 해 본 연구</td></tr>
+    <tr><td>5 전제</td><td>물음이 딛고 선 전제마다 지지하는 근거와 반박하는 근거</td></tr>
+    <tr><td>6 판정 기준</td><td>결과가 맞았는지 무엇으로 검증할 수 있나</td></tr>
+    <tr><td>7 정할 것</td><td>근거만으로 정해지지 않아 연구자가 골라야 할 것</td></tr>
+    <tr><td>8 비어 있는 곳</td><td>찾지 못한 것, 대조에서 빠진 것</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>문장 끝의 표시는 답 대조의 결과입니다.</p>
+<div class="badges">
+  <span class="badge b-ok">받쳐짐</span><span>근거 문헌에 그 말이 있습니다.</span>
+  <span class="badge b-follow">따라 나옴</span><span>근거 문헌들을 합치면 나오는 말입니다. 주로 1항에 붙습니다.</span>
+  <span class="badge b-part">일부만</span><span>문장의 일부만 근거에 있습니다. 나머지는 직접 확인하세요.</span>
+  <span class="badge b-bad">근거 없음</span><span>쓰는 규칙을 어겨 대조하지 않은 문장입니다. 믿지 마세요.</span>
+</div>
+<ul>
+  <li>대조에서 끝내 맞지 않은 문장은 답에서 빼고, 8항에 "확인에서 빠진 문장 n개"로 적습니다.</li>
+  <li>맨 뒤 부록에는 근거로 통과했지만 답에 쓰지 않은 문헌이 있습니다. 놓친 문헌을 찾을 때 여기를 보세요.</li>
+</ul>
+
+<h2>하지 않는 것, 약한 것</h2>
+<ul>
+  <li><strong>초록만 읽습니다.</strong> 본문을 봐야 판단할 수 있는 근거는 답에 쓰지 않습니다.</li>
+  <li><strong>KCI와 OpenAlex만 찾습니다.</strong> KCI는 한국 관련 물음일 때만 찾습니다. RISS, Google Scholar, 단행본, 학위논문 대부분은 없고, 초록이 소스에 없는 문헌(일부 해외 출판사)은 거의 잡지 못합니다.</li>
+  <li><strong>돌릴 때마다 결과가 조금 다릅니다.</strong> 검색어를 언어 모델이 만들기 때문입니다.</li>
+  <li>논문 초안이나 연구 계획은 쓰지 않습니다. 어느 학술지에 낼지도 아직 다루지 않습니다.</li>
+  <li>근거 문헌은 실제 검색 응답에 있던 것만 씁니다. 그래도 요약 문장이 초록의 뜻을 비틀었을 수 있으니, 쓸 문헌은 원문을 확인하세요.</li>
+</ul>
+
+<h2>입력 내용은 어디로 가나</h2>
+<ul>
+  <li>입력한 칸과 그로 만든 문장은 답을 만들기 위해 Anthropic의 Claude API로 보내집니다. 검색어는 OpenAlex로, 한국 관련 물음이면 KCI로도 보내집니다.</li>
+  <li>실행 기록(입력, 결과, 피드백, 시간과 비용)은 운영 서버에 남고, 이 도구를 평가하고 고치는 데만 씁니다. 공개하지 않으며, 지워 달라고 하면 지웁니다.</li>
+  <li>아직 발표하지 않은 아이디어라 마음에 걸리면, 대상과 물음을 조금 일반적으로 바꿔 넣어도 됩니다.</li>
+</ul>
+
+<h2>피드백 부탁</h2>
+<p>실제 연구자에게 쓸모 있게 만들려고 받는 평가입니다. 문장과 문헌마다 해당하는 것을 눌러 주세요. 전부 누르지 않아도 됩니다.</p>
+<div class="fb"><span>쓸모 있음</span><span>틀림</span><span>몰랐던 것</span></div>
+<p>결과 끝에서는 세 가지만 묻습니다.</p>
+<ol>
+  <li>당연히 나와야 하는데 빠진 문헌이나 주제</li>
+  <li>연구를 시작할 때 이 결과를 다시 쓰겠는가, 그 이유</li>
+  <li>가장 아쉬운 점 하나</li>
+</ol>
+
+<p style="margin-top:32px"><a class="cta" href="/">시작하기</a> &nbsp; <a href="/example">예시 보기</a></p>
+</main>
+</body>
+</html>

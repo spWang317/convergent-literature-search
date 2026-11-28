@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MetaData>
+  <inputData>
+    <key>***</key>
+    <apiCode>articleSearch</apiCode>
+    <page>1</page>
+    <displayCount>10</displayCount>
+  </inputData>
+  <outputData>
+    <result>
+      <resultMsg>검색 조건이 없습니다.</resultMsg>
+    </result>
+  </outputData>
+</MetaData>

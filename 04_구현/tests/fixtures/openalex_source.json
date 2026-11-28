@@ -1,0 +1,1120 @@
+{
+ "id": "https://openalex.org/S4306420871",
+ "issn_l": null,
+ "issn": null,
+ "display_name": "SIAM International Conference on Data Mining",
+ "host_organization": null,
+ "host_organization_name": null,
+ "host_organization_lineage": [],
+ "works_count": 4299,
+ "oa_works_count": 289,
+ "cited_by_count": 80425,
+ "summary_stats": {
+  "2yr_mean_citedness": 0.0,
+  "h_index": 137,
+  "i10_index": 873
+ },
+ "is_oa": false,
+ "is_in_doaj": false,
+ "is_in_doaj_since_year": null,
+ "is_high_oa_rate": false,
+ "is_high_oa_rate_since_year": null,
+ "is_in_scielo": false,
+ "is_ojs": false,
+ "is_preprint_repository": false,
+ "is_core": false,
+ "listed_in": [],
+ "oa_flip_year": null,
+ "first_publication_year": 1842,
+ "last_publication_year": 2021,
+ "ids": {
+  "openalex": "https://openalex.org/S4306420871",
+  "issn_l": null,
+  "issn": null,
+  "mag": "4306420871",
+  "wikidata": "http://www.wikidata.org/entity/Q105623487"
+ },
+ "homepage_url": null,
+ "apc_prices": [],
+ "apc_usd": null,
+ "apc_usd_by_year": null,
+ "country_code": null,
+ "societies": [],
+ "alternate_titles": [],
+ "type": "conference",
+ "topics": [
+  {
+   "id": "https://openalex.org/T10472",
+   "display_name": "Semiconductor materials and devices",
+   "count": 1367,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10558",
+   "display_name": "Advancements in Semiconductor Devices and Circuit Design",
+   "count": 987,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10363",
+   "display_name": "Low-power high-performance VLSI design",
+   "count": 616,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11853",
+   "display_name": "Semiconductor materials and interfaces",
+   "count": 585,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2504",
+    "display_name": "Electronic, Optical and Magnetic Materials"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11661",
+   "display_name": "Copper Interconnects and Reliability",
+   "count": 280,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2504",
+    "display_name": "Electronic, Optical and Magnetic Materials"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12808",
+   "display_name": "Ferroelectric and Negative Capacitance Devices",
+   "count": 278,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10538",
+   "display_name": "Data Mining Algorithms and Applications",
+   "count": 272,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1710",
+    "display_name": "Information Systems"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10323",
+   "display_name": "Analog and Mixed-Signal Circuit Design",
+   "count": 244,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10361",
+   "display_name": "Silicon Carbide Semiconductor Technologies",
+   "count": 244,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10099",
+   "display_name": "GaN-based semiconductor devices and materials",
+   "count": 240,
+   "subfield": {
+    "id": "https://openalex.org/subfields/3104",
+    "display_name": "Condensed Matter Physics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/31",
+    "display_name": "Physics and Astronomy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10637",
+   "display_name": "Advanced Clustering Algorithms Research",
+   "count": 236,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10623",
+   "display_name": "Thin-Film Transistor Technologies",
+   "count": 233,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10502",
+   "display_name": "Advanced Memory and Neural Computing",
+   "count": 196,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T13373",
+   "display_name": "Data Mining and Machine Learning Applications",
+   "count": 191,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1710",
+    "display_name": "Information Systems"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10187",
+   "display_name": "Radio Frequency Integrated Circuit Design",
+   "count": 177,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10624",
+   "display_name": "Silicon and Solar Cell Technologies",
+   "count": 167,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10064",
+   "display_name": "Complex Network Analysis Techniques",
+   "count": 166,
+   "subfield": {
+    "id": "https://openalex.org/subfields/3109",
+    "display_name": "Statistical and Nonlinear Physics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/31",
+    "display_name": "Physics and Astronomy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12535",
+   "display_name": "Machine Learning and Data Classification",
+   "count": 159,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10045",
+   "display_name": "Organic Electronics and Photovoltaics",
+   "count": 137,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11522",
+   "display_name": "VLSI and FPGA Design Techniques",
+   "count": 135,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12205",
+   "display_name": "Time Series Analysis and Forecasting",
+   "count": 123,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1711",
+    "display_name": "Signal Processing"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12072",
+   "display_name": "Machine Learning and Algorithms",
+   "count": 121,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10317",
+   "display_name": "Advanced Database Systems and Queries",
+   "count": 110,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1710",
+    "display_name": "Information Systems"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10057",
+   "display_name": "Face and Expression Recognition",
+   "count": 106,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1707",
+    "display_name": "Computer Vision and Pattern Recognition"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10764",
+   "display_name": "Privacy-Preserving Technologies in Data",
+   "count": 103,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "topic_share": [
+  {
+   "id": "https://openalex.org/T10558",
+   "display_name": "Advancements in Semiconductor Devices and Circuit Design",
+   "value": 0.0036748,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12808",
+   "display_name": "Ferroelectric and Negative Capacitance Devices",
+   "value": 0.0030045,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11661",
+   "display_name": "Copper Interconnects and Reliability",
+   "value": 0.0027765,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2504",
+    "display_name": "Electronic, Optical and Magnetic Materials"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10472",
+   "display_name": "Semiconductor materials and devices",
+   "value": 0.0027723,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10363",
+   "display_name": "Low-power high-performance VLSI design",
+   "value": 0.0022408,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10538",
+   "display_name": "Data Mining Algorithms and Applications",
+   "value": 0.0020074,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1710",
+    "display_name": "Information Systems"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12761",
+   "display_name": "Data Stream Mining Techniques",
+   "value": 0.0018489,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10637",
+   "display_name": "Advanced Clustering Algorithms Research",
+   "value": 0.0015204,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12072",
+   "display_name": "Machine Learning and Algorithms",
+   "value": 0.001498,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11527",
+   "display_name": "3D IC and TSV technologies",
+   "value": 0.0011975,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10502",
+   "display_name": "Advanced Memory and Neural Computing",
+   "value": 0.0011917,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12535",
+   "display_name": "Machine Learning and Data Classification",
+   "value": 0.0011767,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11853",
+   "display_name": "Semiconductor materials and interfaces",
+   "value": 0.0011662,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2504",
+    "display_name": "Electronic, Optical and Magnetic Materials"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10623",
+   "display_name": "Thin-Film Transistor Technologies",
+   "value": 0.0011639,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10361",
+   "display_name": "Silicon Carbide Semiconductor Technologies",
+   "value": 0.0011077,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10099",
+   "display_name": "GaN-based semiconductor devices and materials",
+   "value": 0.0010196,
+   "subfield": {
+    "id": "https://openalex.org/subfields/3104",
+    "display_name": "Condensed Matter Physics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/31",
+    "display_name": "Physics and Astronomy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11901",
+   "display_name": "Bayesian Methods and Mixture Models",
+   "value": 0.0009959,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12205",
+   "display_name": "Time Series Analysis and Forecasting",
+   "value": 0.0009641,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1711",
+    "display_name": "Signal Processing"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11512",
+   "display_name": "Anomaly Detection Techniques and Applications",
+   "value": 0.0008986,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11612",
+   "display_name": "Stochastic Gradient Optimization Techniques",
+   "value": 0.0008065,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12292",
+   "display_name": "Graph Theory and Algorithms",
+   "value": 0.0007911,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1703",
+    "display_name": "Computational Theory and Mathematics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10057",
+   "display_name": "Face and Expression Recognition",
+   "value": 0.0007628,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1707",
+    "display_name": "Computer Vision and Pattern Recognition"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11272",
+   "display_name": "Nanowire Synthesis and Applications",
+   "value": 0.0007387,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2504",
+    "display_name": "Electronic, Optical and Magnetic Materials"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11273",
+   "display_name": "Advanced Graph Neural Networks",
+   "value": 0.0007072,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11522",
+   "display_name": "VLSI and FPGA Design Techniques",
+   "value": 0.0006958,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "works_count": 0,
+   "oa_works_count": 0,
+   "cited_by_count": 2439
+  },
+  {
+   "year": 2025,
+   "works_count": 0,
+   "oa_works_count": 0,
+   "cited_by_count": 3061
+  },
+  {
+   "year": 2024,
+   "works_count": 0,
+   "oa_works_count": 0,
+   "cited_by_count": 3240
+  },
+  {
+   "year": 2023,
+   "works_count": 0,
+   "oa_works_count": 0,
+   "cited_by_count": 3715
+  },
+  {
+   "year": 2022,
+   "works_count": 0,
+   "oa_works_count": 0,
+   "cited_by_count": 3943
+  },
+  {
+   "year": 2021,
+   "works_count": 0,
+   "oa_works_count": 0,
+   "cited_by_count": 4977
+  },
+  {
+   "year": 2020,
+   "works_count": 0,
+   "oa_works_count": 0,
+   "cited_by_count": 5291
+  },
+  {
+   "year": 2019,
+   "works_count": 1,
+   "oa_works_count": 0,
+   "cited_by_count": 5404
+  },
+  {
+   "year": 2018,
+   "works_count": 0,
+   "oa_works_count": 0,
+   "cited_by_count": 5667
+  },
+  {
+   "year": 2017,
+   "works_count": 0,
+   "oa_works_count": 0,
+   "cited_by_count": 5587
+  },
+  {
+   "year": 2016,
+   "works_count": 98,
+   "oa_works_count": 44,
+   "cited_by_count": 5329
+  },
+  {
+   "year": 2015,
+   "works_count": 131,
+   "oa_works_count": 44,
+   "cited_by_count": 4930
+  },
+  {
+   "year": 2014,
+   "works_count": 252,
+   "oa_works_count": 37,
+   "cited_by_count": 4624
+  },
+  {
+   "year": 2013,
+   "works_count": 222,
+   "oa_works_count": 28,
+   "cited_by_count": 4005
+  },
+  {
+   "year": 2012,
+   "works_count": 230,
+   "oa_works_count": 23,
+   "cited_by_count": 3712
+  },
+  {
+   "year": 2011,
+   "works_count": 241,
+   "oa_works_count": 18,
+   "cited_by_count": 0
+  },
+  {
+   "year": 2010,
+   "works_count": 314,
+   "oa_works_count": 18,
+   "cited_by_count": 0
+  },
+  {
+   "year": 2009,
+   "works_count": 262,
+   "oa_works_count": 16,
+   "cited_by_count": 0
+  },
+  {
+   "year": 2008,
+   "works_count": 295,
+   "oa_works_count": 9,
+   "cited_by_count": 0
+  },
+  {
+   "year": 2007,
+   "works_count": 329,
+   "oa_works_count": 12,
+   "cited_by_count": 0
+  },
+  {
+   "year": 2006,
+   "works_count": 297,
+   "oa_works_count": 7,
+   "cited_by_count": 0
+  },
+  {
+   "year": 2005,
+   "works_count": 324,
+   "oa_works_count": 10,
+   "cited_by_count": 0
+  },
+  {
+   "year": 2004,
+   "works_count": 287,
+   "oa_works_count": 9,
+   "cited_by_count": 0
+  },
+  {
+   "year": 2003,
+   "works_count": 255,
+   "oa_works_count": 4,
+   "cited_by_count": 0
+  },
+  {
+   "year": 2002,
+   "works_count": 184,
+   "oa_works_count": 4,
+   "cited_by_count": 0
+  },
+  {
+   "year": 2001,
+   "works_count": 129,
+   "oa_works_count": 5,
+   "cited_by_count": 0
+  },
+  {
+   "year": 2000,
+   "works_count": 98,
+   "oa_works_count": 1,
+   "cited_by_count": 0
+  },
+  {
+   "year": 1999,
+   "works_count": 91,
+   "oa_works_count": 0,
+   "cited_by_count": 0
+  },
+  {
+   "year": 1998,
+   "works_count": 40,
+   "oa_works_count": 0,
+   "cited_by_count": 0
+  },
+  {
+   "year": 1997,
+   "works_count": 64,
+   "oa_works_count": 0,
+   "cited_by_count": 0
+  },
+  {
+   "year": 1996,
+   "works_count": 32,
+   "oa_works_count": 0,
+   "cited_by_count": 0
+  },
+  {
+   "year": 1995,
+   "works_count": 61,
+   "oa_works_count": 0,
+   "cited_by_count": 0
+  },
+  {
+   "year": 1994,
+   "works_count": 30,
+   "oa_works_count": 0,
+   "cited_by_count": 0
+  },
+  {
+   "year": 1993,
+   "works_count": 30,
+   "oa_works_count": 0,
+   "cited_by_count": 0
+  },
+  {
+   "year": 1939,
+   "works_count": 1,
+   "oa_works_count": 0,
+   "cited_by_count": 0
+  },
+  {
+   "year": 1842,
+   "works_count": 1,
+   "oa_works_count": 0,
+   "cited_by_count": 0
+  }
+ ],
+ "works_api_url": "https://api.openalex.org/works?filter=primary_location.source.id:S4306420871",
+ "updated_date": "2026-11-19T16:42:19",
+ "created_date": "2016-06-24T00:00:00"
+}

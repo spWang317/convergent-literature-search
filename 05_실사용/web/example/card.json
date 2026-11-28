@@ -1,0 +1,10 @@
+{
+ "target": "단어의 색 연상",
+ "data_and_representation": "웹 이미지 검색 결과, 이미지의 색 분포",
+ "question": "색 연상을 재현 가능하게 측정할 수 있는가",
+ "target_field": "색채 심리학",
+ "conditions": "",
+ "intended_method": "",
+ "excluded_fields": [],
+ "out_of_scope_reason": ""
+}
