@@ -10,6 +10,7 @@
 | `04_구현/run.py` | 입력 카드 하나로 한 번 실행. 결과는 `runs/<실행 id>/`에 남는다 |
 | `04_구현/run_baseline.py` | 갈래를 나누지 않은 비교용 판 |
 | `04_구현/tests/` | 시험. 가짜 LLM으로 끝에서 끝까지 돌리는 시험 포함 |
+| `04_구현/mcp_server.py` | 학술 검색 MCP 서버. 하네스의 KCI·OpenAlex 연결을 도구 두 개(`search_papers`, `get_paper`)로 내놓는다 |
 | `05_실사용/web/` | 실사용 웹 앱(접근 코드, 대기열, 진행 표시, 결과, 피드백, 설문, 관리). `fake_run.py`로 LLM 없이 화면을 시험할 수 있다 |
 
 ## 실행
@@ -21,6 +22,18 @@ python3 run.py <입력 카드.json>            # 실제 실행: .env에 KCI_API_
 ```
 
 입력 카드는 대상, 대상 분야, 자료와 표현, 물음(필수)과 조건, 염두에 둔 방법(선택)으로 이루어진다. 예: `05_실사용/web/example/card.json`.
+
+## MCP 서버
+
+```sh
+cd 04_구현
+python3 -m venv .venv-mcp && .venv-mcp/bin/pip install -r requirements-mcp.txt
+claude mcp add scholarly-search -- "$PWD/.venv-mcp/bin/python" "$PWD/mcp_server.py"   # Claude Code에 등록
+```
+
+- `search_papers(query, source="openalex"|"kci", field="title"|"keyword", limit)`: 논문 검색. 결과마다 `paper_id`, 제목, 저자, 연도, 학술지, DOI, 초록 앞부분.
+- `get_paper(paper_id)`: 전체 초록, 키워드, 인용 수.
+- 키는 `.env`(KCI_API_KEY, OPENALEX_API_KEY)에서 읽고 응답·오류에서 가린다. 서버를 한 번 켜는 동안 소스마다 실제 호출은 200번까지.
 
 ## 빠진 것
 
