@@ -28,7 +28,7 @@
 ## 구조
 
 ```mermaid
-flowchart LR
+flowchart TB
     IN[입력 카드<br/>대상 · 대상 분야 · 자료와 표현 · 물음<br/>+ 조건 · 염두에 둔 방법] --> S0[S0 접수<br/>필수 칸 검사]
     S0 --> S1[S1 쪼개기<br/>다섯 갈래 질문<br/>소스 판정 KCI/OpenAlex]
     S1 --> B1[방법]
@@ -37,6 +37,7 @@ flowchart LR
     S1 --> B4[전제]
     S1 --> B5[판정]
     subgraph S2[S2 갈래 조사]
+        direction LR
         B1
         B2
         B3
