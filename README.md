@@ -1,43 +1,150 @@
 # 융합 분야 문헌 찾기
 
-한 분야의 대상을 다른 분야의 방법으로 보는 연구 물음을 받아, 다섯 갈래(방법, 대상 이론, 다리, 전제, 판정)로 나눠 KCI와 OpenAlex에서 근거를 찾고, 답의 문장마다 근거로 받쳐지는지 확인하는 선행연구 조사 에이전트.
+한 분야의 대상을 다른 분야의 방법으로 보는 연구를 시작할 때, 읽어야 할 선행연구를 찾아 주는 에이전트입니다. 물음을 다섯 갈래로 나눠 국내외 학술 문헌(KCI, OpenAlex)에서 근거를 찾고, 답의 문장마다 그 근거로 받쳐지는지 확인합니다.
 
-## 구성
+*A literature-review agent for convergent research questions (one field's object, another field's method). It splits the question into five branches, searches KCI and OpenAlex, keeps only evidence quoted verbatim from abstracts, and checks every answer sentence against that evidence. Ships with a web app and an MCP server.*
 
-| 경로 | 내용 |
+## 왜 갈래를 나누나
+
+"판례 인용 네트워크로 법리가 바뀌는 시점을 찾을 수 있는가" 같은 물음에 필요한 문헌은 서로 다른 곳에 흩어져 있습니다.
+
+- 법학이 법리의 변화를 어떻게 설명해 왔는지는 법학 학술지에 있습니다.
+- 커뮤니티 탐지 같은 방법은 대개 전혀 다른 자료(소셜 네트워크, 생물 네트워크)에 쓰인 논문에 있습니다.
+- 그 방법을 판례에 써 본 선례는 드물고, 어느 쪽 용어로 검색해도 잘 걸리지 않습니다.
+- 결과를 무엇으로 검증할지, 물음이 깔고 있는 전제가 받쳐지는지는 또 다른 문헌에 있습니다.
+
+물음을 통째로 검색하고 물음과의 관련도로 거르면, 다른 자료에 쓰인 방법 논문은 "관련 없음"으로 떨어지고 결과가 대상 분야 문헌으로 쏠립니다. 그래서 물음을 다섯 갈래의 질문으로 나눠 따로 찾습니다.
+
+| 갈래 | 묻는 것 | 예 |
+|---|---|---|
+| 방법 | 이 방법이 어디에 쓰였나. 대상 분야로 거르지 않음 | 커뮤니티 탐지는 어떤 자료에 쓰여 왔나 |
+| 대상 이론 | 대상 분야가 이 대상을 어떻게 봐 왔나 | 법학은 법리가 바뀌는 것을 어떻게 설명해 왔나 |
+| 다리 | 방법을 이 분야 자료에 쓴 선례 | 판례에 네트워크 분석을 써 본 연구 |
+| 전제 | 물음이 깔고 있는 전제가 받쳐지나 | 판례 인용이 법리의 계승을 반영하는가 |
+| 판정 | 결과를 무엇으로 검증하나 | 찾은 시점이 맞는지 무엇과 대조하나 |
+
+같은 검색 예산으로 갈래를 나누지 않은 판(`run_baseline.py`)을 돌려 보면 답이 대상 분야 문헌으로 쏠리고 방법과 검증 기준이 빠졌습니다(물음 두 개, 각 한 번 실행한 예비 비교).
+
+## 구조
+
+```mermaid
+flowchart LR
+    IN[입력 카드<br/>대상 · 대상 분야 · 자료와 표현 · 물음<br/>+ 조건 · 염두에 둔 방법] --> S0[S0 접수<br/>필수 칸 검사]
+    S0 --> S1[S1 쪼개기<br/>다섯 갈래 질문<br/>소스 판정 KCI/OpenAlex]
+    S1 --> B1[방법]
+    S1 --> B2[대상 이론]
+    S1 --> B3[다리]
+    S1 --> B4[전제]
+    S1 --> B5[판정]
+    subgraph S2[S2 갈래 조사]
+        B1
+        B2
+        B3
+        B4
+        B5
+    end
+    S2 --> S3[S3 근거 확인<br/>갈래 질문에 답하는 근거인가]
+    S3 --> S5[S5 답 쓰기<br/>여덟 항목]
+    S5 --> S6[S6 답 확인<br/>문장마다 근거와 재대조]
+    S6 --> OUT[결과<br/>문장마다 근거 문헌<br/>+ 비어 있는 곳]
+```
+
+- **단계끼리는 문서 풀로만 주고받습니다**(`pool.py`). 단계마다 정해진 형식의 문서를 올리고, 다음 단계는 자기가 구독한 문서만 읽습니다. 실행이 끝나면 단계 사이에 오간 모든 문서가 남아 어느 단계에서 무엇이 버려졌는지 따라갈 수 있습니다.
+- **S2 갈래 조사**: 갈래마다 검색어를 만들고, KCI·OpenAlex에서 후보를 모으고(갈래당 상한 300편), LLM이 갈래 질문 기준으로 관련도를 판정한 뒤 초록에서 근거 문장을 뽑습니다. 다리·판정 갈래는 방법·대상 이론 갈래 뒤에 돕니다.
+- **근거는 원문 그대로만**: 뽑은 문장이 초록에 글자 그대로 없으면 근거로 쓰기 전에 버립니다(`textnorm.py`, `s2_rules.py`).
+- **확인을 두 번 합니다**: S3는 근거가 갈래 질문에 실제로 답하는지, S6는 다 쓴 답의 문장 하나하나가 달린 근거로 받쳐지는지 봅니다. 받쳐지지 않는 문장은 결과에서 빠지고 빠진 이유가 남습니다.
+- **소스 고르기**: 입력에 한국을 가리키는 말이 있으면 KCI를 함께 찾고, 없으면 S1에서 LLM이 KCI가 필요한지 판정합니다. 판정이 실패하면 KCI를 보조로 찾습니다.
+
+### 결과의 여덟 항목
+
+1. 물음에 대한 답과 그 조건
+2. 대상 분야가 이 대상을 어떻게 봐 왔나 (대상 이론 갈래)
+3. 방법 선택지와 각 후보가 가정하는 것 (방법 갈래)
+4. 선례: 같은 대상, 가까운 대상, 먼 대상 (다리 갈래)
+5. 전제에서 걸리는 것 (전제 갈래)
+6. 판정 기준 (판정 갈래)
+7. 연구자가 정할 것
+8. 비어 있는 곳: 근거를 찾지 못한 곳, 실패한 단계, 확인에서 빠진 문장
+
+2~6번의 문장에는 근거 문헌이 달립니다.
+
+### 모델과 비용
+
+| 단계 | 모델 |
 |---|---|
-| `04_구현/litharness/` | 단계 S0~S6. 규칙 부분(`s1_rules`, `s2_rules`, `s3_rules`, `answer_rules`), 문서 풀(`pool`), 실행 기록(`runlog`), LLM 자리와 지시문(`llm/`, `llm/prompts/`), 소스 연결(`sources/`: KCI, OpenAlex) |
-| `04_구현/run.py` | 입력 카드 하나로 한 번 실행. 결과는 `runs/<실행 id>/`에 남는다 |
-| `04_구현/run_baseline.py` | 갈래를 나누지 않은 비교용 판 |
-| `04_구현/tests/` | 시험. 가짜 LLM으로 끝에서 끝까지 돌리는 시험 포함 |
-| `04_구현/mcp/` | 하네스를 MCP 도구로 내놓는 서버. 조사 도구 `prepare_survey`(입력 칸이 비면 되물을 질문을 돌려줌, 다 차면 다섯 갈래로 나눔), `find_evidence`(갈래 하나를 조사하고 근거 확인을 통과한 근거만 돌려줌), 검색 부품 `search_papers`, `get_paper` |
-| `05_실사용/web/` | 실사용 웹 앱(접근 코드, 대기열, 진행 표시, 결과, 피드백, 설문, 관리). `fake_run.py`로 LLM 없이 화면을 시험할 수 있다 |
+| 쪼개기, 검색어, 관련도, 근거 뽑기, 근거 판정, 답 쓰기 | `claude-haiku-5-5` |
+| S6 답 확인 | `claude-sonnet-5-5` |
 
-## 실행
+호출이 많은 단계는 작은 모델로, 마지막 관문만 큰 모델로 돌립니다. 호출마다 모델, 토큰, 비용, 재시도를 기록하고(`runlog.py`, `llm_gate.py`) 실행 하나에 비용 상한을 둡니다. 연구자 실사용에서 한 번 실행에 0.69~0.76달러, 약 10분이 들었습니다.
+
+## 참고한 구조
+
+단일 에이전트 루프(PaperQA2), 고정 파이프라인(Ai2 Scholar QA, OpenScholar), 오케스트레이터-워커 등 기존 구조를 원문으로 비교해 고정 파이프라인을 뼈대로 삼았습니다. 근거를 초록에서 원문 그대로 뽑는 방식은 Scholar QA, 답을 쓴 뒤 문장마다 근거와 대조하는 방식은 OpenScholar에서 가져왔습니다. Scholar QA와 다른 점은 다음과 같습니다.
+
+| | Scholar QA | 이 저장소 |
+|---|---|---|
+| 물음 처리 | 검색 문장 하나와 필터로 다시 씀 | 다섯 갈래의 질문으로 나눔 |
+| 거르기 | 물음 전체와의 유사도 상위 50편 | 갈래 질문 기준 LLM 관련도 판정 |
+| 인용문 | 원문에서 못 찾아도 라이브러리 안에서는 남기고 바깥에서 거름 | 초록에 글자 그대로 없으면 버림 |
+| 확인 | 근거 판정·답 문장 재판정 없음 | 근거 확인(S3) + 답 문장 재대조(S6) |
+| 답의 구조 | 물음마다 목차를 새로 짬 | 여덟 항목으로 고정 |
+
+## 쓰는 방법 세 가지
+
+### 1. 명령줄
 
 ```sh
 cd 04_구현
-python3 -m unittest discover -s tests     # 네트워크 없이 도는 시험
+python3 -m unittest discover -s tests     # 시험 246개, 네트워크 없이 약 8초
 python3 run.py <입력 카드.json>            # 실제 실행: .env에 KCI_API_KEY, ANTHROPIC_API_KEY
+python3 run_baseline.py <입력 카드.json>   # 갈래를 나누지 않은 비교용 판
 ```
 
-입력 카드는 대상, 대상 분야, 자료와 표현, 물음(필수)과 조건, 염두에 둔 방법(선택)으로 이루어진다. 예: `05_실사용/web/example/card.json`.
+입력 카드는 대상, 대상 분야, 자료와 표현, 물음(필수)과 조건, 염두에 둔 방법(선택)으로 이루어집니다. 예: `05_실사용/web/example/card.json`. 결과는 `runs/<실행 id>/`에 단계별 문서와 함께 남습니다. 시험에는 가짜 LLM으로 끝에서 끝까지 돌리는 시험이 들어 있습니다.
 
-## MCP 서버
+### 2. 웹 앱 (`05_실사용/web/`)
+
+연구자들이 자기 물음을 넣어 쓰도록 만든 앱입니다. 접근 코드, 대기열, 진행 표시, 결과 화면, 문장·문헌마다 "쓸모 있음 / 몰랐던 것 / 틀림" 표시, 설문, 관리 화면이 있습니다. `fake_run.py`로 LLM 없이 화면을 시험할 수 있습니다.
+
+```sh
+cd 05_실사용/web
+python3 app.py codes          # 접근 코드 목록
+```
+
+### 3. MCP 서버 (`04_구현/mcp/`)
+
+하네스의 조사 방식을 MCP 도구로 내놓습니다. MCP를 지원하는 에이전트에 연결하면 평소 쓰는 AI 안에서 입력을 되묻고, 물음을 다섯 갈래로 나누고, 근거 확인을 통과한 근거만 받아 볼 수 있습니다. 하네스 본체는 고치지 않고 가져다 씁니다.
 
 ```sh
 cd 04_구현
 python3 -m venv .venv-mcp && .venv-mcp/bin/pip install -r mcp/requirements.txt
-claude mcp add lit-harness -- "$PWD/.venv-mcp/bin/python" "$PWD/mcp/server.py"   # Claude Code에 등록
+claude mcp add lit-harness -- "$PWD/.venv-mcp/bin/python" "$PWD/mcp/server.py"   # Claude Code에 등록하는 예
 ```
 
-- `prepare_survey(target, target_field, data_and_representation, question, intended_method, conditions, no_method_in_mind)`: 빈 칸이 있으면 `needs_input`과 사용자에게 물을 질문을 돌려준다. 다 차면 S1을 돌려 다섯 갈래의 질문과 `survey_id`를 돌려준다.
-- `find_evidence(survey_id, branch)`: 갈래 하나의 S2와 S3 판정. 다리·판정은 방법·대상 이론 뒤에 돈다. LLM 비용 상한은 조사 하나에 1달러.
-- `search_papers(query, source="openalex"|"kci", field="title"|"keyword", limit)`: 논문 검색. 결과마다 `paper_id`, 제목, 저자, 연도, 학술지, DOI, 초록 앞부분.
-- `get_paper(paper_id)`: 전체 초록, 키워드, 인용 수.
-- 키는 `.env`(ANTHROPIC_API_KEY, KCI_API_KEY, OPENALEX_API_KEY)에서 읽고 응답·오류에서 가린다. 서버를 한 번 켜는 동안 소스마다 실제 호출은 200번까지.
+| 도구 | 하는 일 |
+|---|---|
+| `prepare_survey` | 입력 칸을 검사해 필수 칸이 비었거나 방법이 정해지지 않았으면 조사를 시작하지 않고 사용자에게 물을 질문을 돌려줌. 다 차면 S1을 돌려 다섯 갈래의 질문과 `survey_id`를 돌려줌 |
+| `find_evidence(survey_id, branch)` | 갈래 하나의 S2·S3. 근거 확인을 통과한 근거만 돌려줌. 다리·판정은 방법·대상 이론 뒤에 돎. LLM 비용 상한은 조사 하나에 1달러 |
+| `search_papers`, `get_paper` | KCI·OpenAlex 검색과 상세 조회 |
+
+키는 `.env`(ANTHROPIC_API_KEY, KCI_API_KEY, OPENALEX_API_KEY)에서 읽고 응답과 오류에서 가립니다. 서버를 한 번 켜는 동안 소스마다 실제 호출은 200번까지입니다. 서버는 쓰는 사람의 컴퓨터에서 그 사람의 키로 돕니다.
+
+## 코드 구성
+
+| 경로 | 내용 |
+|---|---|
+| `04_구현/litharness/runner.py`, `stages.py` | 단계 실행 순서와 단계별 처리 |
+| `04_구현/litharness/pool.py`, `records.py` | 단계 사이의 문서 풀과 문서 형식 |
+| `04_구현/litharness/s1_rules.py`, `s2_rules.py`, `s3_rules.py`, `answer_rules.py` | LLM 없이 도는 규칙 부분 |
+| `04_구현/litharness/llm/` | LLM 자리(`anthropic_slots.py`), 출력 형식(`schemas.py`), 단계별 지시문(`prompts/`) |
+| `04_구현/litharness/sources/` | KCI, OpenAlex 연결과 캐시, 키 가리기 |
+| `04_구현/litharness/runlog.py`, `llm_gate.py` | 호출별 기록, 동시 호출과 비용 상한 |
+| `04_구현/tests/` | 시험 |
+| `04_구현/mcp/` | MCP 서버 |
+| `05_실사용/web/` | 웹 앱 |
 
 ## 빠진 것
 
-- 키(`.env`), 실행 결과(`runs/`), 검색 캐시, 실사용 데이터베이스는 올리지 않는다.
-- 실제 KCI 응답으로 만든 시험 자료(`tests/fixtures/kci_real_*`)는 KCI 자료 이용 조건 때문에 올리지 않는다. 해당 시험은 자료가 없으면 건너뛴다.
+- 키(`.env`), 실행 결과(`runs/`), 검색 캐시, 실사용 데이터베이스는 올리지 않습니다.
+- 실제 KCI 응답으로 만든 시험 자료(`tests/fixtures/kci_real_*`)는 KCI 자료 이용 조건 때문에 올리지 않습니다. 해당 시험은 자료가 없으면 건너뜁니다.
+- 근거는 초록에서만 뽑습니다. 본문은 읽지 않습니다.
